@@ -43,3 +43,10 @@ reference findings. Controls never select their profile on test labels.
 
 Check: `python -m pytest reporting/test_reporting.py`. GPU generation is a separate
 verification; passing prompt/projection tests does not establish model output.
+
+The pathologist's probe drafts came from an earlier Prometheus fast-track fit.
+`reviewer_pass_verification.json` records exact recovery of its100 structured
+writer inputs and system prompts; `reviewer_dev_thresholds.json` contains only
+that fit's development cutoffs. This is distinct from the later full-fit weights:
+a threshold swap alone does not recover the earlier model's probabilities.
+See `reproduction.txt` for the execution distinction and retained proof gap.

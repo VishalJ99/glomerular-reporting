@@ -1,0 +1,5 @@
+PER-722. Frozen counting application, no search/fits/GPU jobs.
+Source hashes and manuscript revision: provenance.json.
+Run from repository root: python -m experiments.counts.run --input USER.json --output USER_RESULT.json.
+Synthetic checks: python -m unittest experiments.counts.test_counts -v.
+Only user-provided data enters outputs; no private study data bundled.

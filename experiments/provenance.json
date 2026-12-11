@@ -318,7 +318,12 @@
     "experiments/zeroshot/run.py": "portable offline score_oof interface",
     "experiments/vlm/run.py": "portable explicit endpoint adapter; historical orchestration excluded",
     "experiments/vlm/prefix.py": "image-prefix class and JPEG functions from tools/glom_vlm_local/protocol.py, per708-local-stage2, with caller-owned file/hash validation",
-    "experiments/reports/score_saved.py": "portable comparison using executed stage2_score kernels, following Test-73 correction score_saved.py"
+    "experiments/reports/score_saved.py": "portable comparison using executed stage2_score kernels, following Test-73 correction score_saved.py",
+    "experiments/probes/labels.py": {
+      "source": "tools/glom_probes/v2/prepare.py",
+      "source_sha256": "b2ed7f5622651faf39ab74caf5946d775228d00176b210bcc4db0dc1ccac3786",
+      "use": "Exact present/absent/unknown and inclusive bin index encoding; existing reader schema order and caller manifest preserved"
+    }
   },
   "excluded": "Private cohort inputs/results, host deployment and scheduler wrappers, raw text/image examples, immutable private run locks, paid-model receipts and provider/runtime orchestrators. Tree kernels accept caller-owned bags; private feature locators excluded."
 }

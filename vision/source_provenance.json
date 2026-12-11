@@ -38,6 +38,15 @@
   "adaptations": {
     "probe/train.py": "One final-refit tensor export hook, no training or selection changes.",
     "detector/train.py": "Relative evaluator import; local ViT architecture for offline strict full-state loading.",
-    "probe/prepare.py": "Only original stratify_groups and make_inner_val_split functions."
+    "probe/prepare.py": "Only original stratify_groups and make_inner_val_split functions.",
+    "package_imports": "Published vision.* entrypoints use relative package imports only; generic top-level fallbacks removed so sibling train.py modules cannot shadow probe training."
+  },
+  "detector/fit.py": {
+    "source": "Reader wrapper around the frozen detector/train.py run API",
+    "adaptation": "Standard-library input partition check, unchanged e05 config, scalar JSONL logger; no training executed during preparation."
+  },
+  "detector/checkpoints.py": {
+    "source": "Reader compatibility adapter for original detector train.run output and released tensor-only stage1",
+    "adaptation": "weights_only load; exact e05 configuration check for wrapped checkpoint; tensor-only state validation before strict model load."
   }
 }

@@ -341,5 +341,11 @@
       "git_blob": "ffeb353e67cbcd5eec2226625440362bd66e26fc",
       "config_sha256": "b2883222cd33f039fa30ae407e6e5a9093704018ac539f6b130a147b59a4534d"
     }
-  ]
+  ],
+  "reproduction_config_refs": {
+    "distinct_paths": 91,
+    "still_existing": 0
+  },
+  "unrecovered_runs": 33,
+  "method": "Read-only Git cat-file --batch-all-objects, blob limit4096 bytes; exact raw-byte SHA256 match to each metrics.provenance.config_sha256. No metric/result artifact was copied."
 }

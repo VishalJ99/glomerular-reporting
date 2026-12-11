@@ -37,3 +37,5 @@ All 15 restored checkpoints passed a single-biopsy round trip (352 crops,
 three stains): maximum presence-probability difference 1.75e-5 from the replay
 predictions (tolerance 1e-4). Every transferred file hash was checked on the
 Mac mini. Per-file hashes are in `probe/manifest.json`.
+
+On the paper's 73 distinct evaluable test biopsies, the regenerated probe agreed with the original final run on 2,008/2,044 supported lesion calls. Lesion micro-F1 was 0.749 for the regenerated weights and 0.746 for the archived final run. The 28-lesion macro-AUROCs were 0.847 and 0.845, respectively. These comparisons use the original development thresholds for binary decisions and exclude unknown reference labels when scoring.

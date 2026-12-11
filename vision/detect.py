@@ -10,16 +10,11 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 import torch
-try:
-    from .detector import train as model
-    from .detector.tiles import write_rgb_tiles
-    from .embedding.crops import Slide
-    from .foreground import grid_document
-except ImportError:
-    from detector import train as model
-    from detector.tiles import write_rgb_tiles
-    from embedding.crops import Slide
-    from foreground import grid_document
+from .detector import train as model
+from .detector.checkpoints import load_stage1
+from .detector.tiles import write_rgb_tiles
+from .embedding.crops import Slide
+from .foreground import grid_document
 
 THRESHOLDS={'H&E':.44,'PAS':.50,'Jones':.82}
 
@@ -34,7 +29,7 @@ def main():
     p.add_argument('--work',type=Path,required=True);p.add_argument('--device',default='cuda')
     p.add_argument('--full-slide',action='store_true',help='Scan every native cell: distinct slower ungated route')
     a=p.parse_args();cfg=json.loads((Path(__file__).parent/'detector/e05.json').read_text())
-    first=torch.load(a.stage1,map_location='cpu',weights_only=True)
+    first=load_stage1(a.stage1,cfg)
     second=torch.load(a.licensed_stage2,map_location='cpu',weights_only=True)
     if set(second)!= {'state_dict','config'}:raise ValueError('Expected original licensed stage2 checkpoint')
     if second['config']!=cfg:raise ValueError('Stage2 does not match frozen e05 configuration')

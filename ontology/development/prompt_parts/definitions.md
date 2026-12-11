@@ -1,0 +1,8 @@
+Definitions:
+- A lesion is an abnormality seen in a glomerulus that a pathologist could report as present or absent on its own: a change in a structure (such as the mesangium, capillary wall, podocytes or Bowman's capsule) or in its cells or material, or cells or material that are not normally there.
+- An attribute is a property of a lesion, such as its severity, size, extent within a glomerulus, location or type. It has no meaning without the lesion: it would never be reported on its own, and it has no attributes of its own. One lesion takes one value of each attribute.
+- A group is the set of glomeruli a statement refers to: its count or a word such as "few", and how it relates to other groups ("one of these", "the others", "two more"). Groups are read from the report. A group is not an attribute.
+- In kidney pathology, focal and diffuse say how many glomeruli show a lesion (under half, more than half); segmental and global say how much of one glomerulus it involves (part or all).
+- A finding is one lesion with its presence (present, absent or not assessable), its attribute values and its group.
+- A Banff code (such as g1 or cg1b) is a lesion written in shorthand. Read it by its Banff definition: it names the lesion, gives it a Banff score attribute, and says which glomeruli the score is defined over, such as a share of them or the most affected one.
+- A diagnosis names a disease and is not a lesion: record the lesions a statement describes and nothing for the diagnosis. Some terms name both a disease and the pattern it leaves (such as FSGS or TMA); in light microscopy text, take such a term as the pattern that is seen.

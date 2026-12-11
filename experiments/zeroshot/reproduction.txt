@@ -1,0 +1,11 @@
+PER-722 public adapter packaging. From repository root, install dependencies using INSTALL.md.
+python -m pytest experiments/zeroshot/test_zeroshot.py experiments/zeroshot/test_models_vl.py reporting/test_reporting.py
+python -m unittest discover -s mapping/tests -v
+
+Adapter CPU tests:3 passed with real Torch2.15 and fake image heads on Cradle,
+no checkpoints or remote files created. Mac lightweight combined suite:261 passed,
+1 explicit Torch-only skip. All67 recovered config raw-byte hashes verified.
+Sources/verification:adapter_provenance.json,config_recovery.json,requirements/provenance.json.
+Full model encode/score commands and exact input contracts:README.md.
+Historical source transforms are shared with vision.embedding; checkpoint parity not
+rerun and cannot be inferred from numeric fake-head tests.

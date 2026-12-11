@@ -1,0 +1,100 @@
+{
+  "ticket": "PER-722",
+  "role": "Historical ontology development templates and standalone output schemas, not frozen inference prompts",
+  "files": [
+    {
+      "file": "stage2_critic.md",
+      "source": "tools/discovery/stage2_critic.md",
+      "source_sha256": "ea8c47b9091550139c2e463ed249241f778a701989cdddcaafea46d0efc8ab55",
+      "export_sha256": "ea8c47b9091550139c2e463ed249241f778a701989cdddcaafea46d0efc8ab55",
+      "redactions": []
+    },
+    {
+      "file": "stage2_critic_schema.json",
+      "source": "tools/discovery/stage2_critic_schema.json",
+      "source_sha256": "93152612dbc28c366242b1678cb9e6922b2d365624cdc7e273f70396f7727e43",
+      "export_sha256": "93152612dbc28c366242b1678cb9e6922b2d365624cdc7e273f70396f7727e43",
+      "redactions": []
+    },
+    {
+      "file": "stage2_cross_family.md",
+      "source": "tools/discovery/stage2_cross_family.md",
+      "source_sha256": "a14b6a6fcf53985a1c441ec90ae3270ad3bd630c310a174eabfbfb382d7e3dce",
+      "export_sha256": "a14b6a6fcf53985a1c441ec90ae3270ad3bd630c310a174eabfbfb382d7e3dce",
+      "redactions": []
+    },
+    {
+      "file": "stage2_schema.json",
+      "source": "tools/discovery/stage2_schema.json",
+      "source_sha256": "b5244637b414dcf09f64b4ae79ca08c4bf70c4e1efe6c33bd8386eaa56d088bc",
+      "export_sha256": "b5244637b414dcf09f64b4ae79ca08c4bf70c4e1efe6c33bd8386eaa56d088bc",
+      "redactions": []
+    },
+    {
+      "file": "stage2_standardise_family.md",
+      "source": "tools/discovery/stage2_standardise_family.md",
+      "source_sha256": "167875344f102e80d022d90e8d3a445532ded197593709e650f9d948084a4206",
+      "export_sha256": "6cf3910924359617f17d2b679d2ca3d48ae86d953219bac13a555bdd0ed3947e",
+      "redactions": [
+        "Removed complete illustrative SQL block (original lines49-54), including real source report identifier and all associated clinical wording; no substitute clinical excerpt added."
+      ]
+    },
+    {
+      "file": "stage3_granularity_review.md",
+      "source": "tools/discovery/stage3_granularity_review.md",
+      "source_sha256": "9625afeb0ab5f8de92ee67fa96d14f1ebdce3e2cbdeecaf15d593c6a258d2aca",
+      "export_sha256": "9625afeb0ab5f8de92ee67fa96d14f1ebdce3e2cbdeecaf15d593c6a258d2aca",
+      "redactions": []
+    },
+    {
+      "file": "stage3_parents.md",
+      "source": "tools/discovery/stage3_parents.md",
+      "source_sha256": "ead97ef21a20a7490e05bcaaada48ec6d41d629803353446c316ebbc09280c06",
+      "export_sha256": "ead97ef21a20a7490e05bcaaada48ec6d41d629803353446c316ebbc09280c06",
+      "redactions": []
+    },
+    {
+      "file": "stage3_parents_review.md",
+      "source": "tools/discovery/stage3_parents_review.md",
+      "source_sha256": "0d0ddc74b1070abf2dd35d721f56eeb5aa748a0cf6ddcb9e3b2891f8af0fe5f4",
+      "export_sha256": "0d0ddc74b1070abf2dd35d721f56eeb5aa748a0cf6ddcb9e3b2891f8af0fe5f4",
+      "redactions": []
+    },
+    {
+      "file": "stage3_parents_schema.json",
+      "source": "tools/discovery/stage3_parents_schema.json",
+      "source_sha256": "15717accc60c497f3bb78c1e7445181ae33d16abd09c4f761db3b7b2dfb7e733",
+      "export_sha256": "15717accc60c497f3bb78c1e7445181ae33d16abd09c4f761db3b7b2dfb7e733",
+      "redactions": []
+    },
+    {
+      "file": "prompt_parts/definitions.md",
+      "source": "tools/discovery/prompt_parts/definitions.md",
+      "source_sha256": "5e7565f20fe0884a5f816b0203c14da4311e50807151cee72be33ac068ef9829",
+      "export_sha256": "5e7565f20fe0884a5f816b0203c14da4311e50807151cee72be33ac068ef9829",
+      "redactions": []
+    },
+    {
+      "file": "prompt_parts/lesion_or_attribute.md",
+      "source": "tools/discovery/prompt_parts/lesion_or_attribute.md",
+      "source_sha256": "cdafdd64950d986e711c739f0b3a54b642455224b03a3180bef407074b212dad",
+      "export_sha256": "cdafdd64950d986e711c739f0b3a54b642455224b03a3180bef407074b212dad",
+      "redactions": []
+    },
+    {
+      "file": "prompt_parts/parents.md",
+      "source": "tools/discovery/prompt_parts/parents.md",
+      "source_sha256": "3cad1655957007e2bdcd50371b5b2c90d0e9995cccad1fe432f2cdfc7daf2d5e",
+      "export_sha256": "3cad1655957007e2bdcd50371b5b2c90d0e9995cccad1fe432f2cdfc7daf2d5e",
+      "redactions": []
+    },
+    {
+      "file": "prompt_parts/sources.md",
+      "source": "tools/discovery/prompt_parts/sources.md",
+      "source_sha256": "0a0a372182cf9e1e615f427eb330a42f2d12f3974d88ec4b102d4d8db055305e",
+      "export_sha256": "0a0a372182cf9e1e615f427eb330a42f2d12f3974d88ec4b102d4d8db055305e",
+      "redactions": []
+    }
+  ],
+  "scope": "Author-written templates and shared authored prompt parts only. Private family compilations, report databases and third-party RPS/KBC/Banff tables excluded. Runtime placeholders remain unresolved. Not an exact historical compiled-prompt reconstruction."
+}

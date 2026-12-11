@@ -97,3 +97,30 @@ VLMs. `experiments.mapper_comparison` holds already-extracted LM statements fixe
 and runs the same chosen model through mapping/resolution/grouping. Its audited
 finding scorer excludes unaudited/ambiguous references explicitly. See that
 package's README for schema, model/transport selection and reference limitations.
+
+Reader-owned mapping labels can be converted to the trained probe schema before
+training. Unlike the mapping matrix's sorted235-key representation, this uses the
+existing schema's exact234-column order and removes the virtual root:
+
+```sh
+python -m experiments.probes.labels --labels mapped-labels.jsonl --rows development-rows.json --schema weights/probe/schema.json --output development
+```
+
+`--labels` accepts full mapping `probe_labels` output, a `mapping.matrix` JSON with
+`rows`, or JSONL objects with `report`/`biopsy` and `labels`. Each label needs
+`presence` present/absent/unknown and inclusive `amount` endpoints in
+None/Few/Some/Many/All. Identified records join to manifest biopsy IDs; unlabeled
+matrix rows align positionally and must have the same length. Missing keys cause
+an error. Unknown presence becomes NaN; amount intervals retain both endpoints.
+No lesion labels, split membership or support cutoffs are inferred by this step.
+
+`--rows` is JSON(L), either a list or `{"rows":[...]}`. Supply the established
+biopsy/fold/split/group/scanner fields for the trainer; the full development cohort
+must cover all five folds and preserve patient/repeat groups. Test rows are
+rejected. Optional `--auxiliary workbook-arrays.npz` supplies already aligned
+`anchors` [N,6] in gs/g/cg_lm/cg_all/fsgs_bin/fsgs_frac order and/or finite clinical
+`strata` [N,M]. Without anchors, all six are unknown NaN. Output is `targets.npz`,
+the unchanged supplied schema, `dev_cv_5fold.json` and conversion hashes. Row IDs
+appear only in that caller-owned output directory; no study labels are bundled.
+The converter does not create crop tables or features; those remain caller-owned
+aligned inputs to the training command above.

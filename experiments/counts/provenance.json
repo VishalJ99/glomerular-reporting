@@ -1,0 +1,12 @@
+{
+  "ticket": "PER-722",
+  "count_source_commit": "2b2b84a5cbfe6c91885a5a53ecdd8c99e19cfbb0",
+  "appendix_commit": "67397bcaad9fb1e876ea3b87ecd125f426a705fd",
+  "appendix": "appendices/app_d_detection.tex",
+  "original_sha256": {
+    "tools/glom_count/geometry.py": "b7de6fe1160bb08680ce698491399bb8e261323c5dec282472fb5c2a4467c92b",
+    "tools/glom_count/search.py": "761c9f7a20980e8da2d27f39e25dc6a2863b419968cdb7002d6a8570372a3916",
+    "tools/glom_count/evaluate.py": "ea18ac12c3218a428c20fd99b5bfed8927abf48136228f982e14e296d319dae9"
+  },
+  "scope": "Frozen counting application and metrics only; no parameter search, training or study data copied."
+}

@@ -20,26 +20,15 @@ import torch
 from sklearn.metrics import roc_auc_score
 from torch.nn import functional as F
 
-try:
-    from .models import StainLateFusion, interval_censored_nll
-    from .models.mil import (
-        RaggedMILModel,
-        compute_mil_per_target_loss,
-        monotone_cumulative_logits,
-        pava_nonincreasing,
-        tree_propagate,
-    )
-    from .prepare import make_inner_val_split
-except ImportError:
-    from models import StainLateFusion, interval_censored_nll
-    from models.mil import (
-        RaggedMILModel,
-        compute_mil_per_target_loss,
-        monotone_cumulative_logits,
-        pava_nonincreasing,
-        tree_propagate,
-    )
-    from prepare import make_inner_val_split
+from .models import StainLateFusion, interval_censored_nll
+from .models.mil import (
+    RaggedMILModel,
+    compute_mil_per_target_loss,
+    monotone_cumulative_logits,
+    pava_nonincreasing,
+    tree_propagate,
+)
+from .prepare import make_inner_val_split
 
 STAINS = ("H&E", "PAS", "Jones")
 

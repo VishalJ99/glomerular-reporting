@@ -9,5 +9,41 @@
     "SOURCE_ARRAYS",
     "PARITY_LIMITS"
   ],
-  "adaptation": "Offline explicit model lock loader and encoding CLI replace private PER637-root locators; original projection, tokenizer and learned/fixed scale logic retained."
+  "adaptation": "Offline explicit model lock loader and encoding CLI replace private PER637-root locators; original projection, tokenizer and learned/fixed scale logic retained.",
+  "new_integration": [
+    "experiments/zeroshot/encode.py",
+    "experiments/zeroshot/run.py --model-metadata",
+    "vision/embed_all.py"
+  ],
+  "verification": {
+    "mac_numeric_and_writer_tests": {
+      "passed": 261,
+      "skipped": 1,
+      "note": "Torch-only projection case skipped on Mac lightweight environment"
+    },
+    "cradle_real_torch_fake_head_tests": {
+      "passed": 3,
+      "torch": "2.15.0",
+      "numpy": "2.4.6",
+      "device": "CPU",
+      "transport": "source/test sent via stdin; no remote file written"
+    },
+    "mapping_tests": {
+      "passed": 9
+    },
+    "checkpoints_loaded": false,
+    "models_downloaded": false
+  },
+  "shared_image_transform_sources": [
+    {
+      "path": "tools/glom_embed/models.py",
+      "ref": "origin/per669-zeroshot",
+      "sha256": "8fb575697608b7989772cdaf64757ec6767dab5c82914a11ef92a6d23bc0b267"
+    },
+    {
+      "path": "tools/glom_embed/crops.py",
+      "ref": "origin/per669-zeroshot",
+      "sha256": "849791b1c3acddf147277b8d2d31f8a9cf0b1dd0099a2204d538857350dbddac"
+    }
+  ]
 }

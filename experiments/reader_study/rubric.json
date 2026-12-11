@@ -1,0 +1,16 @@
+{
+  "deck": "structured",
+  "reviewed_routes": ["early-fusion probe plus Qwen writer", "zero-shot CONCH-Z plus Qwen writer", "ontology-guided Claude Opus plus Qwen writer"],
+  "presentation": "System identity hidden, deterministic per-reader/per-case shuffled A/B/C labels; original clinical glomerular section visible for comparison.",
+  "tiers": {
+    "1": {"label": "Sign-out ready", "ui_hint": "no meaningful edits", "interpretation": "Usable as written."},
+    "2": {"label": "Minor edits", "ui_hint": "same impression", "interpretation": "Usable after limited corrections."},
+    "3": {"label": "Major edits", "ui_hint": "changes impression", "interpretation": "Substantial corrections required."},
+    "4": {"label": "Start over", "ui_hint": "wrong or flooded", "interpretation": "Rewrite from the clinical source rather than edit the draft."}
+  },
+  "orthogonal_flag": "contradictory (boolean), recorded independently of editing tier",
+  "preference": "Exactly one best starting draft system, or literal none; null clears a previous preference.",
+  "primary": "Philips preferred within repeat pairs, then exclude crop-unevaluable records.",
+  "sensitivities": ["Leica preferred within repeat pairs", "all crop-bearing scan entries"],
+  "scope": "One renal pathologist co-author; three style-matched structured-to-prose routes, no direct-prose drafts; not a review of all reporting configurations or an inter-reader reliability study."
+}

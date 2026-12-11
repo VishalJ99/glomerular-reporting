@@ -3,9 +3,20 @@ import json,tempfile,unittest
 from pathlib import Path
 import numpy as np
 import torch
-from probe.train import _build_mil_model
-from probe.export import save_refit
-from predict import stain_predict
+from vision.probe.train import _build_mil_model
+from vision.probe.export import save_refit
+from vision.predict import stain_predict
+
+class PackageImportTest(unittest.TestCase):
+    def test_entrypoints_resolve_the_probe_training_module(self):
+        import importlib
+        probe=importlib.import_module('vision.probe.train')
+        inference=importlib.import_module('vision.predict')
+        entry=importlib.import_module('vision.train')
+        self.assertEqual(Path(probe.__file__).resolve(),(Path(__file__).parent/'probe/train.py').resolve())
+        self.assertIs(inference._build_mil_model,probe._build_mil_model)
+        self.assertIs(entry.train,probe.train)
+        self.assertEqual(probe.RaggedMILModel.__module__,'vision.probe.models.mil')
 
 class ExportTest(unittest.TestCase):
     def test_tensor_roundtrip_matches_raw_forward(self):
@@ -31,7 +42,7 @@ class CropTest(unittest.TestCase):
     def test_physical_minimum_and_stain_order(self):
         from unittest.mock import patch
         from PIL import Image
-        import embed
+        from vision import embed
         class SyntheticSlide:
             mpp0=(.25,.25);dims0=(2048,2048);levels=[(2048,2048),(1024,1024),(512,512)]
             def __init__(self,path):pass
@@ -46,7 +57,7 @@ class CropTest(unittest.TestCase):
 
 class ForegroundTest(unittest.TestCase):
     def test_native_grid_ignores_unevaluated_predictions(self):
-        from foreground import grid_document
+        from vision.foreground import grid_document
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/'grid.npz'
             probabilities=np.ones((3,3,3),dtype=np.float32)
@@ -56,7 +67,7 @@ class ForegroundTest(unittest.TestCase):
             self.assertEqual(result['checked_regions'][0]['cells'],[])
 
     def test_native_grid_rejects_foreign_geometry(self):
-        from foreground import grid_document
+        from vision.foreground import grid_document
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/'grid.npz'
             np.savez(path,slide_dimensions=[1536,1536],grid_step_level0=256,

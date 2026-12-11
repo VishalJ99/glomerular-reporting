@@ -1,0 +1,16 @@
+{
+  "ticket": "PER-722",
+  "source_sha256": {
+    "tools/report_review/app/js/app.js": "04718687d59d08409fa0c04cf19a86007eb3dc595c96623d0bf48842a42c7b95",
+    "tools/report_review/serve.py": "dce56dadff061d8374982025843b698f37293db17e754cdeb7fa815d9cbe78cb",
+    "tools/report_review/build_data.py": "73068a792d5b49dfb633aca1c717aadf68b945848d29cefdb77aa931e3089580",
+    "paper/appendices/app_g_rating.tex@origin/main": "55623e9c941825e19f17502a0a8b9778e075d4ecb9bf3d22de5aac33bfc97128"
+  },
+  "source_uses": {
+    "app.js": "tier labels and orthogonal contradictory flag; verdict/preference fields",
+    "serve.py": "original exported row/preference schemas; literal none versus cleared null",
+    "build_data.py": "exact blinded SHA256 ordering",
+    "app_g_rating.tex": "study scope, tier meanings and primary/alternate scanner selection"
+  },
+  "new_code": "Portable aggregate/CLI reconstruction; reuses experiments.reports.scoring.patient_weights without clinical state."
+}

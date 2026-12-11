@@ -1,0 +1,239 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "lesions",
+    "not_lesions",
+    "moved"
+  ],
+  "properties": {
+    "lesions": {
+      "type": "array",
+      "description": "the standard lesions of this family",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "definition",
+          "source",
+          "synonyms",
+          "attributes",
+          "recorded_values"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "definition": {
+            "type": "string",
+            "description": "one sentence that tells this lesion apart from the others in the family"
+          },
+          "source": {
+            "type": "string",
+            "description": "RPS ID, KBC term, Banff score, or 'pretrained'"
+          },
+          "synonyms": {
+            "type": "array",
+            "description": "every lesion name in the list that means this lesion",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "implies",
+                "reason"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "exactly as in the list"
+                },
+                "implies": {
+                  "type": "array",
+                  "description": "attribute values the name's wording carries",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "attribute",
+                      "value"
+                    ],
+                    "properties": {
+                      "attribute": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "attributes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "definition",
+                "type",
+                "unit",
+                "values"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "definition": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "ordinal",
+                    "nominal",
+                    "numeric"
+                  ]
+                },
+                "unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "for a numeric attribute, its unit; otherwise null"
+                },
+                "values": {
+                  "type": "array",
+                  "description": "in order, least to most, for an ordinal attribute; empty for a numeric attribute",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "value",
+                      "definition",
+                      "comes_from"
+                    ],
+                    "properties": {
+                      "value": {
+                        "type": "string"
+                      },
+                      "definition": {
+                        "type": "string"
+                      },
+                      "comes_from": {
+                        "type": "string",
+                        "description": "'observed', or the source that says this value exists"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "recorded_values": {
+            "type": "array",
+            "description": "every attribute value recorded with any of this lesion's synonyms",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "recorded_attribute",
+                "recorded_value",
+                "becomes",
+                "reason"
+              ],
+              "properties": {
+                "recorded_attribute": {
+                  "type": "string",
+                  "description": "exactly as in the list"
+                },
+                "recorded_value": {
+                  "type": "string",
+                  "description": "exactly as in the list"
+                },
+                "becomes": {
+                  "type": "array",
+                  "description": "the standard attribute values it becomes: usually one, more if it says several things, none if it is not an attribute of this lesion",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "attribute",
+                      "value"
+                    ],
+                    "properties": {
+                      "attribute": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "type": "string",
+                        "description": "a value on that attribute's scale, or a number for a numeric attribute"
+                      }
+                    }
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "not_lesions": {
+      "type": "array",
+      "description": "lesion names that are not glomerular lesions; their findings are left out",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "reason"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "moved": {
+      "type": "array",
+      "description": "lesion names that belong to another family",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "family",
+          "reason"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "family": {
+            "type": "string",
+            "enum": [
+              "<OTHER FAMILIES, filled in per family>"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

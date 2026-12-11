@@ -78,7 +78,13 @@ alternative input, with their different selection source stated explicitly.
 `predict` writes one-row NPZ arrays `presence`, `thresholds`, `cumulative`, and
 `anchors`; `weights/probe/schema.json` defines their columns. No identifier or
 path enters this NPZ. Feed it and the schema to `reporting` using the
-`best_probe` preset. An empty biopsy is rejected for explicit handling rather
+`best_probe` preset. Recovered released models default to `--thresholds original`:
+the independently retained original development-frozen cuts, identical across
+all 100 archived prediction rows. `--thresholds refit` selects cuts calibrated
+on the recovered development OOF predictions. Both are provided and named in
+`operating_points.json`; neither is fitted or selected using test outcomes.
+Scores come from regenerated fitted states and may differ from the paper.
+For your own newly trained models use `--thresholds refit`. An empty biopsy is rejected for explicit handling rather
 than generating an unsupported normal report.
 
 ## Training and recovery
@@ -106,7 +112,7 @@ array). `features.json` maps the three original readout basenames to your
 aligned NumPy array paths. All five folds must keep patient/repeat groups
 together. The original code chooses grouped inner validation and fits only
 outer-train labels. `your-models` contains numeric-only states, schema,
-OOF-calibrated thresholds and hashes; `private-fit` contains cohort metadata
+OOF-calibrated `thresholds_refit.npz` and hashes; `private-fit` contains cohort metadata
 and predictions and must remain private.
 
 A recovered fit is **not the original discarded fitted state**. The original
@@ -130,3 +136,13 @@ The ConvNeXt initializer is identified as Apache-2.0 by the [official model
 card](https://huggingface.co/timm/convnext_base.fb_in22k_ft_in1k_384). Keep required
 upstream notices with any downstream distribution. UNI2-h and the embedding
 backbones have separate terms; no license for them is granted by this code.
+
+Reader-owned **detector** fitting and partition-safe evaluation are documented in
+[`detector/TRAINING.md`](detector/TRAINING.md); the CLI is `python -m vision.detector.fit`.
+The frozen serial-section count/adequacy rule is in
+[`experiments/counts`](../experiments/counts/README.md).
+
+`vision.detect --stage1` accepts the released flat tensor state or the native
+`{state_dict, config}` saved by detector fitting; native config must match e05.
+Both use weights-only loading. Reader-owned licensed UNI2-h acquisition/cache
+requirements for training are in `detector/TRAINING.md`.

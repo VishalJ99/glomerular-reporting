@@ -25,7 +25,7 @@ The project-authored software is available under the [MIT licence](LICENSE). The
 
 [Installation instructions](INSTALL.md) cover the mapping, image and report-writing environments.
 
-See [reproduction.txt](reproduction.txt) for the verified paths and the versions used for this release.
+The [29 supplementary appendix tables](supplementary_appendix_tables.json) contain aggregate study results. The frozen ontology contains 74 lesions, 66 attributes and 160 values. [Ontology definitions and target order](ontology/README.md) · [Reproduction and verification](reproduction.txt)
 
 ## Try the report mapper
 

@@ -8,10 +8,7 @@ import argparse,json
 from pathlib import Path
 import numpy as np
 import torch
-try:
-    from .probe.train import _build_mil_model,unpack_mil_predictions
-except ImportError:
-    from probe.train import _build_mil_model,unpack_mil_predictions
+from .probe.train import _build_mil_model,unpack_mil_predictions
 
 
 def stain_predict(x,folder,fold,stain,device='cpu'):

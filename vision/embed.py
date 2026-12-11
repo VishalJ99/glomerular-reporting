@@ -8,12 +8,8 @@ Slides are opened one at a time; no level-zero whole-slide image is materialised
 import argparse,json
 from pathlib import Path
 import numpy as np
-try:
-    from .embedding.models import Encoder,read_lock
-    from .embedding.crops import Slide,read_crop
-except ImportError:
-    from embedding.models import Encoder,read_lock
-    from embedding.crops import Slide,read_crop
+from .embedding.models import Encoder,read_lock
+from .embedding.crops import Slide,read_crop
 
 STAINS={'H&E':0,'PAS':1,'Jones':2}
 

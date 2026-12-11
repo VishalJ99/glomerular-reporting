@@ -4,4 +4,34 @@ Prompt/settings assets: reporting/prompts.py, reporting/presets.json
 Offline command and schema: reporting/README.md
 Synthetic checks: python -m pytest reporting/test_reporting.py
 GPU generation requires the pinned cached Qwen3.5-4B snapshot and explicit --generate.
-Historical probe projection parity is pending threshold-source audit; do not infer it from synthetic checks.
+
+Reviewer-draft execution was the 8 December Prometheus RTX 6000 Ada fast-track,
+not the subsequent full Dudley RTX 3090 run. Both used the frozen e32 recipe and
+five development folds; the fast-track independently refitted the models and
+calibrated maximum-F1 thresholds on its own deterministic Prometheus dev OOF.
+The final full evaluator instead calibrated against the sealed Alex Stage-A OOF.
+Fast-track training used torch 2.6.0+cu124, seed42, TF32 disabled and
+CUBLAS_WORKSPACE_CONFIG=:4096:8. Its Stage-2 adapter converted presence and cuts
+to float32 and sliced cumulative proportions to the first n_lesions columns.
+It then applied supported_presence (28 lesions +23 attributes), removed redundant
+ancestor findings and used the revised 8f887555 writer, BF16 greedy no-thinking,
+max_new_tokens512, Qwen snapshot851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a.
+
+Read-only archived-pass verification (no inference or training): the released
+numeric projection and finding/system-prompt builders reproduce all100/100 writer
+inputs and all100/100 system prompts from the retained fast-track score arrays.
+The archived writer file hash matches the MacBook reviewer draft byte-for-byte.
+See reviewer_pass_verification.json for source file digests and aggregate checks.
+Only reviewer_dev_thresholds.json (target keys +numeric dev cuts) was exported;
+no case IDs, case maps, per-biopsy predictions, input findings or drafts retained.
+
+The later full-fit probability arrays are materially different: maximum absolute
+presence difference0.0845114. Mean/max absolute cut differences are0.00871536 /
+0.110325. Using the old cuts with final probabilities recovers only64/100 exact
+writer inputs. The two fits must remain distinct; changing cutoffs alone does not
+turn final-fit weights into reviewer-fit weights. Original per-biopsy arrays remain
+private at their source. No .pt/.pth states or model-save calls were found in the
+bounded fast-track audit; training ran within a cleaned TemporaryDirectory.
+Consequently this verifies archived reviewer-input projection, not recovery or
+rerun of the exact reviewer-trained model. The delivered trained inference weights
+and their separate replay evidence belong to the formal final fit.

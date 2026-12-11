@@ -7,10 +7,7 @@ No WSI or report upload, upstream weight download, or job submission occurs.
 import argparse,hashlib,json,os
 from pathlib import Path
 import numpy as np
-try:
-    from .probe.train import train,calibrate_thresholds
-except ImportError:
-    from probe.train import train,calibrate_thresholds
+from .probe.train import train,calibrate_thresholds
 
 READOUTS=['conchz__resize__features.npy','glopath__resize__cls.npy','conch__resize__noproj.npy']
 

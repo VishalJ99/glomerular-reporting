@@ -1,7 +1,8 @@
 Glomerular reporting release candidate
 Source study: Benchmarking Foundation Models for Ontology-Guided Glomerular Reporting in Kidney Transplant Biopsies
 Private source tracking reference: PER-722
-Source manuscript revision checked: 67397bcaad9fb1e876ea3b87ecd125f426a705fd
+Study methods initially checked at manuscript revision 67397bcaad9fb1e876ea3b87ecd125f426a705fd.
+Submission supplement checked at manuscript revision 47f178b2c9959c6f575611844c1edb7a98501bf7. supplementary_appendix_tables.json is byte-identical to artifacts/supplementary_appendix_tables.json at that revision (29 aggregate tables).
 Study code references and hashes are included with each component. This repository starts with a new Git history.
 
 Setup: follow INSTALL.md for the component being run. Work from the repository root.
@@ -20,3 +21,5 @@ Verification with private study records:
 - A fresh synthetic finding passed through the actual Qwen/Qwen3.5-4B writer, revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a, on Linux CPU. Prompt replay and projected-array unit tests also run offline.
 
 Clinical data requests go through the relevant institution. Cohort membership and original case-level predictions are outside this release. This public-facing package contains synthetic fixtures only. Upstream checkpoint terms and the fitted verifier restriction are in weights/UPSTREAM.md.
+
+Clinical recognition replay: on the prespecified 73-biopsy primary test subset, restored versus archived final recognition yielded lesion micro-F1 0.7493 versus 0.7464. This comparison used the 28 supported lesion columns and their 1,612 known reference outcomes. It is separate from the earlier predictions used to write the drafts for blinded reading.

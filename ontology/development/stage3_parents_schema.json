@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "rows"
+  ],
+  "properties": {
+    "rows": {
+      "type": "array",
+      "description": "only the rows changed or added; a standard lesion not listed keeps glomerular abnormality as its parent",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "lesion",
+          "definition",
+          "parents"
+        ],
+        "properties": {
+          "lesion": {
+            "type": "string",
+            "description": "a standard lesion name exactly as listed, or a lesion you add"
+          },
+          "definition": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "for a lesion you add; null for a standard lesion"
+          },
+          "parents": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "parent",
+                "reason"
+              ],
+              "properties": {
+                "parent": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "why the lesion is a kind of the parent, naming any source used (RPS ID, KBC term, Banff score) or that it is your own knowledge"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

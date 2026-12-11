@@ -1,0 +1,21 @@
+{
+  "n": 100,
+  "exact_writer_inputs": 100,
+  "exact_system_prompts": 100,
+  "threshold_rows_identical": true,
+  "source_hashes": {
+    "outputs/early_e32_stage2.npz": "13273459810da7b55b51e9e949fcea263bfee0101a205e479adcd4383a2979f3",
+    "outputs/early_e32_full.npz": "a2bb5f374f345a68c68a2f5f3961e0bd12c213c67e33e96726086ed6e24f1703",
+    "stage2/best_probe.json": "f387dcecee94a4737a4b928d4ac4fe50aaa09046b527f05cdefef8b5a7824e33",
+    "stage2/stage2_verbalize.py": "8f88755500cd0ced0c3f02cec7c4fa45e4b186840d1b51b94195dc12ee571176",
+    "stage2/run_fast_winners.py": "dcd965a4c9a976d2ec996ce31ff29693ac0be2df79ba02e7fbde59cd65afeb24",
+    "stage2/run_verbalize_all3.py": "cd82aec9ab04356ad01ff0b0881073275d8886934bd8a3a5f4fb3b6bf72f10b0"
+  },
+  "formal_final_comparison": {
+    "presence_max_abs_difference": 0.08451138436794281,
+    "threshold_mean_abs_difference": 0.008715360832866281,
+    "threshold_max_abs_difference": 0.11032502353191376,
+    "final_scores_reviewer_cuts_exact_payloads": 64,
+    "reviewer_scores_final_cuts_exact_payloads": 31
+  }
+}

@@ -6,7 +6,7 @@ Tensor-only detector export source SHA-256:
 5389f5cbcf5bc3620fd30700badc180f223536ddf524bfea293423db8b6ad188.
 Never copy private_fit/, feature tables, prediction dumps or licensed encoder/verifier weights into a public release.
 Compile check: python3 -m compileall -q vision.
-CPU check: cd vision && python -m unittest test_pipeline -v.
+CPU check from repository root: python -m unittest vision.test_pipeline -v.
 Actual CPU check host: cradle; Python /data/envs/qwen/bin/python; torch2.15.0+cu132.
 Synthetic checks: 4 passed, 0.029s; probability allclose atol1e-7 rtol1e-6; physical crop size/stain order; native foreground coverage and geometry.
 Private recovery infrastructure is outside this release. Reader training: python -m vision.train --help.
@@ -18,3 +18,4 @@ Strict actual checkpoint roundtrip on one heldout biopsy (352 crops,3 stains,all
 Private single-biopsy outputs, full prediction dumps and live recovery scripts remain outside release candidate.
 Whole-WSI licensed-verifier and actual upstream-encoder forwards were not verified; the separate detector environment could not import within bounded NFS checks.
 Final source checks: compileall passed; 4 CPU tests passed again in0.020s after original/refit CLI change; predict/train --help passed on Cradle existing env.
+Stage1 compatibility fix: released flat and native wrapped detector fits accepted with weights_only=True; wrapped config checked against e05. Three CPU regression tests on Cradle passed; no fit or GPU run.

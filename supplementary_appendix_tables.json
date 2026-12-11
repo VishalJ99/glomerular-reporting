@@ -1,0 +1,3322 @@
+{
+  "description": "Supplementary aggregate tables moved from the printed PDF appendix to the released code repository (MIDL 2027). Contains no patient text, identifiers, or private paths.",
+  "tables": {
+    "tab:ontology-attributes": {
+      "source_appendix": "app_a_ontology.tex",
+      "caption": "All 66 lesion-specific attributes and all 160 values. Ordinal values follow the displayed order; nominal alternatives are unordered.",
+      "columns": [
+        "Lesion",
+        "Attribute (type)",
+        "Definition and value definitions"
+      ],
+      "rows": [
+        {
+          "Lesion": "Capillary collapse with epithelial cell hyperplasia",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of how pronounced the collapse or shrinkage of the tuft is. The words some, limited and conspicuous give no grade. Values: mild: Slight degree: reported as mild, slight, minor, subtle or very mild.; moderate: Intermediate degree, between mild and severe; also the target of 'mild to moderate'.; severe: Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'."
+        },
+        {
+          "Lesion": "Capillary luminal narrowing or occlusion",
+          "Attribute (type)": "capillary luminal occlusion (ordinal)",
+          "Definition and value definitions": "How far the capillary lumen is closed, whatever the cause. A bare 'occlusion' or 'occluded', with no degree word, is complete occlusion. Values: partial (narrowing): The capillary lumen is narrowed but clearly still open.; near-occlusion: The capillary lumen is almost closed, with only a slit left.; complete occlusion: The capillary lumen is fully closed."
+        },
+        {
+          "Lesion": "Capillary wall irregularity",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft shows capillary wall irregularity. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Cellular crescent",
+          "Attribute (type)": "size (ordinal)",
+          "Definition and value definitions": "How large the crescent is, as judged subjectively by the pathologist. Values: small: Called small: it occupies only a small part of Bowman's space or of the capsular circumference.; medium: Neither small nor large.; large: Called large: it occupies much or all of Bowman's space or of the capsular circumference."
+        },
+        {
+          "Lesion": "Cellular crescent",
+          "Attribute (type)": "share of the circumference (numeric)",
+          "Definition and value definitions": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%."
+        },
+        {
+          "Lesion": "Cellular crescent",
+          "Attribute (type)": "thickness (numeric)",
+          "Definition and value definitions": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer."
+        },
+        {
+          "Lesion": "Crescent",
+          "Attribute (type)": "size (ordinal)",
+          "Definition and value definitions": "How large the crescent is, as judged subjectively by the pathologist. Values: small: Called small: it occupies only a small part of Bowman's space or of the capsular circumference.; medium: Neither small nor large.; large: Called large: it occupies much or all of Bowman's space or of the capsular circumference."
+        },
+        {
+          "Lesion": "Crescent",
+          "Attribute (type)": "share of the circumference (numeric)",
+          "Definition and value definitions": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%."
+        },
+        {
+          "Lesion": "Crescent",
+          "Attribute (type)": "thickness (numeric)",
+          "Definition and value definitions": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer."
+        },
+        {
+          "Lesion": "Endotheliosis (endothelial cell enlargement)",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of the endothelial enlargement. The words some, limited and conspicuous give no grade. Values: mild: Slight enlargement or prominence of endothelial cells.; moderate: Enlargement of intermediate degree.; marked: Pronounced enlargement."
+        },
+        {
+          "Lesion": "Endotheliosis (endothelial cell enlargement)",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the endothelial enlargement involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Endotheliosis (endothelial cell enlargement)",
+          "Attribute (type)": "capillary luminal occlusion (ordinal)",
+          "Definition and value definitions": "How far the capillary lumen is narrowed by the enlarged endothelium. Closure is coded as Glomerulitis (endocapillary hypercellularity), not here. Values: none: The capillary lumen stays open and is not narrowed.; partial (narrowing): The capillary lumen is narrowed but clearly still open."
+        },
+        {
+          "Lesion": "Extracapillary hypercellularity",
+          "Attribute (type)": "amount (ordinal)",
+          "Definition and value definitions": "How much extracapillary cellularity is seen, whether worded as a degree, an amount or the size of the area, as judged subjectively by the pathologist and without implying a share of Bowman's space. The words some, limited and conspicuous give no grade. Values: slight: A small amount or small area of excess extracapillary cells.; moderate: More than slight but not marked.; marked: Pronounced: 'prominent' or 'marked' extracapillary cellularity, or a large area."
+        },
+        {
+          "Lesion": "Extracapillary hypercellularity",
+          "Attribute (type)": "share of the circumference (numeric)",
+          "Definition and value definitions": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%."
+        },
+        {
+          "Lesion": "Extracapillary hypercellularity",
+          "Attribute (type)": "thickness (numeric)",
+          "Definition and value definitions": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer."
+        },
+        {
+          "Lesion": "Fibrocellular crescent",
+          "Attribute (type)": "size (ordinal)",
+          "Definition and value definitions": "How large the crescent is, as judged subjectively by the pathologist. Values: small: Called small: it occupies only a small part of Bowman's space or of the capsular circumference.; medium: Neither small nor large.; large: Called large: it occupies much or all of Bowman's space or of the capsular circumference."
+        },
+        {
+          "Lesion": "Fibrocellular crescent",
+          "Attribute (type)": "share of the circumference (numeric)",
+          "Definition and value definitions": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%."
+        },
+        {
+          "Lesion": "Fibrocellular crescent",
+          "Attribute (type)": "thickness (numeric)",
+          "Definition and value definitions": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer."
+        },
+        {
+          "Lesion": "Fibrous crescent",
+          "Attribute (type)": "size (ordinal)",
+          "Definition and value definitions": "How large the crescent is, as judged subjectively by the pathologist. Values: small: Called small: it occupies only a small part of Bowman's space or of the capsular circumference.; medium: Neither small nor large.; large: Called large: it occupies much or all of Bowman's space or of the capsular circumference."
+        },
+        {
+          "Lesion": "Fibrous crescent",
+          "Attribute (type)": "share of the circumference (numeric)",
+          "Definition and value definitions": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%."
+        },
+        {
+          "Lesion": "GBM duplication (double contours)",
+          "Attribute (type)": "Banff cg score (ordinal)",
+          "Definition and value definitions": "Banff chronic glomerulopathy score: the extent of GBM double contours in the most severely affected non-sclerotic, non-ischaemic glomerulus. Values: cg0: No GBM double contours by light or electron microscopy. Double contours next to segmental sclerosis or in ischaemic areas still score cg0, even when small duplications are seen.; cg1a: No double contours by light microscopy but double contours in at least 3 glomerular capillaries by electron microscopy; a finding recorded absent with this score is absent on light microscopy only.; cg1b: Double contours in 1-25% of capillary loops of the most affected non-sclerotic glomerulus by light microscopy.; cg2: Double contours in 26-50% of peripheral capillary loops of the most affected non-sclerotic glomerulus.; cg3: Double contours in more than 50% of peripheral capillary loops of the most affected non-sclerotic glomerulus."
+        },
+        {
+          "Lesion": "GBM duplication (double contours)",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft shows GBM duplication. Values: segmental: Part of the tuft (fewer than all capillary loops or segments) shows GBM duplication.; global: The whole tuft shows GBM duplication."
+        },
+        {
+          "Lesion": "GBM duplication (double contours)",
+          "Attribute (type)": "share of capillary loops involved (ordinal)",
+          "Definition and value definitions": "Proportion of the capillary loops (or of the tuft) of one glomerulus that show duplication, in the Banff cg bands. Values: 1-25% of loops: Up to a quarter of the loops: a single loop, occasional loops, short segments or a stated share of 25% or less.; 26-50% of loops: More than a quarter and up to half of the loops.; >50% of loops: More than half of the loops, including severe duplication and the whole tuft."
+        },
+        {
+          "Lesion": "GBM duplication (double contours)",
+          "Attribute (type)": "location relative to other lesions (nominal)",
+          "Definition and value definitions": "Which part of the tuft, defined by a neighbouring lesion, carries the duplication. Values: adjacent to segmental sclerosis: In or next to segmentally sclerosed (scarred, FSGS) areas.; in ischaemic areas: In ischaemic glomeruli or ischaemic parts of the tuft.; in areas of glomerulitis: In segments that also show glomerulitis.; in areas of mesangiolysis: In segments that also show mesangiolysis.; in preserved tuft away from sclerosis and ischaemia: In preserved loops, outside segmental sclerosis and ischaemic change."
+        },
+        {
+          "Lesion": "GBM lucencies (holes)",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft shows GBM lucencies. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "GBM spikes",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft shows GBM spikes. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Glomerular capillary collapse",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of how pronounced the collapse or shrinkage of the tuft is. The words some, limited and conspicuous give no grade. Values: mild: Slight degree: reported as mild, slight, minor, subtle or very mild.; moderate: Intermediate degree, between mild and severe; also the target of 'mild to moderate'.; severe: Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'."
+        },
+        {
+          "Lesion": "Glomerular capillary wall wrinkling",
+          "Attribute (type)": "type (nominal)",
+          "Definition and value definitions": "The setting the wrinkling is attributed to. Values: ischaemic-type: Wrinkling attributed to ischaemia, without visceral epithelial cell hyperplasia (RPS-003 wording).; collapsing-type: Wrinkling as part of collapse with visceral epithelial cell hyperplasia (KBC 'Capillary collapse with epithelial cell hyperplasia')."
+        },
+        {
+          "Lesion": "Glomerular capillary wall wrinkling",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of how pronounced the wrinkling is. The words some, limited and conspicuous give no grade. Values: mild: Slight degree: reported as mild, slight, minor, subtle or very mild.; moderate: Intermediate degree, between mild and severe; also the target of 'mild to moderate'.; severe: Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'."
+        },
+        {
+          "Lesion": "Glomerular congestion",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of the congestion. The words some, limited and conspicuous give no grade. Values: mild: Slight congestion.; moderate: Congestion of intermediate degree (quite congested).; marked: Pronounced congestion (markedly)."
+        },
+        {
+          "Lesion": "Glomerular fibrin",
+          "Attribute (type)": "location (nominal)",
+          "Definition and value definitions": "The compartment of the glomerulus, or of its vascular pole, in which the fibrin lies. Values: capillary lumen: Inside the glomerular capillaries, for fibrin that the report does not call a thrombus; fibrin called a thrombus is Glomerular thrombus with composition fibrin (RPS-029).; Bowman's space: In the urinary space, outside the tuft.; hilar arteriole: Inside the arteriole at the vascular pole, outside the tuft, which is an arteriolar rather than a glomerular site.; perihilar, around the arteriole: At the vascular pole around the hilar arteriole and outside its lumen and the tuft, which is an arteriolar rather than a glomerular site."
+        },
+        {
+          "Lesion": "Glomerular fibrinoid necrosis",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the fibrinoid necrosis involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Glomerular foam cells",
+          "Attribute (type)": "location (nominal)",
+          "Definition and value definitions": "Where in the glomerulus the foam cells lie. Values: endocapillary: Within capillary lumens (endocapillary, intracapillary, intraluminal).; within segmental sclerosis: Within or right next to a sclerosed segment (a scar; Segmental glomerulosclerosis).; mesangial: Within the mesangium."
+        },
+        {
+          "Lesion": "Glomerular foam cells",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the foam cell accumulation involves: part of it or all of it. Values: segmental: Foam cells in one or several segments of the tuft.; global: Foam cells throughout the tuft."
+        },
+        {
+          "Lesion": "Glomerular hypercellularity",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of the increase in cells. The words some, limited and conspicuous give no grade. Values: mild: A slight increase (mild, slightly cellular).; moderate: An increase of intermediate degree.; marked: A pronounced increase."
+        },
+        {
+          "Lesion": "Glomerular hypercellularity",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the hypercellularity involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Glomerular ischaemic change",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of how pronounced the ischaemic change is. The words some, limited and conspicuous give no grade. Values: mild: Slight degree: reported as mild, slight, minor, subtle or very mild.; moderate: Intermediate degree, between mild and severe; also the target of 'mild to moderate'.; severe: Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'."
+        },
+        {
+          "Lesion": "Glomerular ischaemic change",
+          "Attribute (type)": "chronicity (ordinal)",
+          "Definition and value definitions": "Whether the ischaemic change looks recent or long-standing. Values: acute: Recent ischaemic change without chronic features; it can include wrinkling of basement membranes.; chronic: Long-standing ischaemic change, typically with Bowman's capsule thickening, periglomerular fibrosis and wrinkled basement membranes."
+        },
+        {
+          "Lesion": "Glomerular karyorrhexis",
+          "Attribute (type)": "amount (ordinal)",
+          "Definition and value definitions": "How much nuclear debris is seen, as judged subjectively by the pathologist. The words some, limited and conspicuous give no grade. Values: few: A few fragments.; moderate: More than a few fragments but not numerous.; numerous: Many fragments; abundant nuclear debris."
+        },
+        {
+          "Lesion": "Glomerular leukocyte infiltration",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the leukocyte infiltration involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Glomerular thrombus",
+          "Attribute (type)": "composition (nominal)",
+          "Definition and value definitions": "The main material of the thrombus. Values: fibrin: Fibrin thrombus (KBC Fibrin thrombus (-i)); fibrin in a lumen that the report does not call a thrombus is Glomerular fibrin with location capillary lumen.; platelet: Platelet thrombus or platelet aggregate.; fibrin and platelets: Mixed thrombus of fibrin and platelets."
+        },
+        {
+          "Lesion": "Glomerular thrombus",
+          "Attribute (type)": "location (nominal)",
+          "Definition and value definitions": "The vessel segment in which the thrombus lies. Values: capillary loops: Peripheral glomerular capillary loops.; hilum: Hilar capillaries or the vascular pole of the glomerulus.; arteriole: The arteriole at the glomerulus (afferent and efferent arterioles cannot be told apart on histology)."
+        },
+        {
+          "Lesion": "Glomerulitis (endocapillary hypercellularity)",
+          "Attribute (type)": "Banff g score (ordinal)",
+          "Definition and value definitions": "The Banff glomerulitis score, set by the share of non-globally-sclerosed glomeruli that show segmental or global glomerulitis. Values: g0: No glomerulitis.; g1: Segmental or global glomerulitis in less than 25% of glomeruli; also 'mild glomerulitis'.; g2: Segmental or global glomerulitis in 25 to 75% of glomeruli; also 'moderate glomerulitis'.; g3: Segmental or global glomerulitis in more than 75% of glomeruli; also 'severe' or 'marked glomerulitis'."
+        },
+        {
+          "Lesion": "Glomerulitis (endocapillary hypercellularity)",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the glomerulitis (endocapillary hypercellularity) involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Glomerulitis (endocapillary hypercellularity)",
+          "Attribute (type)": "capillary luminal occlusion (ordinal)",
+          "Definition and value definitions": "How far the capillary lumen is closed by the leukocytes, enlarged endothelium or other cells. A bare 'occlusion' or 'occluded', with no degree word, is complete occlusion. Values: partial (narrowing): The capillary lumen is narrowed but clearly still open.; near-occlusion: The capillary lumen is almost closed, with only a slit left.; complete occlusion: The capillary lumen is fully closed."
+        },
+        {
+          "Lesion": "Glomerulitis (endocapillary hypercellularity)",
+          "Attribute (type)": "infiltrating cell type (nominal)",
+          "Definition and value definitions": "The kind of leukocyte that the report names as occluding the capillaries. Values: monocytes/macrophages: Monocyte-lineage cells, written as monocytoid cells, monocytes or macrophages.; mononuclear cells, not further specified: Mononuclear leukocytes without a stated lineage.; neutrophils: Polymorphonuclear leukocytes."
+        },
+        {
+          "Lesion": "Glomerulomegaly",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "How much larger than normal the glomerulus is, as the report grades it. The words some, limited and conspicuous give no grade. Values: mild: Slight enlargement, only just beyond normal size.; moderate: Clear enlargement, between slight and marked.; marked: Great enlargement, far beyond normal size."
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "Attribute (type)": "cell type (nominal)",
+          "Definition and value definitions": "The kind of leukocyte, by morphology or immunostain. Values: mononuclear cells, not further specified: Mononuclear leukocytes without a stated lineage.; monocytes/macrophages: Monocyte-lineage cells: monocytoid cells, monocytes, macrophages, CD68-positive cells.; T lymphocytes: T cells, CD3-positive.; B lymphocytes: B cells, CD20-positive.; NK cells: Natural killer cells, CD56- or NKp46-positive.; neutrophils: Polymorphonuclear neutrophils."
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "Attribute (type)": "amount (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective estimate of how many leukocytes there are. The words some, limited and conspicuous give no grade. Values: few: Occasional, scattered, scant or a few cells.; moderate: Moderate numbers of cells.; many: Many, frequent or numerous cells."
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "Attribute (type)": "count per glomerulus (numeric)",
+          "Definition and value definitions": "The number of cells of the stated type in one glomerular cross-section: the upper number of a range or of \"up to N\", N-1 for \"fewer than N\", and N+1 for \"more than N\"."
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "Attribute (type)": "location (nominal)",
+          "Definition and value definitions": "The compartment of the tuft in which the leukocytes lie. Values: capillary lumens: Within the lumens of glomerular capillary loops.; mesangium: Within the mesangium.; capillary microaneurysm: Within the lumen of a capillary microaneurysm."
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "Attribute (type)": "capillary luminal occlusion (ordinal)",
+          "Definition and value definitions": "How far the capillary lumen is closed by the leukocytes. A bare 'occlusion' or 'occluded', with no degree word, is complete occlusion. Values: none: The capillary lumen stays open and is not narrowed.; partial (narrowing): The capillary lumen is narrowed but clearly still open.; near-occlusion: The capillary lumen is almost closed, with only a slit left.; complete occlusion: The capillary lumen is fully closed."
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the leukocyte infiltration involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Ischaemic-type capillary collapse (deflation)",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of how pronounced the collapse or shrinkage of the tuft is. The words some, limited and conspicuous give no grade. Values: mild: Slight degree: reported as mild, slight, minor, subtle or very mild.; moderate: Intermediate degree, between mild and severe; also the target of 'mild to moderate'.; severe: Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'."
+        },
+        {
+          "Lesion": "Mesangial abnormality",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of the mesangial change. The words some, limited and conspicuous give no grade. Values: mild: A slight increase (words such as slight, minor, minimal, very mild).; moderate: An increase of intermediate degree.; marked: A pronounced or severe increase."
+        },
+        {
+          "Lesion": "Mesangial hypercellularity",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of the increase in mesangial cells. The words some, limited and conspicuous give no grade. Values: mild: A slight increase (words such as slight, minor, minimal).; moderate: An increase of intermediate degree.; marked: A pronounced increase."
+        },
+        {
+          "Lesion": "Mesangial hypercellularity",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the mesangial hypercellularity involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Mesangial matrix expansion",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective grade of the increase in mesangial matrix. The words some, limited and conspicuous give no grade. Values: mild: A slight increase (words such as slight, minor, minimal, very mild).; moderate: An increase of intermediate degree, the Banff mm threshold.; marked: A pronounced or severe increase."
+        },
+        {
+          "Lesion": "Mesangial matrix expansion",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the matrix increase involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Mesangial matrix expansion",
+          "Attribute (type)": "Banff mm score (ordinal)",
+          "Definition and value definitions": "The Banff mesangial matrix score, set by the share of non-sclerotic glomeruli with at least moderate matrix increase. Values: mm0: No more than mild mesangial matrix increase in any glomerulus.; mm1: At least moderate mesangial matrix increase in up to 25% of nonsclerotic glomeruli.; mm2: At least moderate mesangial matrix increase in 26% to 50% of nonsclerotic glomeruli.; mm3: At least moderate mesangial matrix increase in more than 50% of nonsclerotic glomeruli."
+        },
+        {
+          "Lesion": "Mesangiolysis",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft the mesangiolysis involves. Values: segmental: Part of the tuft, from one capillary loop or mesangial area to less than the whole.; global: The whole tuft, or nearly all of it."
+        },
+        {
+          "Lesion": "Segmental glomerulosclerosis",
+          "Attribute (type)": "size (ordinal)",
+          "Definition and value definitions": "The pathologist's subjective size of a sclerosed area within the tuft. Values: small: A small or very small sclerosed area.; large: A large sclerosed area, still less than the whole tuft."
+        },
+        {
+          "Lesion": "Segmental glomerulosclerosis",
+          "Attribute (type)": "FSGS variant (nominal)",
+          "Definition and value definitions": "Which FSGS variant the segmental scar is. The variants are mutually exclusive: a segmental scar is one of them. The collapsing variant is the lesion Capillary collapse with epithelial cell hyperplasia, a kind of both Glomerular capillary collapse and Segmental glomerulosclerosis. Values: not otherwise specified: Ordinary acellular collagenous scar with no distinguishing feature (KBC FSGS, NOS).; perihilar: At or next to the vascular pole (hilum) of the glomerulus.; tip: At the tubular pole, next to the origin of the proximal tubule.; cellular: Sclerosing segment that is hypercellular, with endocapillary cells and often foam cells or karyorrhexis (KBC FSGS, cellular variant)."
+        },
+        {
+          "Lesion": "Thickened glomerular capillary wall",
+          "Attribute (type)": "extent within a glomerulus (ordinal)",
+          "Definition and value definitions": "How much of one glomerular tuft shows capillary wall thickening. Values: segmental: Part of the tuft (fewer than all capillary loops or segments) shows capillary wall thickening.; global: The whole tuft shows capillary wall thickening."
+        },
+        {
+          "Lesion": "Thickened glomerular capillary wall",
+          "Attribute (type)": "severity (ordinal)",
+          "Definition and value definitions": "Subjective grade of how pronounced the capillary wall thickening is. The words some, limited and conspicuous give no grade. Values: mild: Slight, minor or subtle capillary wall thickening.; moderate: Clearly developed capillary wall thickening, between mild and marked.; marked: Prominent or severe capillary wall thickening."
+        },
+        {
+          "Lesion": "Visceral epithelial cell vacuolation",
+          "Attribute (type)": "location (nominal)",
+          "Definition and value definitions": "Where the affected visceral epithelial cells lie. Values: overlying a sclerosed segment: On the surface of a segmental scar or sclerosed segment (capping, RPS-020).; in Bowman's space: Lying in the urinary space, as the vacuolated cells of a Pseudocrescent or of extracapillary hypercellularity."
+        }
+      ]
+    },
+    "tab:mapping-development": {
+      "source_appendix": "app_b_mapping.tex",
+      "caption": "Development checks, kept separate from pathologist test verification.",
+      "columns": [
+        "Check",
+        "Population and judge",
+        "Observed result"
+      ],
+      "rows": [
+        {
+          "Check": "Finding extraction",
+          "Population and judge": "100 random reports; 552 mentions; independent language-model judge",
+          "Observed result": "6 missing; 1 wrong polarity; 7 dropped qualifiers; 1 misattached qualifier; 0 extra findings; 1 Banff-code issue; 0 statement-link issues"
+        },
+        {
+          "Check": "Dictionary lookup",
+          "Population and judge": "100 validation reports; 550 lookup findings and 537 mapped findings",
+          "Observed result": "488 matched: 88.7% of lookup and 90.9% of mapped findings; 416/488 matched values exact (85.2%)"
+        },
+        {
+          "Check": "Group repeatability",
+          "Population and judge": "98 validation reports with findings; three repeats",
+          "Observed result": "97% finding-pair agreement"
+        },
+        {
+          "Check": "Group audit",
+          "Population and judge": "30 random validation outputs; language-model judge",
+          "Observed result": "17 clean, 12 minor, 1 wrong"
+        },
+        {
+          "Check": "Prompt tuning",
+          "Population and judge": "Three development audit rounds; no edit retained",
+          "Observed result": "2.5, 3.8, 4.3 issues per 100 findings; 10%, 8%, 12% of reports with serious issues"
+        }
+      ]
+    },
+    "tab:mapper-frozen-audit-100": {
+      "source_appendix": "app_b_mapping.tex",
+      "caption": "Audit-100: agreement with frozen targets, not an independent clinical accuracy estimate. hF1 is per-report hierarchical F1 across 74 non-root lesions; attribute micro-F1 covers 23 supported values. Missing proportions count as disagreements.",
+      "columns": [
+        "Mapper",
+        "Lesion micro-F1",
+        "Lesion macro-F1",
+        "hF1",
+        "Attribute micro-F1",
+        "Matched proportions",
+        "All informative",
+        "Exact count"
+      ],
+      "rows": [
+        {
+          "Mapper": "Haiku 5.5 + Opus 5.5",
+          "Lesion micro-F1": "1.000",
+          "Lesion macro-F1": "1.000",
+          "hF1": "1.000",
+          "Attribute micro-F1": "1.000",
+          "Matched proportions": "584/584",
+          "All informative": "584/584",
+          "Exact count": "98/98"
+        },
+        {
+          "Mapper": "Qwen 3.5 4B",
+          "Lesion micro-F1": "0.897",
+          "Lesion macro-F1": "0.812",
+          "hF1": "0.873",
+          "Attribute micro-F1": "0.565",
+          "Matched proportions": "162/502",
+          "All informative": "162/584",
+          "Exact count": "39/98"
+        },
+        {
+          "Mapper": "Qwen 3.5 9B",
+          "Lesion micro-F1": "0.892",
+          "Lesion macro-F1": "0.902",
+          "hF1": "0.831",
+          "Attribute micro-F1": "0.570",
+          "Matched proportions": "224/502",
+          "All informative": "224/584",
+          "Exact count": "48/98"
+        },
+        {
+          "Mapper": "Qwen 3.5 35B-A3B",
+          "Lesion micro-F1": "0.906",
+          "Lesion macro-F1": "0.914",
+          "hF1": "0.862",
+          "Attribute micro-F1": "0.627",
+          "Matched proportions": "280/518",
+          "All informative": "280/584",
+          "Exact count": "55/98"
+        },
+        {
+          "Mapper": "Qwen 3.5 397B-A17B",
+          "Lesion micro-F1": "0.935",
+          "Lesion macro-F1": "0.952",
+          "hF1": "0.888",
+          "Attribute micro-F1": "0.712",
+          "Matched proportions": "486/546",
+          "All informative": "486/584",
+          "Exact count": "98/98"
+        }
+      ]
+    },
+    "tab:mapper-frozen-test-73": {
+      "source_appendix": "app_b_mapping.tex",
+      "caption": "Test-73: agreement with frozen targets, not an independent clinical accuracy estimate. hF1 is per-report hierarchical F1 across 74 non-root lesions; attribute micro-F1 covers 23 supported values. Missing proportions count as disagreements.",
+      "columns": [
+        "Mapper",
+        "Lesion micro-F1",
+        "Lesion macro-F1",
+        "hF1",
+        "Attribute micro-F1",
+        "Matched proportions",
+        "All informative",
+        "Exact count"
+      ],
+      "rows": [
+        {
+          "Mapper": "Haiku 5.5 + Opus 5.5",
+          "Lesion micro-F1": "1.000",
+          "Lesion macro-F1": "1.000",
+          "hF1": "1.000",
+          "Attribute micro-F1": "1.000",
+          "Matched proportions": "423/423",
+          "All informative": "423/423",
+          "Exact count": "72/72"
+        },
+        {
+          "Mapper": "Qwen 3.5 4B",
+          "Lesion micro-F1": "0.899",
+          "Lesion macro-F1": "0.834",
+          "hF1": "0.879",
+          "Attribute micro-F1": "0.609",
+          "Matched proportions": "123/360",
+          "All informative": "123/423",
+          "Exact count": "29/72"
+        },
+        {
+          "Mapper": "Qwen 3.5 9B",
+          "Lesion micro-F1": "0.901",
+          "Lesion macro-F1": "0.915",
+          "hF1": "0.851",
+          "Attribute micro-F1": "0.588",
+          "Matched proportions": "170/370",
+          "All informative": "170/423",
+          "Exact count": "34/72"
+        },
+        {
+          "Mapper": "Qwen 3.5 35B-A3B",
+          "Lesion micro-F1": "0.912",
+          "Lesion macro-F1": "0.922",
+          "hF1": "0.874",
+          "Attribute micro-F1": "0.675",
+          "Matched proportions": "220/376",
+          "All informative": "220/423",
+          "Exact count": "43/72"
+        },
+        {
+          "Mapper": "Qwen 3.5 397B-A17B",
+          "Lesion micro-F1": "0.941",
+          "Lesion macro-F1": "0.964",
+          "hF1": "0.905",
+          "Attribute micro-F1": "0.746",
+          "Matched proportions": "352/396",
+          "All informative": "352/423",
+          "Exact count": "72/72"
+        }
+      ]
+    },
+    "tab:mapper-runtime": {
+      "source_appendix": "app_b_mapping.tex",
+      "caption": "Mapping completion and recorded runtime across Audit-100. Hosted dollar totals are lower bounds where interrupted calls had no receipt. GPU energy and acquisition costs were not metered.",
+      "columns": [
+        "Mapper",
+        "Complete / usable",
+        "Valid / recorded calls",
+        "Call s/report",
+        "Batch wall",
+        "API cost (USD)"
+      ],
+      "rows": [
+        {
+          "Mapper": "Haiku 5.5 + Opus 5.5",
+          "Complete / usable": "100/100; 100/100",
+          "Valid / recorded calls": "261/261 saved",
+          "Call s/report": "55.3 to 55.9",
+          "Batch wall": "Not measured",
+          "API cost (USD)": "4.23 notional"
+        },
+        {
+          "Mapper": "Qwen 3.5 4B",
+          "Complete / usable": "93/100; 99/100",
+          "Valid / recorded calls": "299/339",
+          "Call s/report": "118.7",
+          "Batch wall": "38 min 34 s",
+          "API cost (USD)": "0 API fees"
+        },
+        {
+          "Mapper": "Qwen 3.5 9B",
+          "Complete / usable": "100/100; 100/100",
+          "Valid / recorded calls": "294/308",
+          "Call s/report": "22.3",
+          "Batch wall": "7 min 40 s",
+          "API cost (USD)": "$\\ge 0.937$"
+        },
+        {
+          "Mapper": "Qwen 3.5 35B-A3B",
+          "Complete / usable": "78/100; 93/100",
+          "Valid / recorded calls": "253/354",
+          "Call s/report": "467.0",
+          "Batch wall": "102 min 29 s",
+          "API cost (USD)": "0 API fees"
+        },
+        {
+          "Mapper": "Qwen 3.5 397B-A17B",
+          "Complete / usable": "100/100; 100/100",
+          "Valid / recorded calls": "429/433",
+          "Call s/report": "64.5",
+          "Batch wall": "14 min 55 s",
+          "API cost (USD)": "$\\ge 3.448$"
+        }
+      ]
+    },
+    "tab:mapper-count-format": {
+      "source_appendix": "app_b_mapping.tex",
+      "caption": "Count-format sensitivity: convert only unsigned ASCII digit strings to integers before the unchanged frozen aggregation. No generation was repeated and no ranges or qualitative quantities were changed.",
+      "columns": [
+        "Mapper",
+        "Reports",
+        "Audited count",
+        "Frozen count",
+        "Matched proportions",
+        "All informative"
+      ],
+      "rows": [
+        {
+          "Mapper": "Qwen 3.5 4B",
+          "Reports": "100",
+          "Audited count": "80/85",
+          "Frozen count": "93/98",
+          "Matched proportions": "404/502",
+          "All informative": "404/584"
+        },
+        {
+          "Mapper": "Qwen 3.5 4B",
+          "Reports": "73",
+          "Audited count": "59/63",
+          "Frozen count": "68/72",
+          "Matched proportions": "294/360",
+          "All informative": "294/423"
+        },
+        {
+          "Mapper": "Qwen 3.5 9B",
+          "Reports": "100",
+          "Audited count": "77/85",
+          "Frozen count": "85/98",
+          "Matched proportions": "364/502",
+          "All informative": "364/584"
+        },
+        {
+          "Mapper": "Qwen 3.5 9B",
+          "Reports": "73",
+          "Audited count": "58/63",
+          "Frozen count": "64/72",
+          "Matched proportions": "279/370",
+          "All informative": "279/423"
+        },
+        {
+          "Mapper": "Qwen 3.5 35B-A3B",
+          "Reports": "100",
+          "Audited count": "56/85",
+          "Frozen count": "65/98",
+          "Matched proportions": "319/518",
+          "All informative": "319/584"
+        },
+        {
+          "Mapper": "Qwen 3.5 35B-A3B",
+          "Reports": "73",
+          "Audited count": "43/63",
+          "Frozen count": "49/72",
+          "Matched proportions": "239/376",
+          "All informative": "239/423"
+        },
+        {
+          "Mapper": "Qwen 3.5 397B-A17B",
+          "Reports": "100",
+          "Audited count": "85/85",
+          "Frozen count": "98/98",
+          "Matched proportions": "486/546",
+          "All informative": "486/584"
+        },
+        {
+          "Mapper": "Qwen 3.5 397B-A17B",
+          "Reports": "73",
+          "Audited count": "63/63",
+          "Frozen count": "72/72",
+          "Matched proportions": "352/396",
+          "All informative": "352/423"
+        }
+      ]
+    },
+    "tab:detection-all-stains": {
+      "source_appendix": "app_d_detection.tex",
+      "caption": "Complete 300-slide audit by stain at recognition thresholds, including the 218 training-pool slides. It is descriptive and does not replace the 82-slide held-out result.",
+      "columns": [
+        "Stain",
+        "Slides / truth",
+        "AP",
+        "Recall (%)",
+        "One-sided LB (%)",
+        "FP/slide",
+        "Precision / F1 (%)"
+      ],
+      "rows": [
+        {
+          "Stain": "H&E",
+          "Slides / truth": "100 / 859",
+          "AP": "0.8899",
+          "Recall (%)": "98.25%",
+          "One-sided LB (%)": "97.26%",
+          "FP/slide": "6.55",
+          "Precision / F1 (%)": "56.30% / 71.59%"
+        },
+        {
+          "Stain": "PAS",
+          "Slides / truth": "100 / 1,210",
+          "AP": "0.9543",
+          "Recall (%)": "99.01%",
+          "One-sided LB (%)": "98.43%",
+          "FP/slide": "5.55",
+          "Precision / F1 (%)": "68.34% / 80.86%"
+        },
+        {
+          "Stain": "Jones",
+          "Slides / truth": "100 / 1,280",
+          "AP": "0.9335",
+          "Recall (%)": "98.36%",
+          "One-sided LB (%)": "97.78%",
+          "FP/slide": "3.91",
+          "Precision / F1 (%)": "76.30% / 85.94%"
+        },
+        {
+          "Stain": "All stains",
+          "Slides / truth": "300 / 3,349",
+          "AP": "0.9302",
+          "Recall (%)": "98.57% (3,301/3,349)",
+          "One-sided LB (%)": "98.16% ([98.07, 98.99])",
+          "FP/slide": "5.34 (med 4.0)",
+          "Precision / F1 (%)": "67.34% / 80.01%"
+        }
+      ]
+    },
+    "tab:detection-partitions": {
+      "source_appendix": "app_d_detection.tex",
+      "caption": "Audit partitions at recognition thresholds. The 218 training-pool slides never used manual audit boxes for detector training, but were not held out from the training image pool.",
+      "columns": [
+        "Population",
+        "Slides",
+        "Truth in regions",
+        "Recall (%)",
+        "Lower bound (%)",
+        "FP/slide"
+      ],
+      "rows": [
+        {
+          "Population": "Threshold-selection baseline",
+          "Slides": "51",
+          "Truth in regions": "602",
+          "Recall (%)": "97.18",
+          "Lower bound (%)": "95.95",
+          "FP/slide": "4.67"
+        },
+        {
+          "Population": "Prospective extension",
+          "Slides": "31",
+          "Truth in regions": "430",
+          "Recall (%)": "98.60",
+          "Lower bound (%)": "97.31",
+          "FP/slide": "6.61"
+        },
+        {
+          "Population": "All out-of-training",
+          "Slides": "82",
+          "Truth in regions": "1,032",
+          "Recall (%)": "97.77",
+          "Lower bound (%)": "96.83",
+          "FP/slide": "5.40"
+        },
+        {
+          "Population": "Training image pool",
+          "Slides": "218",
+          "Truth in regions": "2,317",
+          "Recall (%)": "98.92",
+          "Lower bound (%)": "98.53",
+          "FP/slide": "5.31"
+        },
+        {
+          "Population": "Complete audit",
+          "Slides": "300",
+          "Truth in regions": "3,349",
+          "Recall (%)": "98.57",
+          "Lower bound (%)": "98.16",
+          "FP/slide": "5.34"
+        }
+      ]
+    },
+    "tab:count-scanner": {
+      "source_appendix": "app_d_detection.tex",
+      "caption": "Scanner-specific counting performance. Accuracy is for the 7-glomerulus adequacy threshold.",
+      "columns": [
+        "Population",
+        "Scanner",
+        "n",
+        "MAE",
+        "Pearson r",
+        "Adequacy (%)"
+      ],
+      "rows": [
+        {
+          "Population": "Nested out-of-fold",
+          "Scanner": "Leica",
+          "n": "462",
+          "MAE": "2.75",
+          "Pearson r": "0.885",
+          "Adequacy (%)": "92.42"
+        },
+        {
+          "Population": "Nested out-of-fold",
+          "Scanner": "Philips",
+          "n": "208",
+          "MAE": "2.32",
+          "Pearson r": "0.927",
+          "Adequacy (%)": "95.67"
+        },
+        {
+          "Population": "Held-out validation",
+          "Scanner": "Leica",
+          "n": "116",
+          "MAE": "2.75",
+          "Pearson r": "0.917",
+          "Adequacy (%)": "96.55"
+        },
+        {
+          "Population": "Held-out validation",
+          "Scanner": "Philips",
+          "n": "52",
+          "MAE": "2.73",
+          "Pearson r": "0.901",
+          "Adequacy (%)": "90.39"
+        }
+      ]
+    },
+    "tab:count-sclerosis": {
+      "source_appendix": "app_d_detection.tex",
+      "caption": "Counting performance by recorded global-sclerosis fraction. MSE is in squared glomeruli. The validation export records MSE and adequacy but does not export stratum-specific MAE.",
+      "columns": [
+        "Population",
+        "Global sclerosis",
+        "n",
+        "MSE",
+        "Adequacy at 7 (%)",
+        "Adequacy at 10 (%)"
+      ],
+      "rows": [
+        {
+          "Population": "Nested out-of-fold",
+          "Global sclerosis": "0%",
+          "n": "146",
+          "MSE": "9.904",
+          "Adequacy at 7 (%)": "97.95",
+          "Adequacy at 10 (%)": "93.84"
+        },
+        {
+          "Population": "Nested out-of-fold",
+          "Global sclerosis": "Above 0 to 25%",
+          "n": "331",
+          "MSE": "20.426",
+          "Adequacy at 7 (%)": "93.35",
+          "Adequacy at 10 (%)": "91.84"
+        },
+        {
+          "Population": "Nested out-of-fold",
+          "Global sclerosis": "Above 25%",
+          "n": "185",
+          "MSE": "20.568",
+          "Adequacy at 7 (%)": "89.73",
+          "Adequacy at 10 (%)": "86.49"
+        },
+        {
+          "Population": "Nested out-of-fold",
+          "Global sclerosis": "Not recorded",
+          "n": "8",
+          "MSE": "3.875",
+          "Adequacy at 7 (%)": "100.0",
+          "Adequacy at 10 (%)": "87.5"
+        },
+        {
+          "Population": "Held-out validation",
+          "Global sclerosis": "0%",
+          "n": "45",
+          "MSE": "15.667",
+          "Adequacy at 7 (%)": "95.56",
+          "Adequacy at 10 (%)": "88.89"
+        },
+        {
+          "Population": "Held-out validation",
+          "Global sclerosis": "Above 0 to 25%",
+          "n": "84",
+          "MSE": "17.06",
+          "Adequacy at 7 (%)": "95.24",
+          "Adequacy at 10 (%)": "91.67"
+        },
+        {
+          "Population": "Held-out validation",
+          "Global sclerosis": "Above 25%",
+          "n": "39",
+          "MSE": "22.179",
+          "Adequacy at 7 (%)": "92.31",
+          "Adequacy at 10 (%)": "100.0"
+        }
+      ]
+    },
+    "tab:count-ablation": {
+      "source_appendix": "app_d_detection.tex",
+      "caption": "Exploratory counting and section-geometry sweep. MAEs are optimistic development-selected values, not held-out estimates. Exact section-copy agreement uses 204 reference slides.",
+      "columns": [
+        "Variant",
+        "Selected MAE",
+        "Exact copy agreement (%)"
+      ],
+      "rows": [
+        {
+          "Variant": "All stains; overlap union",
+          "Selected MAE": "2.576",
+          "Exact copy agreement (%)": "49.0"
+        },
+        {
+          "Variant": "H&E only",
+          "Selected MAE": "3.401",
+          "Exact copy agreement (%)": "49.0"
+        },
+        {
+          "Variant": "PAS only",
+          "Selected MAE": "3.599",
+          "Exact copy agreement (%)": "72.1"
+        },
+        {
+          "Variant": "Jones only",
+          "Selected MAE": "3.721",
+          "Exact copy agreement (%)": "63.2"
+        },
+        {
+          "Variant": "Isotropic merge, 500 um",
+          "Selected MAE": "2.725",
+          "Exact copy agreement (%)": "66.2"
+        },
+        {
+          "Variant": "Isotropic merge, 1,000 um",
+          "Selected MAE": "2.824",
+          "Exact copy agreement (%)": "72.1"
+        },
+        {
+          "Variant": "Isotropic merge, 2,000 um",
+          "Selected MAE": "3.819",
+          "Exact copy agreement (%)": "77.5"
+        },
+        {
+          "Variant": "Recall-oriented thresholds",
+          "Selected MAE": "4.443",
+          "Exact copy agreement (%)": "63.2"
+        },
+        {
+          "Variant": "Single threshold 0.90",
+          "Selected MAE": "2.678",
+          "Exact copy agreement (%)": "49.0"
+        }
+      ]
+    },
+    "tab:encoder-readouts": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "Alternate MUSK and Virchow2 readouts under routed multitask pooling. Test columns use all 98 records; these are representation sensitivities, not additional encoders.",
+      "columns": [
+        "Encoder / readout",
+        "Dev lesion AUC",
+        "Test lesion AUC",
+        "Dev attribute AUC",
+        "Dev proportion AUC"
+      ],
+      "rows": [
+        {
+          "Encoder / readout": "MUSK; class token",
+          "Dev lesion AUC": "0.788",
+          "Test lesion AUC": "0.825",
+          "Dev attribute AUC": "0.722",
+          "Dev proportion AUC": "0.796"
+        },
+        {
+          "Encoder / readout": "MUSK; multiscale",
+          "Dev lesion AUC": "0.779",
+          "Test lesion AUC": "0.826",
+          "Dev attribute AUC": "0.725",
+          "Dev proportion AUC": "0.784"
+        },
+        {
+          "Encoder / readout": "Virchow2; class token",
+          "Dev lesion AUC": "0.765",
+          "Test lesion AUC": "0.817",
+          "Dev attribute AUC": "0.714",
+          "Dev proportion AUC": "0.788"
+        },
+        {
+          "Encoder / readout": "Virchow2; class plus mean-patch",
+          "Dev lesion AUC": "0.764",
+          "Test lesion AUC": "0.826",
+          "Dev attribute AUC": "0.692",
+          "Dev proportion AUC": "0.786"
+        }
+      ]
+    },
+    "tab:resize-tile": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "Earlier development geometry experiment on UNI2-h (883 evaluable records, preceding target definition and patient split). These exploratory values are not current 28-lesion benchmark estimates. The final encoder primary encoder comparison uses resized crops.",
+      "columns": [
+        "Geometry",
+        "Lesion AUROC",
+        "Proportion AUROC",
+        "Global sclerosis correlation",
+        "Composite"
+      ],
+      "rows": [
+        {
+          "Geometry": "Resized crop",
+          "Lesion AUROC": "0.750",
+          "Proportion AUROC": "0.781",
+          "Global sclerosis correlation": "0.850",
+          "Composite": "0.720"
+        },
+        {
+          "Geometry": "Mean of native tiles",
+          "Lesion AUROC": "0.713",
+          "Proportion AUROC": "0.760",
+          "Global sclerosis correlation": "0.820",
+          "Composite": "0.696"
+        }
+      ]
+    },
+    "tab:lesion-encoders-ap": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "All-98 per-lesion average precision for all eight routed multitask encoders. Column abbreviations identify CONCH-Z, GloPath, CONCH v1, UNI2-h, H-optimus-1, MUSK class token, KEEP and Virchow2 class token.",
+      "columns": [
+        "Lesion",
+        "CZ",
+        "GloP",
+        "C1",
+        "UNI",
+        "H-opt",
+        "MUSK",
+        "KEEP",
+        "Virch"
+      ],
+      "rows": [
+        {
+          "Lesion": "Bowman's capsule abnormality",
+          "CZ": "0.311",
+          "GloP": "0.265",
+          "C1": "0.197",
+          "UNI": "0.180",
+          "H-opt": "0.164",
+          "MUSK": "0.241",
+          "KEEP": "0.133",
+          "Virch": "0.155"
+        },
+        {
+          "Lesion": "Bowman's capsule thickening",
+          "CZ": "0.417",
+          "GloP": "0.417",
+          "C1": "0.367",
+          "UNI": "0.188",
+          "H-opt": "0.200",
+          "MUSK": "0.500",
+          "KEEP": "0.129",
+          "Virch": "0.183"
+        },
+        {
+          "Lesion": "Capillary lumen abnormality",
+          "CZ": "0.977",
+          "GloP": "0.972",
+          "C1": "0.977",
+          "UNI": "0.977",
+          "H-opt": "0.974",
+          "MUSK": "0.973",
+          "KEEP": "0.975",
+          "Virch": "0.971"
+        },
+        {
+          "Lesion": "Capillary luminal narrowing or occlusion",
+          "CZ": "0.959",
+          "GloP": "0.951",
+          "C1": "0.959",
+          "UNI": "0.963",
+          "H-opt": "0.956",
+          "MUSK": "0.953",
+          "KEEP": "0.958",
+          "Virch": "0.953"
+        },
+        {
+          "Lesion": "Capillary wall abnormality",
+          "CZ": "0.648",
+          "GloP": "0.633",
+          "C1": "0.749",
+          "UNI": "0.777",
+          "H-opt": "0.694",
+          "MUSK": "0.769",
+          "KEEP": "0.770",
+          "Virch": "0.736"
+        },
+        {
+          "Lesion": "Crescent",
+          "CZ": "Not est.",
+          "GloP": "Not est.",
+          "C1": "Not est.",
+          "UNI": "Not est.",
+          "H-opt": "Not est.",
+          "MUSK": "Not est.",
+          "KEEP": "Not est.",
+          "Virch": "Not est."
+        },
+        {
+          "Lesion": "Endotheliosis (endothelial cell enlargement)",
+          "CZ": "Not est.",
+          "GloP": "Not est.",
+          "C1": "Not est.",
+          "UNI": "Not est.",
+          "H-opt": "Not est.",
+          "MUSK": "Not est.",
+          "KEEP": "Not est.",
+          "Virch": "Not est."
+        },
+        {
+          "Lesion": "Extracapillary hypercellularity",
+          "CZ": "Not est.",
+          "GloP": "Not est.",
+          "C1": "Not est.",
+          "UNI": "Not est.",
+          "H-opt": "Not est.",
+          "MUSK": "Not est.",
+          "KEEP": "Not est.",
+          "Virch": "Not est."
+        },
+        {
+          "Lesion": "GBM duplication (double contours)",
+          "CZ": "0.491",
+          "GloP": "0.464",
+          "C1": "0.494",
+          "UNI": "0.485",
+          "H-opt": "0.527",
+          "MUSK": "0.498",
+          "KEEP": "0.411",
+          "Virch": "0.494"
+        },
+        {
+          "Lesion": "Global glomerulosclerosis",
+          "CZ": "0.867",
+          "GloP": "0.854",
+          "C1": "0.863",
+          "UNI": "0.869",
+          "H-opt": "0.870",
+          "MUSK": "0.859",
+          "KEEP": "0.862",
+          "Virch": "0.864"
+        },
+        {
+          "Lesion": "Glomerular capillary collapse",
+          "CZ": "0.788",
+          "GloP": "0.864",
+          "C1": "0.785",
+          "UNI": "0.782",
+          "H-opt": "0.754",
+          "MUSK": "0.785",
+          "KEEP": "0.761",
+          "Virch": "0.782"
+        },
+        {
+          "Lesion": "Glomerular capillary wall wrinkling",
+          "CZ": "0.639",
+          "GloP": "0.679",
+          "C1": "0.724",
+          "UNI": "0.507",
+          "H-opt": "0.578",
+          "MUSK": "0.771",
+          "KEEP": "0.583",
+          "Virch": "0.632"
+        },
+        {
+          "Lesion": "Glomerular foam cells",
+          "CZ": "0.141",
+          "GloP": "0.174",
+          "C1": "0.162",
+          "UNI": "0.267",
+          "H-opt": "0.278",
+          "MUSK": "0.243",
+          "KEEP": "0.200",
+          "Virch": "0.310"
+        },
+        {
+          "Lesion": "Glomerular hypercellularity",
+          "CZ": "0.782",
+          "GloP": "0.695",
+          "C1": "0.755",
+          "UNI": "0.709",
+          "H-opt": "0.729",
+          "MUSK": "0.687",
+          "KEEP": "0.720",
+          "Virch": "0.714"
+        },
+        {
+          "Lesion": "Glomerular ischaemic change",
+          "CZ": "0.764",
+          "GloP": "0.771",
+          "C1": "0.759",
+          "UNI": "0.782",
+          "H-opt": "0.822",
+          "MUSK": "0.761",
+          "KEEP": "0.811",
+          "Virch": "0.796"
+        },
+        {
+          "Lesion": "Glomerular leukocyte infiltration",
+          "CZ": "0.743",
+          "GloP": "0.736",
+          "C1": "0.725",
+          "UNI": "0.721",
+          "H-opt": "0.763",
+          "MUSK": "0.709",
+          "KEEP": "0.693",
+          "Virch": "0.770"
+        },
+        {
+          "Lesion": "Glomerulitis (endocapillary hypercellularity)",
+          "CZ": "0.745",
+          "GloP": "0.714",
+          "C1": "0.765",
+          "UNI": "0.721",
+          "H-opt": "0.742",
+          "MUSK": "0.741",
+          "KEEP": "0.699",
+          "Virch": "0.689"
+        },
+        {
+          "Lesion": "Glomerulomegaly",
+          "CZ": "0.146",
+          "GloP": "0.062",
+          "C1": "0.216",
+          "UNI": "0.083",
+          "H-opt": "0.088",
+          "MUSK": "0.140",
+          "KEEP": "0.089",
+          "Virch": "0.068"
+        },
+        {
+          "Lesion": "Glomerulosclerosis",
+          "CZ": "0.973",
+          "GloP": "0.971",
+          "C1": "0.976",
+          "UNI": "0.974",
+          "H-opt": "0.975",
+          "MUSK": "0.970",
+          "KEEP": "0.973",
+          "Virch": "0.968"
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "CZ": "0.743",
+          "GloP": "0.735",
+          "C1": "0.725",
+          "UNI": "0.722",
+          "H-opt": "0.764",
+          "MUSK": "0.707",
+          "KEEP": "0.691",
+          "Virch": "0.766"
+        },
+        {
+          "Lesion": "Ischaemic-type capillary collapse (deflation)",
+          "CZ": "0.721",
+          "GloP": "0.657",
+          "C1": "0.683",
+          "UNI": "0.573",
+          "H-opt": "0.563",
+          "MUSK": "0.745",
+          "KEEP": "0.581",
+          "Virch": "0.631"
+        },
+        {
+          "Lesion": "Mesangial abnormality",
+          "CZ": "0.764",
+          "GloP": "0.799",
+          "C1": "0.824",
+          "UNI": "0.812",
+          "H-opt": "0.786",
+          "MUSK": "0.822",
+          "KEEP": "0.761",
+          "Virch": "0.801"
+        },
+        {
+          "Lesion": "Mesangial hypercellularity",
+          "CZ": "0.497",
+          "GloP": "0.423",
+          "C1": "0.472",
+          "UNI": "0.424",
+          "H-opt": "0.354",
+          "MUSK": "0.436",
+          "KEEP": "0.338",
+          "Virch": "0.384"
+        },
+        {
+          "Lesion": "Mesangial matrix expansion",
+          "CZ": "0.634",
+          "GloP": "0.653",
+          "C1": "0.661",
+          "UNI": "0.641",
+          "H-opt": "0.649",
+          "MUSK": "0.668",
+          "KEEP": "0.583",
+          "Virch": "0.671"
+        },
+        {
+          "Lesion": "Nodular glomerulosclerosis",
+          "CZ": "0.251",
+          "GloP": "0.458",
+          "C1": "0.351",
+          "UNI": "0.309",
+          "H-opt": "0.256",
+          "MUSK": "0.516",
+          "KEEP": "0.269",
+          "Virch": "0.395"
+        },
+        {
+          "Lesion": "Segmental glomerulosclerosis",
+          "CZ": "0.715",
+          "GloP": "0.705",
+          "C1": "0.680",
+          "UNI": "0.680",
+          "H-opt": "0.663",
+          "MUSK": "0.626",
+          "KEEP": "0.639",
+          "Virch": "0.627"
+        },
+        {
+          "Lesion": "Thickened glomerular capillary wall",
+          "CZ": "0.167",
+          "GloP": "0.500",
+          "C1": "1.000",
+          "UNI": "1.000",
+          "H-opt": "1.000",
+          "MUSK": "1.000",
+          "KEEP": "0.250",
+          "Virch": "0.500"
+        },
+        {
+          "Lesion": "Visceral epithelial cell (podocyte) abnormality",
+          "CZ": "0.750",
+          "GloP": "0.567",
+          "C1": "0.537",
+          "UNI": "0.540",
+          "H-opt": "0.556",
+          "MUSK": "0.559",
+          "KEEP": "0.553",
+          "Virch": "0.550"
+        }
+      ]
+    },
+    "tab:rare-lesions": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "Prespecified 20-lesion lower-prevalence zero-shot panel, all-98 sensitivity. Only 10 targets have both classes. The other 26 lower-prevalence ontology lesions are documented in Appendix A and are not included in this exploratory panel.",
+      "columns": [
+        "Lesion",
+        "Positive / known",
+        "AUROC",
+        "Average precision",
+        "AP / prevalence"
+      ],
+      "rows": [
+        {
+          "Lesion": "Capillary microaneurysm",
+          "Positive / known": "1/86",
+          "AUROC": "0.976",
+          "Average precision": "0.333",
+          "AP / prevalence": "28.7"
+        },
+        {
+          "Lesion": "Capillary wall irregularity",
+          "Positive / known": "0/86",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Capsular hyaline drop",
+          "Positive / known": "0/86",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Cellular crescent",
+          "Positive / known": "0/83",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Fibrous crescent",
+          "Positive / known": "0/86",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Glomerular congestion",
+          "Positive / known": "5/86",
+          "AUROC": "0.380",
+          "Average precision": "0.057",
+          "AP / prevalence": "1.0"
+        },
+        {
+          "Lesion": "Glomerular fibrin",
+          "Positive / known": "2/86",
+          "AUROC": "0.274",
+          "Average precision": "0.023",
+          "AP / prevalence": "1.0"
+        },
+        {
+          "Lesion": "Glomerular fibrinoid necrosis",
+          "Positive / known": "0/86",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Glomerular hyaline deposition",
+          "Positive / known": "0/86",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Glomerular hyalinosis",
+          "Positive / known": "0/86",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Glomerular infarction",
+          "Positive / known": "0/86",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Glomerular karyorrhexis",
+          "Positive / known": "1/86",
+          "AUROC": "0.647",
+          "Average precision": "0.032",
+          "AP / prevalence": "2.8"
+        },
+        {
+          "Lesion": "Glomerular thrombus",
+          "Positive / known": "4/83",
+          "AUROC": "0.703",
+          "Average precision": "0.349",
+          "AP / prevalence": "7.2"
+        },
+        {
+          "Lesion": "Mesangiolysis",
+          "Positive / known": "2/79",
+          "AUROC": "0.753",
+          "Average precision": "0.152",
+          "AP / prevalence": "6.0"
+        },
+        {
+          "Lesion": "Periglomerular fibrosis",
+          "Positive / known": "1/57",
+          "AUROC": "0.786",
+          "Average precision": "0.077",
+          "AP / prevalence": "4.4"
+        },
+        {
+          "Lesion": "Pseudocrescent",
+          "Positive / known": "0/83",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Tuft consolidation (solidification)",
+          "Positive / known": "2/86",
+          "AUROC": "0.774",
+          "Average precision": "0.082",
+          "AP / prevalence": "3.5"
+        },
+        {
+          "Lesion": "Visceral epithelial cell hyperplasia",
+          "Positive / known": "0/83",
+          "AUROC": "Not est.",
+          "Average precision": "Not est.",
+          "AP / prevalence": "Not est."
+        },
+        {
+          "Lesion": "Visceral epithelial cell hypertrophy",
+          "Positive / known": "1/86",
+          "AUROC": "1.000",
+          "Average precision": "1.000",
+          "AP / prevalence": "86.0"
+        },
+        {
+          "Lesion": "Visceral epithelial cell vacuolation",
+          "Positive / known": "2/86",
+          "AUROC": "0.756",
+          "Average precision": "0.523",
+          "AP / prevalence": "22.5"
+        }
+      ]
+    },
+    "tab:proportion-development": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "Complete early-fusion development proportion ladder for 28 supported lesions, using the locked cumulative-head outputs. None is the zero bin and All the top bin; the three displayed cutoffs resolve intermediate burden. The selection composite includes 32 lesion and 7 attribute-value Some/Many thresholds.",
+      "columns": [
+        "Lesion",
+        "At least Few AUC",
+        "At least Some AUC",
+        "At least Many AUC",
+        "Within-present AUC",
+        "Exact n",
+        "Exact QWK"
+      ],
+      "rows": [
+        {
+          "Lesion": "Bowman's capsule abnormality",
+          "At least Few AUC": "0.725",
+          "At least Some AUC": "0.808",
+          "At least Many AUC": "0.813",
+          "Within-present AUC": "0.739",
+          "Exact n": "508",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "Bowman's capsule thickening",
+          "At least Few AUC": "0.753",
+          "At least Some AUC": "0.805",
+          "At least Many AUC": "0.814",
+          "Within-present AUC": "0.663",
+          "Exact n": "504",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "Capillary lumen abnormality",
+          "At least Few AUC": "0.720",
+          "At least Some AUC": "0.871",
+          "At least Many AUC": "0.910",
+          "Within-present AUC": "0.863",
+          "Exact n": "760",
+          "Exact QWK": "0.530"
+        },
+        {
+          "Lesion": "Capillary luminal narrowing or occlusion",
+          "At least Few AUC": "0.744",
+          "At least Some AUC": "0.874",
+          "At least Many AUC": "0.908",
+          "Within-present AUC": "0.864",
+          "Exact n": "769",
+          "Exact QWK": "0.528"
+        },
+        {
+          "Lesion": "Capillary wall abnormality",
+          "At least Few AUC": "0.731",
+          "At least Some AUC": "0.748",
+          "At least Many AUC": "0.750",
+          "Within-present AUC": "0.645",
+          "Exact n": "502",
+          "Exact QWK": "0.184"
+        },
+        {
+          "Lesion": "Crescent",
+          "At least Few AUC": "0.889",
+          "At least Some AUC": "0.121",
+          "At least Many AUC": "Not est.",
+          "Within-present AUC": "0.083",
+          "Exact n": "726",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "Endotheliosis (endothelial cell enlargement)",
+          "At least Few AUC": "0.531",
+          "At least Some AUC": "0.717",
+          "At least Many AUC": "0.788",
+          "Within-present AUC": "0.708",
+          "Exact n": "726",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "Extracapillary hypercellularity",
+          "At least Few AUC": "0.872",
+          "At least Some AUC": "0.934",
+          "At least Many AUC": "Not est.",
+          "Within-present AUC": "0.696",
+          "Exact n": "727",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "GBM duplication (double contours)",
+          "At least Few AUC": "0.899",
+          "At least Some AUC": "0.932",
+          "At least Many AUC": "0.910",
+          "Within-present AUC": "0.725",
+          "Exact n": "781",
+          "Exact QWK": "0.195"
+        },
+        {
+          "Lesion": "Global glomerulosclerosis",
+          "At least Few AUC": "0.718",
+          "At least Some AUC": "0.928",
+          "At least Many AUC": "0.950",
+          "Within-present AUC": "0.924",
+          "Exact n": "824",
+          "Exact QWK": "0.364"
+        },
+        {
+          "Lesion": "Glomerular capillary collapse",
+          "At least Few AUC": "0.775",
+          "At least Some AUC": "0.770",
+          "At least Many AUC": "0.819",
+          "Within-present AUC": "0.647",
+          "Exact n": "358",
+          "Exact QWK": "0.289"
+        },
+        {
+          "Lesion": "Glomerular capillary wall wrinkling",
+          "At least Few AUC": "0.792",
+          "At least Some AUC": "0.773",
+          "At least Many AUC": "0.826",
+          "Within-present AUC": "0.632",
+          "Exact n": "526",
+          "Exact QWK": "0.346"
+        },
+        {
+          "Lesion": "Glomerular foam cells",
+          "At least Few AUC": "0.709",
+          "At least Some AUC": "0.668",
+          "At least Many AUC": "Not est.",
+          "Within-present AUC": "0.557",
+          "Exact n": "693",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "Glomerular hypercellularity",
+          "At least Few AUC": "0.773",
+          "At least Some AUC": "0.801",
+          "At least Many AUC": "0.891",
+          "Within-present AUC": "0.689",
+          "Exact n": "613",
+          "Exact QWK": "0.274"
+        },
+        {
+          "Lesion": "Glomerular ischaemic change",
+          "At least Few AUC": "0.734",
+          "At least Some AUC": "0.760",
+          "At least Many AUC": "0.830",
+          "Within-present AUC": "0.684",
+          "Exact n": "673",
+          "Exact QWK": "0.160"
+        },
+        {
+          "Lesion": "Glomerular leukocyte infiltration",
+          "At least Few AUC": "0.745",
+          "At least Some AUC": "0.840",
+          "At least Many AUC": "0.909",
+          "Within-present AUC": "0.727",
+          "Exact n": "700",
+          "Exact QWK": "0.372"
+        },
+        {
+          "Lesion": "Glomerulitis (endocapillary hypercellularity)",
+          "At least Few AUC": "0.803",
+          "At least Some AUC": "0.912",
+          "At least Many AUC": "0.981",
+          "Within-present AUC": "0.816",
+          "Exact n": "822",
+          "Exact QWK": "0.347"
+        },
+        {
+          "Lesion": "Glomerulomegaly",
+          "At least Few AUC": "0.791",
+          "At least Some AUC": "0.823",
+          "At least Many AUC": "0.651",
+          "Within-present AUC": "0.491",
+          "Exact n": "734",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "Glomerulosclerosis",
+          "At least Few AUC": "0.769",
+          "At least Some AUC": "0.932",
+          "At least Many AUC": "0.951",
+          "Within-present AUC": "0.923",
+          "Exact n": "821",
+          "Exact QWK": "0.573"
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "At least Few AUC": "0.746",
+          "At least Some AUC": "0.841",
+          "At least Many AUC": "0.909",
+          "Within-present AUC": "0.728",
+          "Exact n": "699",
+          "Exact QWK": "0.383"
+        },
+        {
+          "Lesion": "Ischaemic-type capillary collapse (deflation)",
+          "At least Few AUC": "0.798",
+          "At least Some AUC": "0.788",
+          "At least Many AUC": "0.830",
+          "Within-present AUC": "0.640",
+          "Exact n": "505",
+          "Exact QWK": "0.356"
+        },
+        {
+          "Lesion": "Mesangial abnormality",
+          "At least Few AUC": "0.734",
+          "At least Some AUC": "0.736",
+          "At least Many AUC": "0.862",
+          "Within-present AUC": "0.692",
+          "Exact n": "574",
+          "Exact QWK": "0.166"
+        },
+        {
+          "Lesion": "Mesangial hypercellularity",
+          "At least Few AUC": "0.780",
+          "At least Some AUC": "0.791",
+          "At least Many AUC": "0.865",
+          "Within-present AUC": "0.717",
+          "Exact n": "638",
+          "Exact QWK": "0.302"
+        },
+        {
+          "Lesion": "Mesangial matrix expansion",
+          "At least Few AUC": "0.801",
+          "At least Some AUC": "0.787",
+          "At least Many AUC": "0.864",
+          "Within-present AUC": "0.674",
+          "Exact n": "578",
+          "Exact QWK": "0.290"
+        },
+        {
+          "Lesion": "Nodular glomerulosclerosis",
+          "At least Few AUC": "0.901",
+          "At least Some AUC": "0.988",
+          "At least Many AUC": "0.984",
+          "Within-present AUC": "1.000",
+          "Exact n": "454",
+          "Exact QWK": "0.270"
+        },
+        {
+          "Lesion": "Segmental glomerulosclerosis",
+          "At least Few AUC": "0.801",
+          "At least Some AUC": "0.882",
+          "At least Many AUC": "0.923",
+          "Within-present AUC": "0.778",
+          "Exact n": "691",
+          "Exact QWK": "0.444"
+        },
+        {
+          "Lesion": "Thickened glomerular capillary wall",
+          "At least Few AUC": "0.701",
+          "At least Some AUC": "0.674",
+          "At least Many AUC": "0.540",
+          "Within-present AUC": "0.341",
+          "Exact n": "712",
+          "Exact QWK": "0.000"
+        },
+        {
+          "Lesion": "Visceral epithelial cell (podocyte) abnormality",
+          "At least Few AUC": "0.864",
+          "At least Some AUC": "0.959",
+          "At least Many AUC": "0.199",
+          "Within-present AUC": "0.870",
+          "Exact n": "729",
+          "Exact QWK": "0.000"
+        }
+      ]
+    },
+    "tab:proportion-thresholds": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "Every one of the 39 development-supported cumulative proportion thresholds, including the seven attribute-value thresholds. Development counts and early-fusion AUROC/AP come from the locked cumulative-head evaluation; the last column is all-98 test AUROC.",
+      "columns": [
+        "Target",
+        "At least",
+        "Dev positive / known",
+        "Dev AUC",
+        "Dev AP",
+        "Test AUC"
+      ],
+      "rows": [
+        {
+          "Target": "Capillary lumen abnormality",
+          "At least": "Some",
+          "Dev positive / known": "376/780",
+          "Dev AUC": "0.871",
+          "Dev AP": "0.850",
+          "Test AUC": "0.894"
+        },
+        {
+          "Target": "Capillary lumen abnormality",
+          "At least": "Many",
+          "Dev positive / known": "189/769",
+          "Dev AUC": "0.910",
+          "Dev AP": "0.771",
+          "Test AUC": "0.978"
+        },
+        {
+          "Target": "Capillary luminal narrowing or occlusion",
+          "At least": "Some",
+          "Dev positive / known": "376/787",
+          "Dev AUC": "0.874",
+          "Dev AP": "0.850",
+          "Test AUC": "0.895"
+        },
+        {
+          "Target": "Capillary luminal narrowing or occlusion",
+          "At least": "Many",
+          "Dev positive / known": "188/778",
+          "Dev AUC": "0.908",
+          "Dev AP": "0.762",
+          "Test AUC": "0.979"
+        },
+        {
+          "Target": "Capillary wall abnormality",
+          "At least": "Some",
+          "Dev positive / known": "123/515",
+          "Dev AUC": "0.748",
+          "Dev AP": "0.467",
+          "Test AUC": "0.754"
+        },
+        {
+          "Target": "Capillary wall abnormality",
+          "At least": "Many",
+          "Dev positive / known": "34/507",
+          "Dev AUC": "0.750",
+          "Dev AP": "0.237",
+          "Test AUC": "Not est."
+        },
+        {
+          "Target": "GBM duplication (double contours)",
+          "At least": "Some",
+          "Dev positive / known": "20/782",
+          "Dev AUC": "0.932",
+          "Dev AP": "0.350",
+          "Test AUC": "Not est."
+        },
+        {
+          "Target": "Global glomerulosclerosis",
+          "At least": "Some",
+          "Dev positive / known": "199/824",
+          "Dev AUC": "0.928",
+          "Dev AP": "0.797",
+          "Test AUC": "0.933"
+        },
+        {
+          "Target": "Global glomerulosclerosis",
+          "At least": "Many",
+          "Dev positive / known": "70/824",
+          "Dev AUC": "0.950",
+          "Dev AP": "0.712",
+          "Test AUC": "0.981"
+        },
+        {
+          "Target": "Glomerular capillary collapse",
+          "At least": "Some",
+          "Dev positive / known": "81/358",
+          "Dev AUC": "0.770",
+          "Dev AP": "0.495",
+          "Test AUC": "0.867"
+        },
+        {
+          "Target": "Glomerular capillary collapse",
+          "At least": "Many",
+          "Dev positive / known": "23/358",
+          "Dev AUC": "0.819",
+          "Dev AP": "0.302",
+          "Test AUC": "Not est."
+        },
+        {
+          "Target": "Glomerular capillary wall wrinkling",
+          "At least": "Some",
+          "Dev positive / known": "92/526",
+          "Dev AUC": "0.773",
+          "Dev AP": "0.459",
+          "Test AUC": "0.828"
+        },
+        {
+          "Target": "Glomerular capillary wall wrinkling",
+          "At least": "Many",
+          "Dev positive / known": "24/526",
+          "Dev AUC": "0.826",
+          "Dev AP": "0.245",
+          "Test AUC": "Not est."
+        },
+        {
+          "Target": "Glomerular hypercellularity",
+          "At least": "Some",
+          "Dev positive / known": "138/621",
+          "Dev AUC": "0.801",
+          "Dev AP": "0.562",
+          "Test AUC": "0.699"
+        },
+        {
+          "Target": "Glomerular hypercellularity",
+          "At least": "Many",
+          "Dev positive / known": "50/615",
+          "Dev AUC": "0.891",
+          "Dev AP": "0.423",
+          "Test AUC": "1.000"
+        },
+        {
+          "Target": "Glomerular ischaemic change",
+          "At least": "Some",
+          "Dev positive / known": "181/675",
+          "Dev AUC": "0.760",
+          "Dev AP": "0.555",
+          "Test AUC": "0.665"
+        },
+        {
+          "Target": "Glomerular ischaemic change",
+          "At least": "Many",
+          "Dev positive / known": "49/674",
+          "Dev AUC": "0.830",
+          "Dev AP": "0.313",
+          "Test AUC": "0.389"
+        },
+        {
+          "Target": "Glomerular leukocyte infiltration",
+          "At least": "Some",
+          "Dev positive / known": "57/703",
+          "Dev AUC": "0.840",
+          "Dev AP": "0.481",
+          "Test AUC": "0.973"
+        },
+        {
+          "Target": "Glomerulitis (endocapillary hypercellularity)",
+          "At least": "Some",
+          "Dev positive / known": "40/825",
+          "Dev AUC": "0.912",
+          "Dev AP": "0.513",
+          "Test AUC": "1.000"
+        },
+        {
+          "Target": "Glomerulomegaly",
+          "At least": "Some",
+          "Dev positive / known": "23/734",
+          "Dev AUC": "0.823",
+          "Dev AP": "0.165",
+          "Test AUC": "0.679"
+        },
+        {
+          "Target": "Glomerulosclerosis",
+          "At least": "Some",
+          "Dev positive / known": "310/828",
+          "Dev AUC": "0.932",
+          "Dev AP": "0.887",
+          "Test AUC": "0.948"
+        },
+        {
+          "Target": "Glomerulosclerosis",
+          "At least": "Many",
+          "Dev positive / known": "145/823",
+          "Dev AUC": "0.951",
+          "Dev AP": "0.786",
+          "Test AUC": "0.971"
+        },
+        {
+          "Target": "Intraglomerular leukocyte infiltration",
+          "At least": "Some",
+          "Dev positive / known": "57/702",
+          "Dev AUC": "0.841",
+          "Dev AP": "0.483",
+          "Test AUC": "0.973"
+        },
+        {
+          "Target": "Ischaemic-type capillary collapse (deflation)",
+          "At least": "Some",
+          "Dev positive / known": "81/505",
+          "Dev AUC": "0.788",
+          "Dev AP": "0.462",
+          "Test AUC": "0.885"
+        },
+        {
+          "Target": "Ischaemic-type capillary collapse (deflation)",
+          "At least": "Many",
+          "Dev positive / known": "23/505",
+          "Dev AUC": "0.830",
+          "Dev AP": "0.268",
+          "Test AUC": "Not est."
+        },
+        {
+          "Target": "Mesangial abnormality",
+          "At least": "Some",
+          "Dev positive / known": "177/584",
+          "Dev AUC": "0.736",
+          "Dev AP": "0.610",
+          "Test AUC": "0.815"
+        },
+        {
+          "Target": "Mesangial abnormality",
+          "At least": "Many",
+          "Dev positive / known": "65/578",
+          "Dev AUC": "0.862",
+          "Dev AP": "0.496",
+          "Test AUC": "0.912"
+        },
+        {
+          "Target": "Mesangial hypercellularity",
+          "At least": "Some",
+          "Dev positive / known": "98/639",
+          "Dev AUC": "0.791",
+          "Dev AP": "0.451",
+          "Test AUC": "0.758"
+        },
+        {
+          "Target": "Mesangial hypercellularity",
+          "At least": "Many",
+          "Dev positive / known": "39/639",
+          "Dev AUC": "0.865",
+          "Dev AP": "0.323",
+          "Test AUC": "1.000"
+        },
+        {
+          "Target": "Mesangial matrix expansion",
+          "At least": "Some",
+          "Dev positive / known": "107/588",
+          "Dev AUC": "0.787",
+          "Dev AP": "0.513",
+          "Test AUC": "0.765"
+        },
+        {
+          "Target": "Mesangial matrix expansion",
+          "At least": "Many",
+          "Dev positive / known": "50/584",
+          "Dev AUC": "0.864",
+          "Dev AP": "0.425",
+          "Test AUC": "0.869"
+        },
+        {
+          "Target": "Segmental glomerulosclerosis",
+          "At least": "Some",
+          "Dev positive / known": "60/692",
+          "Dev AUC": "0.882",
+          "Dev AP": "0.478",
+          "Test AUC": "0.951"
+        },
+        {
+          "Target": "Glomerular capillary wall wrinkling; type; ischaemic-type",
+          "At least": "Some",
+          "Dev positive / known": "24/408",
+          "Dev AUC": "0.776",
+          "Dev AP": "0.265",
+          "Test AUC": "0.806"
+        },
+        {
+          "Target": "Ischaemic-type capillary collapse (deflation); severity; mild",
+          "At least": "Some",
+          "Dev positive / known": "23/444",
+          "Dev AUC": "0.711",
+          "Dev AP": "0.094",
+          "Test AUC": "Not est."
+        },
+        {
+          "Target": "Mesangial abnormality; severity; mild",
+          "At least": "Some",
+          "Dev positive / known": "52/438",
+          "Dev AUC": "0.654",
+          "Dev AP": "0.212",
+          "Test AUC": "0.706"
+        },
+        {
+          "Target": "Mesangial hypercellularity; extent within a glomerulus; segmental",
+          "At least": "Some",
+          "Dev positive / known": "23/554",
+          "Dev AUC": "0.651",
+          "Dev AP": "0.076",
+          "Test AUC": "0.468"
+        },
+        {
+          "Target": "Mesangial hypercellularity; severity; mild",
+          "At least": "Some",
+          "Dev positive / known": "49/588",
+          "Dev AUC": "0.745",
+          "Dev AP": "0.182",
+          "Test AUC": "0.749"
+        },
+        {
+          "Target": "Mesangial matrix expansion; extent within a glomerulus; segmental",
+          "At least": "Some",
+          "Dev positive / known": "28/513",
+          "Dev AUC": "0.632",
+          "Dev AP": "0.094",
+          "Test AUC": "0.692"
+        },
+        {
+          "Target": "Mesangial matrix expansion; severity; mild",
+          "At least": "Some",
+          "Dev positive / known": "52/551",
+          "Dev AUC": "0.709",
+          "Dev AP": "0.191",
+          "Test AUC": "0.558"
+        }
+      ]
+    },
+    "tab:proportion-breakdown": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "Proportion ladder for all 28 supported lesions, all-98 test sensitivity. Some/Many columns use only development-supported cumulative thresholds; N/A means that threshold was not supported, and Not est. means an endpoint lacks the required test classes or exact labels. QWK is quadratic-weighted kappa on exact bins.",
+      "columns": [
+        "Lesion",
+        "At least Some AUC",
+        "At least Many AUC",
+        "Within-present AUC",
+        "Probe QWK",
+        "Zero-shot QWK"
+      ],
+      "rows": [
+        {
+          "Lesion": "Bowman's capsule abnormality",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "0.000",
+          "Zero-shot QWK": "-0.012"
+        },
+        {
+          "Lesion": "Bowman's capsule thickening",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "Not est.",
+          "Zero-shot QWK": "0.000"
+        },
+        {
+          "Lesion": "Capillary lumen abnormality",
+          "At least Some AUC": "0.894",
+          "At least Many AUC": "0.978",
+          "Within-present AUC": "0.894",
+          "Probe QWK": "0.529",
+          "Zero-shot QWK": "0.410"
+        },
+        {
+          "Lesion": "Capillary luminal narrowing or occlusion",
+          "At least Some AUC": "0.895",
+          "At least Many AUC": "0.979",
+          "Within-present AUC": "0.894",
+          "Probe QWK": "0.507",
+          "Zero-shot QWK": "0.377"
+        },
+        {
+          "Lesion": "Capillary wall abnormality",
+          "At least Some AUC": "0.754",
+          "At least Many AUC": "Not est.",
+          "Within-present AUC": "0.629",
+          "Probe QWK": "0.206",
+          "Zero-shot QWK": "0.074"
+        },
+        {
+          "Lesion": "Crescent",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "Not est.",
+          "Zero-shot QWK": "0.000"
+        },
+        {
+          "Lesion": "Endotheliosis (endothelial cell enlargement)",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "Not est.",
+          "Zero-shot QWK": "0.000"
+        },
+        {
+          "Lesion": "Extracapillary hypercellularity",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "Not est.",
+          "Zero-shot QWK": "0.000"
+        },
+        {
+          "Lesion": "GBM duplication (double contours)",
+          "At least Some AUC": "Not est.",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "0.000",
+          "Zero-shot QWK": "0.018"
+        },
+        {
+          "Lesion": "Global glomerulosclerosis",
+          "At least Some AUC": "0.933",
+          "At least Many AUC": "0.981",
+          "Within-present AUC": "0.926",
+          "Probe QWK": "0.355",
+          "Zero-shot QWK": "0.403"
+        },
+        {
+          "Lesion": "Glomerular capillary collapse",
+          "At least Some AUC": "0.867",
+          "At least Many AUC": "Not est.",
+          "Within-present AUC": "0.500",
+          "Probe QWK": "0.400",
+          "Zero-shot QWK": "0.150"
+        },
+        {
+          "Lesion": "Glomerular capillary wall wrinkling",
+          "At least Some AUC": "0.828",
+          "At least Many AUC": "Not est.",
+          "Within-present AUC": "0.400",
+          "Probe QWK": "0.248",
+          "Zero-shot QWK": "0.107"
+        },
+        {
+          "Lesion": "Glomerular foam cells",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "0.000",
+          "Zero-shot QWK": "0.000"
+        },
+        {
+          "Lesion": "Glomerular hypercellularity",
+          "At least Some AUC": "0.699",
+          "At least Many AUC": "1.000",
+          "Within-present AUC": "0.643",
+          "Probe QWK": "0.159",
+          "Zero-shot QWK": "0.054"
+        },
+        {
+          "Lesion": "Glomerular ischaemic change",
+          "At least Some AUC": "0.665",
+          "At least Many AUC": "0.389",
+          "Within-present AUC": "0.583",
+          "Probe QWK": "-0.001",
+          "Zero-shot QWK": "0.101"
+        },
+        {
+          "Lesion": "Glomerular leukocyte infiltration",
+          "At least Some AUC": "0.973",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "0.909",
+          "Probe QWK": "0.467",
+          "Zero-shot QWK": "0.020"
+        },
+        {
+          "Lesion": "Glomerulitis (endocapillary hypercellularity)",
+          "At least Some AUC": "1.000",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "1.000",
+          "Probe QWK": "0.363",
+          "Zero-shot QWK": "0.061"
+        },
+        {
+          "Lesion": "Glomerulomegaly",
+          "At least Some AUC": "0.679",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "0.500",
+          "Probe QWK": "0.000",
+          "Zero-shot QWK": "0.034"
+        },
+        {
+          "Lesion": "Glomerulosclerosis",
+          "At least Some AUC": "0.948",
+          "At least Many AUC": "0.971",
+          "Within-present AUC": "0.935",
+          "Probe QWK": "0.646",
+          "Zero-shot QWK": "0.642"
+        },
+        {
+          "Lesion": "Intraglomerular leukocyte infiltration",
+          "At least Some AUC": "0.973",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "0.909",
+          "Probe QWK": "0.467",
+          "Zero-shot QWK": "0.032"
+        },
+        {
+          "Lesion": "Ischaemic-type capillary collapse (deflation)",
+          "At least Some AUC": "0.885",
+          "At least Many AUC": "Not est.",
+          "Within-present AUC": "0.500",
+          "Probe QWK": "0.425",
+          "Zero-shot QWK": "0.079"
+        },
+        {
+          "Lesion": "Mesangial abnormality",
+          "At least Some AUC": "0.815",
+          "At least Many AUC": "0.912",
+          "Within-present AUC": "0.709",
+          "Probe QWK": "0.215",
+          "Zero-shot QWK": "0.065"
+        },
+        {
+          "Lesion": "Mesangial hypercellularity",
+          "At least Some AUC": "0.758",
+          "At least Many AUC": "1.000",
+          "Within-present AUC": "0.625",
+          "Probe QWK": "0.227",
+          "Zero-shot QWK": "0.069"
+        },
+        {
+          "Lesion": "Mesangial matrix expansion",
+          "At least Some AUC": "0.765",
+          "At least Many AUC": "0.869",
+          "Within-present AUC": "0.545",
+          "Probe QWK": "0.316",
+          "Zero-shot QWK": "0.072"
+        },
+        {
+          "Lesion": "Nodular glomerulosclerosis",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "0.000",
+          "Zero-shot QWK": "-0.005"
+        },
+        {
+          "Lesion": "Segmental glomerulosclerosis",
+          "At least Some AUC": "0.951",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "0.935",
+          "Probe QWK": "0.225",
+          "Zero-shot QWK": "0.110"
+        },
+        {
+          "Lesion": "Thickened glomerular capillary wall",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "Not est.",
+          "Zero-shot QWK": "0.000"
+        },
+        {
+          "Lesion": "Visceral epithelial cell (podocyte) abnormality",
+          "At least Some AUC": "N/A",
+          "At least Many AUC": "N/A",
+          "Within-present AUC": "Not est.",
+          "Probe QWK": "0.000",
+          "Zero-shot QWK": "0.014"
+        }
+      ]
+    },
+    "tab:tree-dev": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "Development cross-validation: complete tree-constraint and pooling comparison. Plain F1 and hierarchical F1 are per-biopsy means for the 28 supported lesions; violation rates are percentages.",
+      "columns": [
+        "Encoder",
+        "Variant",
+        "Leaf AUC",
+        "Plain F1",
+        "Hierarchical F1",
+        "Violation (%)"
+      ],
+      "rows": [
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Independent all-target heads",
+          "Leaf AUC": "0.806",
+          "Plain F1": "0.684",
+          "Hierarchical F1": "0.675",
+          "Violation (%)": "1.69"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Independent all-target heads",
+          "Leaf AUC": "0.780",
+          "Plain F1": "0.664",
+          "Hierarchical F1": "0.654",
+          "Violation (%)": "2.91"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "All-target heads; upward maximum",
+          "Leaf AUC": "0.806",
+          "Plain F1": "0.663",
+          "Hierarchical F1": "0.652",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "All-target heads; upward maximum",
+          "Leaf AUC": "0.780",
+          "Plain F1": "0.650",
+          "Hierarchical F1": "0.638",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Leaf-only heads; raw",
+          "Leaf AUC": "0.799",
+          "Plain F1": "0.241",
+          "Hierarchical F1": "0.588",
+          "Violation (%)": "22.01"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Leaf-only heads; raw",
+          "Leaf AUC": "0.777",
+          "Plain F1": "0.223",
+          "Hierarchical F1": "0.549",
+          "Violation (%)": "22.99"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Leaf-only heads; roll-up",
+          "Leaf AUC": "0.799",
+          "Plain F1": "0.677",
+          "Hierarchical F1": "0.667",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Leaf-only heads; roll-up",
+          "Leaf AUC": "0.777",
+          "Plain F1": "0.652",
+          "Hierarchical F1": "0.641",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Conditional hierarchy",
+          "Leaf AUC": "0.799",
+          "Plain F1": "0.658",
+          "Hierarchical F1": "0.647",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Conditional hierarchy",
+          "Leaf AUC": "0.759",
+          "Plain F1": "0.649",
+          "Hierarchical F1": "0.638",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask hierarchy; raw",
+          "Leaf AUC": "0.820",
+          "Plain F1": "0.678",
+          "Hierarchical F1": "0.664",
+          "Violation (%)": "1.65"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask hierarchy; raw",
+          "Leaf AUC": "0.778",
+          "Plain F1": "0.651",
+          "Hierarchical F1": "0.643",
+          "Violation (%)": "2.89"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask hierarchy; upward maximum",
+          "Leaf AUC": "0.820",
+          "Plain F1": "0.662",
+          "Hierarchical F1": "0.646",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask hierarchy; upward maximum",
+          "Leaf AUC": "0.778",
+          "Plain F1": "0.646",
+          "Hierarchical F1": "0.631",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; raw; penalty 1.0",
+          "Leaf AUC": "0.820",
+          "Plain F1": "0.678",
+          "Hierarchical F1": "0.665",
+          "Violation (%)": "1.83"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; raw; penalty 5.0",
+          "Leaf AUC": "0.820",
+          "Plain F1": "0.684",
+          "Hierarchical F1": "0.673",
+          "Violation (%)": "1.47"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; raw; penalty 1.0",
+          "Leaf AUC": "0.786",
+          "Plain F1": "0.658",
+          "Hierarchical F1": "0.649",
+          "Violation (%)": "1.61"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; raw; penalty 5.0",
+          "Leaf AUC": "0.781",
+          "Plain F1": "0.659",
+          "Hierarchical F1": "0.648",
+          "Violation (%)": "2.58"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; upward maximum; penalty 1.0",
+          "Leaf AUC": "0.820",
+          "Plain F1": "0.661",
+          "Hierarchical F1": "0.647",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; upward maximum; penalty 5.0",
+          "Leaf AUC": "0.820",
+          "Plain F1": "0.666",
+          "Hierarchical F1": "0.654",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; upward maximum; penalty 1.0",
+          "Leaf AUC": "0.786",
+          "Plain F1": "0.651",
+          "Hierarchical F1": "0.638",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; upward maximum; penalty 5.0",
+          "Leaf AUC": "0.781",
+          "Plain F1": "0.648",
+          "Hierarchical F1": "0.636",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Gated attention",
+          "Leaf AUC": "0.805",
+          "Plain F1": "0.686",
+          "Hierarchical F1": "0.677",
+          "Violation (%)": "1.73"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Gated attention",
+          "Leaf AUC": "0.750",
+          "Plain F1": "0.658",
+          "Hierarchical F1": "0.646",
+          "Violation (%)": "1.81"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Mean pooling",
+          "Leaf AUC": "0.740",
+          "Plain F1": "0.657",
+          "Hierarchical F1": "0.649",
+          "Violation (%)": "2.18"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Mean pooling",
+          "Leaf AUC": "0.727",
+          "Plain F1": "0.633",
+          "Hierarchical F1": "0.624",
+          "Violation (%)": "2.96"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Routed linear",
+          "Leaf AUC": "0.811",
+          "Plain F1": "0.686",
+          "Hierarchical F1": "0.677",
+          "Violation (%)": "1.64"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Routed linear",
+          "Leaf AUC": "0.776",
+          "Plain F1": "0.671",
+          "Hierarchical F1": "0.662",
+          "Violation (%)": "2.42"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Routed multitask",
+          "Leaf AUC": "0.827",
+          "Plain F1": "0.684",
+          "Hierarchical F1": "0.671",
+          "Violation (%)": "1.63"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Routed multitask",
+          "Leaf AUC": "0.791",
+          "Plain F1": "0.661",
+          "Hierarchical F1": "0.653",
+          "Violation (%)": "2.73"
+        }
+      ]
+    },
+    "tab:tree-test": {
+      "source_appendix": "app_e_findings.tex",
+      "caption": "All-98 test sensitivity: complete tree-constraint and pooling comparison. Plain F1 and hierarchical F1 are per-biopsy means for the 28 supported lesions; violation rates are percentages.",
+      "columns": [
+        "Encoder",
+        "Variant",
+        "Leaf AUC",
+        "Plain F1",
+        "Hierarchical F1",
+        "Violation (%)"
+      ],
+      "rows": [
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Leaf-only heads; raw",
+          "Leaf AUC": "0.849",
+          "Plain F1": "0.209",
+          "Hierarchical F1": "0.557",
+          "Violation (%)": "16.84"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Leaf-only heads; roll-up",
+          "Leaf AUC": "0.849",
+          "Plain F1": "0.649",
+          "Hierarchical F1": "0.642",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Independent all-target heads",
+          "Leaf AUC": "0.847",
+          "Plain F1": "0.658",
+          "Hierarchical F1": "0.644",
+          "Violation (%)": "1.37"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "All-target heads; upward maximum",
+          "Leaf AUC": "0.847",
+          "Plain F1": "0.639",
+          "Hierarchical F1": "0.632",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Conditional hierarchy",
+          "Leaf AUC": "0.845",
+          "Plain F1": "0.632",
+          "Hierarchical F1": "0.626",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask hierarchy; raw",
+          "Leaf AUC": "0.877",
+          "Plain F1": "0.665",
+          "Hierarchical F1": "0.661",
+          "Violation (%)": "1.45"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask hierarchy; upward maximum",
+          "Leaf AUC": "0.877",
+          "Plain F1": "0.644",
+          "Hierarchical F1": "0.640",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; raw; penalty 1",
+          "Leaf AUC": "0.873",
+          "Plain F1": "0.667",
+          "Hierarchical F1": "0.667",
+          "Violation (%)": "1.14"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; upward maximum; penalty 1",
+          "Leaf AUC": "0.873",
+          "Plain F1": "0.653",
+          "Hierarchical F1": "0.650",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; raw; penalty 5",
+          "Leaf AUC": "0.875",
+          "Plain F1": "0.657",
+          "Hierarchical F1": "0.655",
+          "Violation (%)": "0.98"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Multitask penalty; upward maximum; penalty 5",
+          "Leaf AUC": "0.875",
+          "Plain F1": "0.646",
+          "Hierarchical F1": "0.642",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Gated attention",
+          "Leaf AUC": "0.832",
+          "Plain F1": "0.684",
+          "Hierarchical F1": "0.680",
+          "Violation (%)": "1.65"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Mean pooling",
+          "Leaf AUC": "0.798",
+          "Plain F1": "0.660",
+          "Hierarchical F1": "0.651",
+          "Violation (%)": "0.78"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Routed linear",
+          "Leaf AUC": "0.862",
+          "Plain F1": "0.674",
+          "Hierarchical F1": "0.669",
+          "Violation (%)": "0.86"
+        },
+        {
+          "Encoder": "CONCH-Z",
+          "Variant": "Routed multitask",
+          "Leaf AUC": "0.868",
+          "Plain F1": "0.667",
+          "Hierarchical F1": "0.670",
+          "Violation (%)": "1.61"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Leaf-only heads; raw",
+          "Leaf AUC": "0.847",
+          "Plain F1": "0.204",
+          "Hierarchical F1": "0.522",
+          "Violation (%)": "23.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Leaf-only heads; roll-up",
+          "Leaf AUC": "0.847",
+          "Plain F1": "0.634",
+          "Hierarchical F1": "0.625",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Independent all-target heads",
+          "Leaf AUC": "0.843",
+          "Plain F1": "0.652",
+          "Hierarchical F1": "0.640",
+          "Violation (%)": "2.32"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "All-target heads; upward maximum",
+          "Leaf AUC": "0.843",
+          "Plain F1": "0.634",
+          "Hierarchical F1": "0.625",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Conditional hierarchy",
+          "Leaf AUC": "0.832",
+          "Plain F1": "0.606",
+          "Hierarchical F1": "0.595",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask hierarchy; raw",
+          "Leaf AUC": "0.828",
+          "Plain F1": "0.621",
+          "Hierarchical F1": "0.604",
+          "Violation (%)": "3.06"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask hierarchy; upward maximum",
+          "Leaf AUC": "0.828",
+          "Plain F1": "0.618",
+          "Hierarchical F1": "0.607",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; raw; penalty 1",
+          "Leaf AUC": "0.829",
+          "Plain F1": "0.643",
+          "Hierarchical F1": "0.644",
+          "Violation (%)": "1.26"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; upward maximum; penalty 1",
+          "Leaf AUC": "0.829",
+          "Plain F1": "0.636",
+          "Hierarchical F1": "0.630",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; raw; penalty 5",
+          "Leaf AUC": "0.837",
+          "Plain F1": "0.618",
+          "Hierarchical F1": "0.605",
+          "Violation (%)": "2.28"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Multitask penalty; upward maximum; penalty 5",
+          "Leaf AUC": "0.837",
+          "Plain F1": "0.616",
+          "Hierarchical F1": "0.605",
+          "Violation (%)": "0.00"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Gated attention",
+          "Leaf AUC": "0.836",
+          "Plain F1": "0.625",
+          "Hierarchical F1": "0.602",
+          "Violation (%)": "3.49"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Mean pooling",
+          "Leaf AUC": "0.796",
+          "Plain F1": "0.631",
+          "Hierarchical F1": "0.604",
+          "Violation (%)": "3.06"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Routed linear",
+          "Leaf AUC": "0.841",
+          "Plain F1": "0.626",
+          "Hierarchical F1": "0.617",
+          "Violation (%)": "2.63"
+        },
+        {
+          "Encoder": "UNI2-h",
+          "Variant": "Routed multitask",
+          "Leaf AUC": "0.834",
+          "Plain F1": "0.640",
+          "Hierarchical F1": "0.644",
+          "Violation (%)": "1.81"
+        }
+      ]
+    },
+    "tab:bleu-leica": {
+      "source_appendix": "app_f_reports.tex",
+      "caption": "Test-73, Leica swap: all 14 lexical evaluations with 53-group 95% intervals. Pooled and per-biopsy BLEU-4 use different averaging rules.",
+      "columns": [
+        "Configuration",
+        "ROUGE-L F1",
+        "Pooled BLEU-4",
+        "Per-biopsy BLEU-4"
+      ],
+      "rows": [
+        {
+          "Configuration": "Oracle Ceiling",
+          "ROUGE-L F1": "0.1640 [0.1522, 0.1757]",
+          "Pooled BLEU-4": "0.0049 [0.0036, 0.0063]",
+          "Per-biopsy BLEU-4": "0.0284 [0.0240, 0.0328]"
+        },
+        {
+          "Configuration": "Early-fusion probe + writer",
+          "ROUGE-L F1": "0.1353 [0.1240, 0.1463]",
+          "Pooled BLEU-4": "0.0050 [0.0036, 0.0065]",
+          "Per-biopsy BLEU-4": "0.0286 [0.0249, 0.0327]"
+        },
+        {
+          "Configuration": "Typical-Section Floor",
+          "ROUGE-L F1": "0.1509 [0.1401, 0.1619]",
+          "Pooled BLEU-4": "0.0022 [0.0015, 0.0033]",
+          "Per-biopsy BLEU-4": "0.0346 [0.0317, 0.0374]"
+        },
+        {
+          "Configuration": "Zero-shot CONCH-Z + writer",
+          "ROUGE-L F1": "0.0882 [0.0798, 0.0965]",
+          "Pooled BLEU-4": "0.0019 [0.0014, 0.0024]",
+          "Per-biopsy BLEU-4": "0.0128 [0.0119, 0.0138]"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, direct",
+          "ROUGE-L F1": "0.0465 [0.0433, 0.0503]",
+          "Pooled BLEU-4": "0.0038 [0.0032, 0.0044]",
+          "Per-biopsy BLEU-4": "0.0053 [0.0048, 0.0059]"
+        },
+        {
+          "Configuration": "GPT-6.2-sol, direct",
+          "ROUGE-L F1": "0.1398 [0.1322, 0.1486]",
+          "Pooled BLEU-4": "0.0125 [0.0096, 0.0152]",
+          "Per-biopsy BLEU-4": "0.0231 [0.0214, 0.0252]"
+        },
+        {
+          "Configuration": "Gemma 4 26B, direct",
+          "ROUGE-L F1": "0.0730 [0.0671, 0.0785]",
+          "Pooled BLEU-4": "0.0034 [0.0023, 0.0047]",
+          "Per-biopsy BLEU-4": "0.0085 [0.0076, 0.0095]"
+        },
+        {
+          "Configuration": "MedGemma 2 26B, direct",
+          "ROUGE-L F1": "0.1434 [0.1311, 0.1555]",
+          "Pooled BLEU-4": "0.0166 [0.0117, 0.0217]",
+          "Per-biopsy BLEU-4": "0.0279 [0.0232, 0.0333]"
+        },
+        {
+          "Configuration": "Qwen 3.5 35B, direct",
+          "ROUGE-L F1": "0.0944 [0.0874, 0.1020]",
+          "Pooled BLEU-4": "0.0088 [0.0066, 0.0115]",
+          "Per-biopsy BLEU-4": "0.0137 [0.0120, 0.0159]"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, ontology + writer",
+          "ROUGE-L F1": "0.0930 [0.0854, 0.1007]",
+          "Pooled BLEU-4": "0.0022 [0.0016, 0.0028]",
+          "Per-biopsy BLEU-4": "0.0152 [0.0141, 0.0163]"
+        },
+        {
+          "Configuration": "GPT-6.2-sol, ontology + writer",
+          "ROUGE-L F1": "0.0846 [0.0779, 0.0918]",
+          "Pooled BLEU-4": "0.0022 [0.0016, 0.0028]",
+          "Per-biopsy BLEU-4": "0.0154 [0.0144, 0.0163]"
+        },
+        {
+          "Configuration": "Gemma 4 26B, ontology + writer",
+          "ROUGE-L F1": "0.1203 [0.1120, 0.1285]",
+          "Pooled BLEU-4": "0.0031 [0.0024, 0.0041]",
+          "Per-biopsy BLEU-4": "0.0246 [0.0229, 0.0263]"
+        },
+        {
+          "Configuration": "MedGemma 2 26B, ontology + writer",
+          "ROUGE-L F1": "0.1032 [0.0950, 0.1114]",
+          "Pooled BLEU-4": "0.0025 [0.0019, 0.0032]",
+          "Per-biopsy BLEU-4": "0.0193 [0.0182, 0.0204]"
+        },
+        {
+          "Configuration": "Qwen 3.5 35B, ontology + writer",
+          "ROUGE-L F1": "0.1082 [0.0994, 0.1175]",
+          "Pooled BLEU-4": "0.0025 [0.0019, 0.0033]",
+          "Per-biopsy BLEU-4": "0.0195 [0.0182, 0.0211]"
+        }
+      ]
+    },
+    "tab:bleu-all98": {
+      "source_appendix": "app_f_reports.tex",
+      "caption": "All 98 evaluable test records: all 14 lexical evaluations with 53-group 95% intervals. Pooled and per-biopsy BLEU-4 use different averaging rules.",
+      "columns": [
+        "Configuration",
+        "ROUGE-L F1",
+        "Pooled BLEU-4",
+        "Per-biopsy BLEU-4"
+      ],
+      "rows": [
+        {
+          "Configuration": "Oracle Ceiling",
+          "ROUGE-L F1": "0.1639 [0.1528, 0.1752]",
+          "Pooled BLEU-4": "0.0050 [0.0033, 0.0064]",
+          "Per-biopsy BLEU-4": "0.0277 [0.0234, 0.0323]"
+        },
+        {
+          "Configuration": "Early-fusion probe + writer",
+          "ROUGE-L F1": "0.1362 [0.1267, 0.1462]",
+          "Pooled BLEU-4": "0.0043 [0.0031, 0.0056]",
+          "Per-biopsy BLEU-4": "0.0278 [0.0241, 0.0317]"
+        },
+        {
+          "Configuration": "Typical-Section Floor",
+          "ROUGE-L F1": "0.1526 [0.1415, 0.1642]",
+          "Pooled BLEU-4": "0.0018 [0.0013, 0.0027]",
+          "Per-biopsy BLEU-4": "0.0340 [0.0309, 0.0372]"
+        },
+        {
+          "Configuration": "Zero-shot CONCH-Z + writer",
+          "ROUGE-L F1": "0.0883 [0.0810, 0.0961]",
+          "Pooled BLEU-4": "0.0018 [0.0012, 0.0022]",
+          "Per-biopsy BLEU-4": "0.0130 [0.0121, 0.0139]"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, direct",
+          "ROUGE-L F1": "0.0461 [0.0430, 0.0499]",
+          "Pooled BLEU-4": "0.0036 [0.0031, 0.0043]",
+          "Per-biopsy BLEU-4": "0.0053 [0.0048, 0.0058]"
+        },
+        {
+          "Configuration": "GPT-6.2-sol, direct",
+          "ROUGE-L F1": "0.1395 [0.1321, 0.1473]",
+          "Pooled BLEU-4": "0.0120 [0.0094, 0.0142]",
+          "Per-biopsy BLEU-4": "0.0227 [0.0212, 0.0244]"
+        },
+        {
+          "Configuration": "Gemma 4 26B, direct",
+          "ROUGE-L F1": "0.0739 [0.0686, 0.0794]",
+          "Pooled BLEU-4": "0.0041 [0.0030, 0.0055]",
+          "Per-biopsy BLEU-4": "0.0089 [0.0080, 0.0101]"
+        },
+        {
+          "Configuration": "MedGemma 2 26B, direct",
+          "ROUGE-L F1": "0.1436 [0.1321, 0.1544]",
+          "Pooled BLEU-4": "0.0176 [0.0127, 0.0227]",
+          "Per-biopsy BLEU-4": "0.0283 [0.0235, 0.0334]"
+        },
+        {
+          "Configuration": "Qwen 3.5 35B, direct",
+          "ROUGE-L F1": "0.0959 [0.0883, 0.1042]",
+          "Pooled BLEU-4": "0.0087 [0.0066, 0.0110]",
+          "Per-biopsy BLEU-4": "0.0139 [0.0120, 0.0162]"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, ontology + writer",
+          "ROUGE-L F1": "0.0947 [0.0873, 0.1022]",
+          "Pooled BLEU-4": "0.0021 [0.0014, 0.0026]",
+          "Per-biopsy BLEU-4": "0.0154 [0.0143, 0.0165]"
+        },
+        {
+          "Configuration": "GPT-6.2-sol, ontology + writer",
+          "ROUGE-L F1": "0.0848 [0.0786, 0.0910]",
+          "Pooled BLEU-4": "0.0022 [0.0014, 0.0028]",
+          "Per-biopsy BLEU-4": "0.0152 [0.0143, 0.0162]"
+        },
+        {
+          "Configuration": "Gemma 4 26B, ontology + writer",
+          "ROUGE-L F1": "0.1198 [0.1123, 0.1271]",
+          "Pooled BLEU-4": "0.0030 [0.0021, 0.0040]",
+          "Per-biopsy BLEU-4": "0.0242 [0.0228, 0.0256]"
+        },
+        {
+          "Configuration": "MedGemma 2 26B, ontology + writer",
+          "ROUGE-L F1": "0.1026 [0.0952, 0.1099]",
+          "Pooled BLEU-4": "0.0023 [0.0017, 0.0031]",
+          "Per-biopsy BLEU-4": "0.0192 [0.0183, 0.0202]"
+        },
+        {
+          "Configuration": "Qwen 3.5 35B, ontology + writer",
+          "ROUGE-L F1": "0.1090 [0.1011, 0.1174]",
+          "Pooled BLEU-4": "0.0024 [0.0017, 0.0032]",
+          "Per-biopsy BLEU-4": "0.0194 [0.0182, 0.0207]"
+        }
+      ]
+    },
+    "tab:floor-minus-lexical": {
+      "source_appendix": "app_f_reports.tex",
+      "caption": "Floor minus VLM: every saved Test-73 paired comparison for lexical endpoints. Entries are differences with 95% intervals; no multiplicity adjustment was applied.",
+      "columns": [
+        "Comparator",
+        "ROUGE-L",
+        "Pooled BLEU-4",
+        "Per-biopsy BLEU-4"
+      ],
+      "rows": [
+        {
+          "Comparator": "Claude Opus 5.5, direct",
+          "ROUGE-L": "0.1077 [0.0976, 0.1186]",
+          "Pooled BLEU-4": "-0.0014 [-0.0024, 0.0000]",
+          "Per-biopsy BLEU-4": "0.0295 [0.0265, 0.0324]"
+        },
+        {
+          "Comparator": "Claude Opus 5.5, ontology + writer",
+          "ROUGE-L": "0.0580 [0.0496, 0.0680]",
+          "Pooled BLEU-4": "0.0002 [-0.0005, 0.0015]",
+          "Per-biopsy BLEU-4": "0.0194 [0.0165, 0.0225]"
+        },
+        {
+          "Comparator": "GPT-6.2-sol, direct",
+          "ROUGE-L": "0.0144 [0.0036, 0.0256]",
+          "Pooled BLEU-4": "-0.0111 [-0.0135, -0.0084]",
+          "Per-biopsy BLEU-4": "0.0114 [0.0077, 0.0148]"
+        },
+        {
+          "Comparator": "GPT-6.2-sol, ontology + writer",
+          "ROUGE-L": "0.0674 [0.0595, 0.0763]",
+          "Pooled BLEU-4": "-0.0000 [-0.0006, 0.0013]",
+          "Per-biopsy BLEU-4": "0.0195 [0.0164, 0.0227]"
+        },
+        {
+          "Comparator": "Gemma 4 26B, direct",
+          "ROUGE-L": "0.0786 [0.0683, 0.0900]",
+          "Pooled BLEU-4": "-0.0020 [-0.0037, -0.0005]",
+          "Per-biopsy BLEU-4": "0.0256 [0.0225, 0.0288]"
+        },
+        {
+          "Comparator": "Gemma 4 26B, ontology + writer",
+          "ROUGE-L": "0.0329 [0.0248, 0.0417]",
+          "Pooled BLEU-4": "-0.0008 [-0.0018, 0.0005]",
+          "Per-biopsy BLEU-4": "0.0111 [0.0078, 0.0146]"
+        },
+        {
+          "Comparator": "MedGemma 2 26B, direct",
+          "ROUGE-L": "0.0123 [-0.0023, 0.0267]",
+          "Pooled BLEU-4": "-0.0145 [-0.0198, -0.0091]",
+          "Per-biopsy BLEU-4": "0.0072 [0.0007, 0.0135]"
+        },
+        {
+          "Comparator": "MedGemma 2 26B, ontology + writer",
+          "ROUGE-L": "0.0515 [0.0432, 0.0607]",
+          "Pooled BLEU-4": "-0.0002 [-0.0010, 0.0010]",
+          "Per-biopsy BLEU-4": "0.0155 [0.0122, 0.0189]"
+        },
+        {
+          "Comparator": "Qwen 3.5 35B, direct",
+          "ROUGE-L": "0.0590 [0.0474, 0.0708]",
+          "Pooled BLEU-4": "-0.0059 [-0.0082, -0.0033]",
+          "Per-biopsy BLEU-4": "0.0213 [0.0174, 0.0253]"
+        },
+        {
+          "Comparator": "Qwen 3.5 35B, ontology + writer",
+          "ROUGE-L": "0.0464 [0.0380, 0.0558]",
+          "Pooled BLEU-4": "-0.0003 [-0.0011, 0.0011]",
+          "Per-biopsy BLEU-4": "0.0156 [0.0124, 0.0189]"
+        }
+      ]
+    },
+    "tab:probe-minus-lexical": {
+      "source_appendix": "app_f_reports.tex",
+      "caption": "Probe minus local VLM: every saved Test-73 paired comparison for lexical endpoints. Entries are differences with 95% intervals; no multiplicity adjustment was applied.",
+      "columns": [
+        "Comparator",
+        "ROUGE-L",
+        "Pooled BLEU-4",
+        "Per-biopsy BLEU-4"
+      ],
+      "rows": [
+        {
+          "Comparator": "Gemma 4 26B, direct",
+          "ROUGE-L": "0.0644 [0.0521, 0.0755]",
+          "Pooled BLEU-4": "0.0001 [-0.0015, 0.0021]",
+          "Per-biopsy BLEU-4": "0.0192 [0.0149, 0.0237]"
+        },
+        {
+          "Comparator": "Gemma 4 26B, ontology + writer",
+          "ROUGE-L": "0.0187 [0.0075, 0.0299]",
+          "Pooled BLEU-4": "0.0013 [-0.0000, 0.0031]",
+          "Per-biopsy BLEU-4": "0.0048 [0.0003, 0.0095]"
+        },
+        {
+          "Comparator": "MedGemma 2 26B, direct",
+          "ROUGE-L": "-0.0019 [-0.0178, 0.0158]",
+          "Pooled BLEU-4": "-0.0123 [-0.0176, -0.0068]",
+          "Per-biopsy BLEU-4": "0.0008 [-0.0074, 0.0087]"
+        },
+        {
+          "Comparator": "MedGemma 2 26B, ontology + writer",
+          "ROUGE-L": "0.0373 [0.0248, 0.0499]",
+          "Pooled BLEU-4": "0.0019 [0.0008, 0.0036]",
+          "Per-biopsy BLEU-4": "0.0092 [0.0049, 0.0138]"
+        },
+        {
+          "Comparator": "Qwen 3.5 35B, direct",
+          "ROUGE-L": "0.0448 [0.0301, 0.0587]",
+          "Pooled BLEU-4": "-0.0038 [-0.0062, -0.0008]",
+          "Per-biopsy BLEU-4": "0.0150 [0.0099, 0.0203]"
+        },
+        {
+          "Comparator": "Qwen 3.5 35B, ontology + writer",
+          "ROUGE-L": "0.0322 [0.0223, 0.0421]",
+          "Pooled BLEU-4": "0.0018 [0.0008, 0.0037]",
+          "Per-biopsy BLEU-4": "0.0093 [0.0051, 0.0136]"
+        }
+      ]
+    },
+    "tab:rating-leica": {
+      "source_appendix": "app_g_rating.tex",
+      "caption": "Test-73, Leica swap: full editing-tier distribution. Ready plus minor is a combined endpoint; it is not an additional disjoint tier. All intervals use the 53 patient/rescan groups.",
+      "columns": [
+        "Configuration",
+        "Ready",
+        "Minor",
+        "Ready + minor",
+        "Major",
+        "Start over",
+        "Flags"
+      ],
+      "rows": [
+        {
+          "Configuration": "Early-fusion probe",
+          "Ready": "5 (6.8%)",
+          "Minor": "13 (17.8%)",
+          "Ready + minor": "18 / 73 (24.7%) [14.9%, 35.6%]",
+          "Major": "46 (63.0%)",
+          "Start over": "9 (12.3%) [5.6%, 20.0%]",
+          "Flags": "0"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, ontology",
+          "Ready": "0 (0.0%)",
+          "Minor": "0 (0.0%)",
+          "Ready + minor": "0 / 73 (0.0%)",
+          "Major": "12 (16.4%)",
+          "Start over": "61 (83.6%) [75.0%, 91.7%]",
+          "Flags": "0"
+        },
+        {
+          "Configuration": "Zero-shot CONCH-Z",
+          "Ready": "0 (0.0%)",
+          "Minor": "0 (0.0%)",
+          "Ready + minor": "0 / 73 (0.0%)",
+          "Major": "4 (5.5%)",
+          "Start over": "69 (94.5%) [88.6%, 98.7%]",
+          "Flags": "0"
+        }
+      ]
+    },
+    "tab:preference-leica": {
+      "source_appendix": "app_g_rating.tex",
+      "caption": "Test-73, Leica swap: best starting draft. Preferences are mutually exclusive; editing tiers in the companion rating table are assigned independently to each configuration.",
+      "columns": [
+        "Configuration",
+        "Count",
+        "Percentage",
+        "95% interval"
+      ],
+      "rows": [
+        {
+          "Configuration": "Early-fusion probe",
+          "Count": "59 / 73",
+          "Percentage": "80.8% (80.82%)",
+          "95% interval": "[70.7%, 89.2%]"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, ontology",
+          "Count": "3 / 73",
+          "Percentage": "4.1% (4.11%)",
+          "95% interval": "[0.0%, 9.5%]"
+        },
+        {
+          "Configuration": "Zero-shot CONCH-Z",
+          "Count": "0 / 73",
+          "Percentage": "0.0% (0.00%)",
+          "95% interval": "[0.0%, 0.0%]"
+        },
+        {
+          "Configuration": "None usable",
+          "Count": "11 / 73",
+          "Percentage": "15.1% (15.07%)",
+          "95% interval": "[7.6%, 23.9%]"
+        }
+      ]
+    },
+    "tab:rating-all98": {
+      "source_appendix": "app_g_rating.tex",
+      "caption": "All-98 scan-weighted sensitivity: full editing-tier distribution. Ready plus minor is a combined endpoint; it is not an additional disjoint tier. All intervals use the 53 patient/rescan groups.",
+      "columns": [
+        "Configuration",
+        "Ready",
+        "Minor",
+        "Ready + minor",
+        "Major",
+        "Start over",
+        "Flags"
+      ],
+      "rows": [
+        {
+          "Configuration": "Early-fusion probe",
+          "Ready": "5 (5.1%)",
+          "Minor": "19 (19.4%)",
+          "Ready + minor": "24 / 98 (24.5%) [14.4%, 34.7%]",
+          "Major": "63 (64.3%)",
+          "Start over": "11 (11.2%) [6.1%, 18.1%]",
+          "Flags": "0"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, ontology",
+          "Ready": "0 (0.0%)",
+          "Minor": "0 (0.0%)",
+          "Ready + minor": "0 / 98 (0.0%)",
+          "Major": "17 (17.3%)",
+          "Start over": "81 (82.7%) [74.5%, 90.5%]",
+          "Flags": "0"
+        },
+        {
+          "Configuration": "Zero-shot CONCH-Z",
+          "Ready": "0 (0.0%)",
+          "Minor": "0 (0.0%)",
+          "Ready + minor": "0 / 98 (0.0%)",
+          "Major": "6 (6.1%)",
+          "Start over": "92 (93.9%) [87.4%, 98.9%]",
+          "Flags": "0"
+        }
+      ]
+    },
+    "tab:preference-all98": {
+      "source_appendix": "app_g_rating.tex",
+      "caption": "All-98 scan-weighted sensitivity: best starting draft. Preferences are mutually exclusive; editing tiers in the companion rating table are assigned independently to each configuration.",
+      "columns": [
+        "Configuration",
+        "Count",
+        "Percentage",
+        "95% interval"
+      ],
+      "rows": [
+        {
+          "Configuration": "Early-fusion probe",
+          "Count": "82 / 98",
+          "Percentage": "83.7% (83.67%)",
+          "95% interval": "[75.3%, 90.4%]"
+        },
+        {
+          "Configuration": "Claude Opus 5.5, ontology",
+          "Count": "4 / 98",
+          "Percentage": "4.1% (4.08%)",
+          "95% interval": "[1.0%, 8.6%]"
+        },
+        {
+          "Configuration": "Zero-shot CONCH-Z",
+          "Count": "0 / 98",
+          "Percentage": "0.0% (0.00%)",
+          "95% interval": "[0.0%, 0.0%]"
+        },
+        {
+          "Configuration": "None usable",
+          "Count": "12 / 98",
+          "Percentage": "12.2% (12.24%)",
+          "95% interval": "[6.6%, 19.4%]"
+        }
+      ]
+    },
+    "tab:local-mapping-costs": {
+      "source_appendix": "app_i_cost.tex",
+      "caption": "Settled generated-report mapping debits for the six local-VLM configurations. Costs concern mapping of generated text, not visual inference.",
+      "columns": [
+        "Configuration",
+        "Settled requests",
+        "USD"
+      ],
+      "rows": [
+        {
+          "Configuration": "Gemma, direct",
+          "Settled requests": "198",
+          "USD": "1.614741425"
+        },
+        {
+          "Configuration": "Gemma, ontology + writer",
+          "Settled requests": "199",
+          "USD": "0.381050345"
+        },
+        {
+          "Configuration": "MedGemma, direct",
+          "Settled requests": "198",
+          "USD": "0.899806705"
+        },
+        {
+          "Configuration": "MedGemma, ontology + writer",
+          "Settled requests": "204",
+          "USD": "0.535740450"
+        },
+        {
+          "Configuration": "Qwen, direct",
+          "Settled requests": "198",
+          "USD": "1.315361235"
+        },
+        {
+          "Configuration": "Qwen, ontology + writer",
+          "Settled requests": "198",
+          "USD": "0.402244860"
+        },
+        {
+          "Configuration": "Total",
+          "Settled requests": "1,195",
+          "USD": "5.148945020"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Original reader-service JSON export (caller-owned ratings)",
+  "type": "object",
+  "required": ["rows", "preferences"],
+  "properties": {
+    "rater": {"type": "string"},
+    "rows": {"type": "array", "items": {"$ref": "#/$defs/rating"}},
+    "preferences": {"type": "array", "items": {"$ref": "#/$defs/preference"}}
+  },
+  "$defs": {
+    "rating": {
+      "type": "object", "required": ["biopsy", "system_id", "verdict"],
+      "properties": {
+        "biopsy": {"type": "string"}, "system_id": {"type": "string"},
+        "blind_label": {"type": ["string", "null"]}, "display_order": {"type": ["integer", "null"]},
+        "verdict": {"type": ["integer", "null"], "minimum": 1, "maximum": 4},
+        "contradictory": {"type": "boolean", "default": false},
+        "deck": {"type": "string"}, "note": {"type": ["string", "null"]}
+      }
+    },
+    "preference": {
+      "type": "object", "required": ["biopsy", "system_id"],
+      "properties": {
+        "biopsy": {"type": "string"}, "deck": {"type": "string"},
+        "system_id": {"type": ["string", "null"], "description": "A displayed system, literal none, or null to clear"},
+        "blind_label": {"type": ["string", "null"]}
+      }
+    }
+  }
+}
