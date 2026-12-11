@@ -1,0 +1,35 @@
+{
+  "default": "original",
+  "original_threshold_copies_verified_identical": 100,
+  "original_threshold_shape": [
+    234
+  ],
+  "original": "Original development-OOF max-F1 cuts, copied unchanged from all100 published predictions. No test-target fitting.",
+  "refit": "Development-OOF max-F1 cuts recomputed after the approved locked replay. No test-target fitting.",
+  "comparison": {
+    "supported51": {
+      "original": {
+        "decision_changes": 78,
+        "agreement": 0.9847058823529412,
+        "denominator": 5100
+      },
+      "refit": {
+        "decision_changes": 197,
+        "agreement": 0.9613725490196079,
+        "denominator": 5100
+      }
+    },
+    "lesions28": {
+      "original": {
+        "decision_changes": 46,
+        "agreement": 0.9835714285714285,
+        "denominator": 2800
+      },
+      "refit": {
+        "decision_changes": 93,
+        "agreement": 0.9667857142857142,
+        "denominator": 2800
+      }
+    }
+  }
+}

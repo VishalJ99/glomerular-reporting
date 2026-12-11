@@ -51,4 +51,4 @@ python -m reporting --findings reporting/examples/synthetic_findings.json \
   --generate --model /path/to/Qwen3.5-4B --device cuda --output runs/paragraph.json
 ```
 
-Read the generated text from `outputs[0].paragraph`. To start with a biopsy, follow the [slide and crop input guide](vision/README.md) and use its prediction file as the writer input. The full two-stage slide detector needs a separately authorised fitted UNI2-h verifier. Readers with their own reviewed boxes or prepared glomerular crops can start at embedding extraction.
+Read the generated text from `outputs[0].paragraph`. To start with a biopsy, use the [biopsy-to-report command](vision/biopsy_to_report.md). It takes a biopsy manifest and writes the findings, predictions and paragraph to a directory you choose. The full two-stage slide detector needs a separately authorised fitted UNI2-h verifier. Readers with their own reviewed boxes or prepared glomerular crops can start at embedding extraction.

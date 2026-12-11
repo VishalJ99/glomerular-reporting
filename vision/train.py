@@ -41,7 +41,7 @@ def main():
     oof=np.load(a.private_work/'oof_preds.npz',allow_pickle=False)
     gold=np.load(a.inputs/'targets.npz',allow_pickle=False)
     cuts=calibrate_thresholds(gold['presence'],oof['presence'])
-    np.savez_compressed(a.output/'thresholds.npz',thresholds=cuts)
+    np.savez_compressed(a.output/'thresholds_refit.npz',thresholds=cuts)
     (a.output/'schema.json').write_text((a.inputs/'schema.json').read_text())
     receipt={'config':{k:v for k,v in config.items() if not k.startswith('_')},
              'input_sha256':{name:digest(a.inputs/name) for name in ('dev_cv_5fold.json','schema.json','targets.npz','crops_dev.parquet')},

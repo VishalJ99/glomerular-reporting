@@ -34,7 +34,7 @@ def stain_predict(x,folder,fold,stain,device='cpu'):
     return full.cpu().numpy()
 
 
-def predict(features,stains,folder,device='cpu'):
+def predict(features,stains,folder,device='cpu',thresholds='original'):
     folder=Path(folder);features=np.asarray(features,dtype=np.float32);stains=np.asarray(stains)
     if features.ndim!=2 or features.shape[1]!=2048 or len(features)==0:
         raise ValueError('Expected at least one crop with 2048 concatenated dimensions')
@@ -49,7 +49,8 @@ def predict(features,stains,folder,device='cpu'):
         p,c,a=unpack_mil_predictions(raw,k,anchor_mode='cumulative',ordinal_post='min_accum')
         fold_outputs.append((p,c,a))
     out={key:np.mean([p[j] for p in fold_outputs],axis=0) for j,key in enumerate(('presence','cumulative','anchors'))}
-    threshold=np.load(folder/'thresholds.npz',allow_pickle=False)['thresholds']
+    if thresholds not in ('original','refit'):raise ValueError('Unknown threshold preset')
+    threshold=np.load(folder/f'thresholds_{thresholds}.npz',allow_pickle=False)['thresholds']
     if threshold.shape!=(k,) or not np.isfinite(threshold).all():raise ValueError('Threshold/schema mismatch')
     out['thresholds']=threshold[None,:]
     return out
@@ -59,12 +60,13 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--embeddings',type=Path,required=True);p.add_argument('--models',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True);p.add_argument('--device',default='cpu')
+    p.add_argument('--thresholds',choices=['original','refit'],default='original',help='Original published dev cuts (default) or recovered-fit dev cuts')
     a=p.parse_args()
     with np.load(a.embeddings,allow_pickle=False) as d:
         arrays=[d[n] for n in ('conchz','glopath','conch')]
         for x,dim in zip(arrays,(768,768,512)):
             if x.ndim!=2 or x.shape[1]!=dim:raise ValueError('Encoder readout dimension mismatch')
-        features=np.concatenate(arrays,axis=1);out=predict(features,d['stain'],a.models,a.device)
+        features=np.concatenate(arrays,axis=1);out=predict(features,d['stain'],a.models,a.device,a.thresholds)
     a.output.parent.mkdir(parents=True,exist_ok=True);np.savez_compressed(a.output,**out)
 
 if __name__=='__main__':main()

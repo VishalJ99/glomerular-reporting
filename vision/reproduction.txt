@@ -11,3 +11,10 @@ Actual CPU check host: cradle; Python /data/envs/qwen/bin/python; torch2.15.0+cu
 Synthetic checks: 4 passed, 0.029s; probability allclose atol1e-7 rtol1e-6; physical crop size/stain order; native foreground coverage and geometry.
 Private recovery infrastructure is outside this release. Reader training: python -m vision.train --help.
 No clinical performance or whole-WSI equivalence is established by synthetic tests.
+Recovery completed: one locked early-e32 replay, original torch2.6.0+cu124 environment, Prometheus RTX6000 Ada GPU1, fit509.951s. Original RTX3090 archived predictions retained.
+15 recovered checkpoints, local transfer hashes verified. Aggregated evidence in ../weights/probe/recovery_verification.json and manifest.json.
+All100 original threshold copies identical; default original preset, optional refit. Supported51 decision agreement: original5022/5100; refit4903/5100.
+Strict actual checkpoint roundtrip on one heldout biopsy (352 crops,3 stains,all15 models): max presence delta1.74493e-5, tolerance1e-4, CPU.
+Private single-biopsy outputs, full prediction dumps and live recovery scripts remain outside release candidate.
+Whole-WSI licensed-verifier and actual upstream-encoder forwards were not verified; the separate detector environment could not import within bounded NFS checks.
+Final source checks: compileall passed; 4 CPU tests passed again in0.020s after original/refit CLI change; predict/train --help passed on Cradle existing env.

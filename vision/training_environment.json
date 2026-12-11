@@ -1,0 +1,13 @@
+{
+  "torch": "2.6.0",
+  "torchvision": "0.21.0",
+  "numpy": "2.2.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "scipy": "1.15.2",
+  "cuda_build": "12.4",
+  "precision": "float32 with TF32 allowed; deterministic algorithms disabled; cuDNN benchmark enabled",
+  "original_fit_device": "NVIDIA GeForce RTX 3090",
+  "recovered_fit_device": "NVIDIA RTX 6000 Ada Generation",
+  "verification": "Package metadata read from the original retained training environment used for recovery; embedding and detector dependencies are separate."
+}

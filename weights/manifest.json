@@ -27,8 +27,12 @@
     "configuration": "../vision/encoders.template.json"
   },
   "probe": {
-    "status": "recovery in progress; not yet available",
+    "status": "recovered and verified",
     "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
-    "original_state": "Original five-fold fitted tensors were not persisted by study training/evaluation; archived NPZ predictions are not model weights."
+    "original_state": "Original fitted states were discarded. Approved same-recipe replay, original environment, RTX6000 Ada; regenerated scores differ from archived RTX3090 outputs.",
+    "manifest": "probe/manifest.json",
+    "verification": "probe/recovery_verification.json",
+    "default_thresholds": "original",
+    "trained_checkpoints": 15
   }
 }

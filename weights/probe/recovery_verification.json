@@ -1,0 +1,222 @@
+{
+  "ticket": "PER-722",
+  "status": "replayed and strict checkpoint round-trip passed",
+  "fit_seconds": 509.9513394832611,
+  "total_seconds": 570.7138388156891,
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "peak_vram_bytes": 7936872448,
+  "torch": "2.6.0+cu124",
+  "source_train_sha256": "1d875cc695151186c63c191398627b5b31553d1532f0a0e3ff46547aed124efa",
+  "patched_train_sha256": "184d186f4a9ef59fc06b487e32ff0208126a6a1d7784a2116e4f46cd9a865a57",
+  "helper_sha256": "5cd9ab459b8f4c9409efc6441179285191a666b5e787272d1e3973858d3f255a",
+  "dev_inputs_sha256": {
+    "biopsies_dev.parquet": "3c233f5e72ea88218906d49686e053f30ab0a0a03fccc83204f4fe4918b96318",
+    "crops_dev.parquet": "97f4385a10d3e134978cd73790fe3a63ed9ae13b1f1a7d90f5b502b9107c2e07",
+    "dev_cv_5fold.json": "5de0d17e4d3051e3f717fbec475d08e79a0bf5ef45f4226ef99d862fada50193",
+    "schema.json": "877580dcba39727081cceedee4ab06252d39aa629382c56fb4e7a4ed097d4f75",
+    "targets.npz": "4e0aa480e8b54e5cbc9fff0520b409c2e0468c887f521ee2bcaa549b0480b8b9",
+    "tiles_dev.parquet": "132dea736383bd3987b9f816e2070196b9b521fdcdbc7ddd03f03642f76bf58e",
+    "workbook_banff_dev.parquet": "05e80d5e89e8977c762d5c5cbc3cbc9892d4ab13e964590fd5fc8717bcb97136"
+  },
+  "embedding_sha256": {
+    "conchz__resize__features.npy": "6afd9017feec48bacb17cd62bae9b8afc02782c20e5dad10ff9e70aa3e089d6f",
+    "glopath__resize__cls.npy": "60e78b36211dd3024dec946b59bb0de1596d52842f5b2633da9a119535cb3f2c",
+    "conch__resize__noproj.npy": "0b1a03d9a41a55b1a61b4036a33b7182f07535a79b586418fb4d80d9d0c7bfb7"
+  },
+  "comparison": {
+    "test100": {
+      "n": 100,
+      "presence": {
+        "shape": [
+          100,
+          234
+        ],
+        "max_abs_delta": 0.07519999146461487,
+        "mean_abs_delta": 0.0014099847758188844
+      },
+      "cumulative": {
+        "shape": [
+          100,
+          234,
+          4
+        ],
+        "max_abs_delta": 0.044618844985961914,
+        "mean_abs_delta": 0.0002804862742777914
+      },
+      "anchors": {
+        "shape": [
+          100,
+          6
+        ],
+        "max_abs_delta": 0.10445618629455566,
+        "mean_abs_delta": 0.010498903691768646
+      },
+      "all_target_decision_changes": 788,
+      "all_target_decision_denominator": 23400,
+      "threshold_max_abs_delta": 0.14615869522094727
+    },
+    "dev885": {
+      "n": 885,
+      "presence": {
+        "shape": [
+          885,
+          234
+        ],
+        "max_abs_delta": 0.5145363807678223,
+        "mean_abs_delta": 0.003310447558760643
+      },
+      "cumulative": {
+        "shape": [
+          885,
+          234,
+          4
+        ],
+        "max_abs_delta": 0.18495115637779236,
+        "mean_abs_delta": 0.0007195073994807899
+      },
+      "anchors": {
+        "shape": [
+          885,
+          6
+        ],
+        "max_abs_delta": 0.506371021270752,
+        "mean_abs_delta": 0.02265189029276371
+      }
+    }
+  },
+  "weights_sha256": {
+    "fold0-stain0.json": "c202a00be26b535bdaefeafcaab09058786d7b6d63ce474e0a0a1de436c77a15",
+    "fold0-stain0.pt": "74a02b446ba6e744a11c9cc068dff677e5871807011815a2219afe19ecd281e9",
+    "fold0-stain1.json": "d665f8496fa2a821520772b0e9a42638c873fbce59e6edb1467cd0c55e430863",
+    "fold0-stain1.pt": "0e84079376c87081aad53f3835e35be9593bcafea19c44836c17488902acf3a2",
+    "fold0-stain2.json": "94dcd3763bf2d52afc9140c3188632c3449d5df72d78ad44f6bc460b9e518f56",
+    "fold0-stain2.pt": "5d36bec1825c554f42bab28dab6cc25d667bf5bd9321ce8c35045f04843ae8fc",
+    "fold1-stain0.json": "3c994fe67e5d13226c7bf542cd2f0efdb49491f93f77af822656a7373e763487",
+    "fold1-stain0.pt": "f82c7457e0bedf6242f29018c62589a874fd8b8a4ed29e3c2c10b17d6ecbc906",
+    "fold1-stain1.json": "0aeef68a6498dec4fa4dcf485ff8602a8c723449d81ad970516ea1f1123d4010",
+    "fold1-stain1.pt": "b13d6d6f8f9e131e790c553e53cb976d3f0581fc9d9088c77fdbd6ab8aae5cda",
+    "fold1-stain2.json": "b6d90f2326c6ca5bff7e5fbd17aa405ddddca4fc0af0cfa4737f22e569904bb0",
+    "fold1-stain2.pt": "17424f169c1b819d613aeb54a39d1b696beaf70d2d59b910f783a5bb5807e42e",
+    "fold2-stain0.json": "2abafd9041f5bc417e743bb7157a731860c4a09afaff2f589e96d04e3f3c2146",
+    "fold2-stain0.pt": "2f4e0c9c0bd2fba88ca6fe85576a18e89bde6a4f7bf0e3f78af3204503075cfc",
+    "fold2-stain1.json": "537f6476ff5864404045772b44d7c84f331da550783459c8475d1762afba8ac6",
+    "fold2-stain1.pt": "b3b057d38a12cdcd78301b5c7fd541d8d3706cae631990e4b45e01755eca9ede",
+    "fold2-stain2.json": "e35bc9b613cf5d70356c64f64edde2685622bed23c51be808105cd4d588e2299",
+    "fold2-stain2.pt": "f6d01e82da91aa6316f8bd6042be14d6859be0bace520940bcc2366d40beebde",
+    "fold3-stain0.json": "df5846ccd31413aaeee0278fb089e442a081ca1ed0ab876e90b1e64b94f0cf40",
+    "fold3-stain0.pt": "ad95b09bf38ee3ed689b29ac667ec52f5cade13b25d84d14991c838fe6b7ad2a",
+    "fold3-stain1.json": "4052b6f55ef9a9d209c4f05f024097e991320a74c6bae8d4da581565b28b93ff",
+    "fold3-stain1.pt": "840714ba68fe965e829d2711143f3f49cafe559330d6d4beb3838578332309d8",
+    "fold3-stain2.json": "702c8b60609418ab5ca0c7912435f1e767498efe0393387f4896c863e152f5cf",
+    "fold3-stain2.pt": "7f3b323dcfd6b3472009c58c32f5b2e7e6834d4987c28eb4268d5c8f4b82c023",
+    "fold4-stain0.json": "0a7e6e973741e174f6476415a4b2ec3135fa9c71dc181bd25f6dc716756a2361",
+    "fold4-stain0.pt": "8df7140913ed9fb4351a4a4f74bee0d8d055ca49fb50da4e59a2080e392d9774",
+    "fold4-stain1.json": "6a884fa81f26bb942965d3c49949a957ffe5a8cceac3996533c6dd1cd0ab2284",
+    "fold4-stain1.pt": "ab2ad55c8edd9d003c1bf750ec8caedc688888d39834cf6afd7c61931ef85eb2",
+    "fold4-stain2.json": "d71718695695421920786fe1d864858a2ead066f11649a07c8efeb372f9016bc",
+    "fold4-stain2.pt": "456bf8c34c36e867942e06615b5f490e3b403eb853f650d58e641e677f1483c0",
+    "operating_points.json": "073e2ac0e6c35b502df8980bf789c8fd1c9387441c4f3068c8e479fa62d267a9",
+    "schema.json": "877580dcba39727081cceedee4ab06252d39aa629382c56fb4e7a4ed097d4f75",
+    "thresholds_original.npz": "29628fabfdef2fb8f16128aa1441d974b9c328af37f2be28566bd660f09bd903",
+    "thresholds_refit.npz": "af8f9ac39ab2d474ac1d9ebc6da7e2f369215119f03cb43ce41821e80b973000"
+  },
+  "supported_test_comparison": {
+    "supported51": {
+      "n_biopsies": 100,
+      "n_targets": 51,
+      "n_decisions": 5100,
+      "decision_changes": 197,
+      "max_abs_probability_delta": 0.07519999146461487,
+      "mean_abs_probability_delta": 0.005061307456344366
+    },
+    "lesions28": {
+      "n_biopsies": 100,
+      "n_targets": 28,
+      "n_decisions": 2800,
+      "decision_changes": 93,
+      "max_abs_probability_delta": 0.07519999146461487,
+      "mean_abs_probability_delta": 0.006742230616509914
+    }
+  },
+  "operating_points": {
+    "default": "original",
+    "original_threshold_copies_verified_identical": 100,
+    "original_threshold_shape": [
+      234
+    ],
+    "original": "Original development-OOF max-F1 cuts, copied unchanged from all100 published predictions. No test-target fitting.",
+    "refit": "Development-OOF max-F1 cuts recomputed after the approved locked replay. No test-target fitting.",
+    "comparison": {
+      "supported51": {
+        "original": {
+          "decision_changes": 78,
+          "agreement": 0.9847058823529412,
+          "denominator": 5100
+        },
+        "refit": {
+          "decision_changes": 197,
+          "agreement": 0.9613725490196079,
+          "denominator": 5100
+        }
+      },
+      "lesions28": {
+        "original": {
+          "decision_changes": 46,
+          "agreement": 0.9835714285714285,
+          "denominator": 2800
+        },
+        "refit": {
+          "decision_changes": 93,
+          "agreement": 0.9667857142857142,
+          "denominator": 2800
+        }
+      }
+    }
+  },
+  "roundtrip": {
+    "status": "passed",
+    "device": "CPU",
+    "n_biopsies": 1,
+    "n_crops": 352,
+    "n_stains": 3,
+    "n_checkpoints": 15,
+    "tolerance": 0.0001,
+    "comparison": {
+      "presence": {
+        "shape": [
+          1,
+          234
+        ],
+        "max_abs_delta": 1.7449259757995605e-05,
+        "mean_abs_delta": 4.2207122419313237e-07
+      },
+      "cumulative": {
+        "shape": [
+          1,
+          234,
+          4
+        ],
+        "max_abs_delta": 7.3909759521484375e-06,
+        "mean_abs_delta": 1.3185341174448695e-07
+      },
+      "anchors": {
+        "shape": [
+          1,
+          6
+        ],
+        "max_abs_delta": 1.9073486328125e-06,
+        "mean_abs_delta": 6.885578045512375e-07
+      },
+      "thresholds": {
+        "shape": [
+          1,
+          234
+        ],
+        "max_abs_delta": 0.0,
+        "mean_abs_delta": 0.0
+      }
+    },
+    "threshold_preset_checked_against_replay": "refit; score comparison unchanged by threshold preset"
+  },
+  "private_single_biopsy_output_threshold_preset": "original"
+}
