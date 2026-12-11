@@ -29,5 +29,12 @@
   "encoder_source_hashes": {
     "data/glom_sclerosis_check/embed/per637_work/full_receipts/merged/manifest.json": "b628ecb3c4a9520794d4ad9ad9621bd2dbb9e4b7932338e15530490df50f2afe",
     "data/glom_sclerosis_check/embed/per637_work/amendment4_receipts/models.lock.json": "f3fee60c86e0280960d34d89da53c738b48fe0153336146fb4e31b030f0711f8"
+  },
+  "winning_encoder_smoke": {
+    "machine": "Cradle CPU",
+    "python": "3.12.16",
+    "requirements": "requirements/encoders-smoke-tested.txt",
+    "evidence": "vision/examples/smoke_verification.json",
+    "scope": "Actual OpenSlide cropped synthetic slides through three hash-pinned encoders,15 reloaded fold/stain states and actual pinned writer. Shared original environments unchanged; package overrides were installed in an isolated encoder environment."
   }
 }

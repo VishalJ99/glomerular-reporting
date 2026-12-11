@@ -16,6 +16,10 @@ python -m unittest discover -s mapping/tests -v
 
 These package versions were installed and exercised on the Mac mini. The PyTorch projection check skips in this lightweight environment; it passed separately on Cradle with Python 3.11.18 / torch 2.15.0. Numerical tests and fake towers establish implementation checks, not parity with unavailable checkpoints or clinical outputs.
 
+## Tested three-encoder WSI-to-report route
+
+`requirements/encoders-smoke-tested.txt` pins the Python 3.12 encoder environment that actually read three synthetic tiled Aperio-style WSIs, constructed crops, and ran the three real winning encoders on Cradle CPU. Use it with the separate probe and writer interpreters in `vision/biopsy_to_report.md`; the complete wrapper then reloaded all 15 fitted fold/stain states and generated a real 44-token Qwen draft. The fixture generator and sanitized result receipt are in `vision/examples/`. This alternate tested stack uses torch 2.14/torchvision 0.29 with the original Transformers 4.57.6/timm 1.0.26; it does not claim all eight checkpoint parity.
+
 ## Image encoders and whole-slide readers
 
 Use Python 3.11 in a separate environment and `requirements/encoders-historical.txt`. It pins packages recovered from the actual original encoder manifests: torch 2.9.0, torchvision 0.24.0, timm 1.0.26 and Transformers 4.57.6. Reader extras without recovered original pins are explicitly unpinned. Full installation/model loading of this historical environment was not repeated during release preparation.

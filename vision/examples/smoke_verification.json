@@ -1,0 +1,112 @@
+{
+  "ticket": "PER-722",
+  "date": "2026-12-11",
+  "host": "Cradle CPU",
+  "input": {
+    "kind": "Three invented geometric tiled Aperio-style TIFFs; no tissue/patient content",
+    "generator": "vision/examples/make_synthetic_wsi.py",
+    "dimensions": [
+      512,
+      512
+    ],
+    "mpp": 0.5,
+    "tile": [
+      256,
+      256
+    ],
+    "reviewed_box": [
+      100,
+      120,
+      400,
+      420
+    ],
+    "stains": [
+      "H&E",
+      "PAS",
+      "Jones"
+    ],
+    "openslide_vendor": "aperio",
+    "actual_crop_dimensions": [
+      453,
+      453
+    ],
+    "regenerated_fixtures_byte_identical": true,
+    "sha256": {
+      "he.svs": "abeb746c75b69b49fb3ed348d8eceb34850305b721aacac4ff76fa775825d5fa",
+      "pas.svs": "c30aff00afd45fd236327a7982ecd2d603df221fadb111ec88836fb2ba0f9c64",
+      "jones.svs": "b5cbb3080c59407f20cd57609e787e3ef20ac455fb155f06f81bf70aaa25676b"
+    }
+  },
+  "execution": {
+    "entrypoint": "biopsy_to_report.py",
+    "route": "reviewed WSI boxes",
+    "device": "CPU for every stage",
+    "encoders": "Real original hash-pinned CONCH-Z/GloPath/CONCH checkpoints, with original per-model transforms",
+    "encoder_requirements": "requirements/encoders-smoke-tested.txt",
+    "encoder_python": "3.12.16",
+    "probe_python": "3.11.18",
+    "probe_torch": "2.15.0",
+    "probe_folds": 5,
+    "probe_stains": 3,
+    "probe_states_loaded": 15,
+    "threshold_preset": "original",
+    "writer_requirements": "requirements/writer-tested.txt",
+    "writer_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "cpu_threads": 8,
+    "probe_manifest_sha256": "9bde51743fb73e2533c0fee80d79b085fb237c0d59b5df0d47b0d79efec15854",
+    "probe_schema_sha256": "877580dcba39727081cceedee4ab06252d39aa629382c56fb4e7a4ed097d4f75",
+    "probe_manifest_files_verified": 35
+  },
+  "results": {
+    "steps": {
+      "embed": 0,
+      "probe": 0,
+      "writer": 0
+    },
+    "embeddings": {
+      "conchz": [
+        3,
+        768
+      ],
+      "glopath": [
+        3,
+        768
+      ],
+      "conch": [
+        3,
+        512
+      ]
+    },
+    "stain_ids": [
+      0,
+      1,
+      2
+    ],
+    "predictions": {
+      "presence": [
+        1,
+        234
+      ],
+      "cumulative": [
+        1,
+        234,
+        4
+      ],
+      "anchors": [
+        1,
+        6
+      ],
+      "thresholds": [
+        1,
+        234
+      ]
+    },
+    "all_numeric_arrays_finite": true,
+    "generated_paragraph_characters": 158,
+    "generated_tokens": 44,
+    "reached_token_cap": false,
+    "writer_generation_seconds": 42.34100233402569,
+    "report_sha256": "d415d502af0dffec162336145877406d71710ee03957839e38b1a6c967fcb9da"
+  },
+  "scope": "Actual OpenSlide cropping, real frozen checkpoint inference, real reloaded fitted folds, and actual pinned writer generation. Synthetic geometry proves software/model integration, not clinical accuracy, meaningful findings or raw detector/verifier behavior. No third-party weights or generated TIFFs are bundled with this example."
+}

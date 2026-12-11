@@ -54,13 +54,13 @@ class MappingTests(unittest.TestCase):
 
     def test_raw_to_targets_replay(self):
         # Completely invented short text; deliberately excludes IF from labels.
-        report = 'Microscopic Description: Four glomeruli show global glomerulosclerosis. Immunofluorescence: deposits are present.'
+        report = 'Microscopic Description: The biopsy contains 4 glomeruli in total. All 4 glomeruli show global glomerulosclerosis. Immunofluorescence: deposits are present.'
         lesion = 'Global glomerulosclerosis'
         finding = {'statement_ids': ['F1'], 'lesion': lesion, 'lesion_words': 'global glomerulosclerosis', 'presence': 'present', 'attributes': [], 'why': 'Synthetic replay fixture.'}
         answers = {
-            'sections': [{'cuts': [{'section': 'Microscopic Description', 'starts_with': 'Microscopic Description: Four glomeruli show global glomerulosclerosis.'}]}],
-            'parts': [{'cuts': [{'part': 'glomeruli', 'starts_with': 'Microscopic Description: Four glomeruli show global glomerulosclerosis.'}, {'part': 'immunofluorescence', 'starts_with': 'Immunofluorescence: deposits are present.'}]}],
-            'statements': [{'findings': [{'id': 'F1', 'evidence': ['Four glomeruli show global glomerulosclerosis.']}]}],
+            'sections': [{'cuts': [{'section': 'Microscopic Description', 'starts_with': 'Microscopic Description: The biopsy contains 4 glomeruli in total.'}]}],
+            'parts': [{'cuts': [{'part': 'glomeruli', 'starts_with': 'Microscopic Description: The biopsy contains 4 glomeruli in total.'}, {'part': 'immunofluorescence', 'starts_with': 'Immunofluorescence: deposits are present.'}]}],
+            'statements': [{'findings': [{'id': 'F1', 'evidence': ['The biopsy contains 4 glomeruli in total. All 4 glomeruli show global glomerulosclerosis.']}]}],
             'mapper': [{'findings': [finding], 'unplaced': []}],
             'groups': [{'groups': [{**targets.ALL, 'size': 4}], 'findings': [{'finding': 'D1', 'group': 'all'}]}],
         }
@@ -76,6 +76,9 @@ class MappingTests(unittest.TestCase):
         direct = next(f for f in result['targets']['findings'] if f['lesion'] == lesion)
         self.assertEqual(direct['presence'], 'present')
         self.assertEqual(direct['values'], [])
+        self.assertEqual(result['probe_labels']['N'], 4)
+        self.assertEqual(len(result['probe_labels']['labels']), 235)
+        self.assertEqual(result['probe_labels']['labels'][lesion]['amount'], ['All', 'All'])
 
     def test_nonverbatim_evidence_rejected(self):
         responses = iter([

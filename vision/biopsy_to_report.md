@@ -31,3 +31,15 @@ Devices default to CUDA for detector/encoders/writer and CPU for the probe. Set 
 A fresh caller-provided output directory contains normalized input, optional detected boxes, embeddings, probabilities, `writer.json`, per-stage logs and `run.json` with exact commands/status. A completed generation additionally writes `report.txt`. Empty inputs, invalid boxes, failed commands, zero detected/reviewed crops, and empty/invalid writer prose stop before a final report. **Zero crops means unevaluable; it never becomes a negative biopsy label.** Outputs contain caller paths and potentially clinical content; keep real runs in your governed storage. Nonempty text that reaches the writer token cap is retained as in the research writer; the flag remains in `writer.json` and `run.json`. Existing run artifacts are not overwritten.
 
 This wrapper makes the command chain usable; it does not supply missing fitted models or establish clinical performance. `python -m unittest vision.test_biopsy_command_contract -v` checks contracts using invented manifests and stubs for all expensive commands. It is not model inference. No checkpoint or clinical image is loaded in that test.
+
+## Repeat the actual synthetic WSI smoke
+
+The [fixture generator](examples/make_synthetic_wsi.py) creates three geometric 512px tiled Aperio-style slides with MPP=0.5 and reviewed boxes. It contains no tissue or clinical data and ships no TIFF assets. With `requirements/encoders-smoke-tested.txt` installed, create a new fixture directory:
+
+```sh
+python vision/examples/make_synthetic_wsi.py --output output/synthetic-slides --verify
+```
+
+Then run the first wrapper command above with `--input output/synthetic-slides/input.json`, a fresh `--output`, your staged model paths, and `--encoders-device cpu --probe-device cpu --writer-device cpu` to match the tested CPU route. The encoder environment uses Python 3.12; the probe and writer use separate Python 3.11 environments from `INSTALL.md`.
+
+[The actual smoke receipt](examples/smoke_verification.json) records a successful Cradle CPU run: real OpenSlide reading/cropping to 453px crops; all three frozen encoders; all five folds across three stains; and actual pinned Qwen generation (44 tokens, no token cap). All embedding/probability arrays were finite. Regenerated fixtures matched all three original smoke TIFFs byte-for-byte. This verifies integration and model loading on synthetic geometry; it does not establish clinical accuracy or exercise the raw detector/verifier route.

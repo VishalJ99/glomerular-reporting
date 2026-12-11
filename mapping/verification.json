@@ -6,6 +6,43 @@
   },
   "tests": "8 unittest cases passed, including original probe-label synthetic selftest",
   "runtime": "Mac mini, Python 3.13 via uv with jsonschema",
-  "network": "No model calls or external writes; local adapter tested with mocked transport",
-  "cli": "pipeline replay and matrix conversion executed successfully on supplied invented fixture"
+  "network": "Policy/mock/replay checks passed. Prior live checks differed by host: the Mac CLI was OAuth-blocked; the Cradle subscription successfully ran the raw invented example. This fixture update made no external calls.",
+  "cli": "pipeline replay and matrix conversion executed successfully on supplied invented fixture",
+  "live_transport": {
+    "status": "credential_blocked",
+    "cli_auth_status": "reported logged in",
+    "generation_result": "explicit OAuth credential expiry/authentication rejection",
+    "model_usage": "absent; no successful model generation verified",
+    "fallback": "none",
+    "scope": "synthetic input only; no patient data",
+    "transport_diagnostic": "AuthenticationError with a fixed sanitized message; no arbitrary provider error body is logged",
+    "machine_scope": "Mac release-verification host"
+  },
+  "live_cradle_transport": {
+    "status": "successful_raw_pipeline",
+    "fixture": "mapping/examples/report.txt, explicit total and all-glomeruli involvement",
+    "scope": "invented text only; no patient data",
+    "stages": [
+      "sections",
+      "parts",
+      "statements",
+      "mapper",
+      "groups"
+    ],
+    "label_columns": 235,
+    "global_sclerosis_presence": "present",
+    "global_sclerosis_amount": [
+      "All",
+      "All"
+    ],
+    "N": 4,
+    "pipeline_errors": 0,
+    "immunofluorescence_excluded_from_statements_and_mapper": true,
+    "verification_source": "Independent live Cradle Claude subscription run confirmed by release orchestrator",
+    "previous_implicit_total_check": {
+      "N": null,
+      "interpretation": "Counting affected glomeruli alone did not establish the biopsy total; unknown N was valid for that earlier wording."
+    }
+  },
+  "fixture": "Exact clarified text supplied in the independent live check is bundled. Matching replay and tests require N=4, 235 labels and All/All extent."
 }

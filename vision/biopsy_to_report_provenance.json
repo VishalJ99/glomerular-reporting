@@ -2,13 +2,13 @@
   "ticket": "PER-722",
   "implementation": "New stdlib command wrapper; no model implementation replaced.",
   "command_authorities": {
-    "vision/detect.py": "4a7835199a072f4ca73dac77516799d6213890245f19f1a33f7107579e7c39df",
-    "vision/embed.py": "c3d980a7e0f834d087fafd43223642507632eaebcf1146b7e01d6af167846947",
-    "vision/predict.py": "e339eced4a474ea2a628e0eedfc9ca30badb943ccab0f3f0dc08788a8ffe1f5b",
+    "vision/detect.py": "0488b8a0fb88b1dccdccd9fdb9920ae510782a12f7bac5423e53a831f874352f",
+    "vision/embed.py": "17621f63c18e221cc925d60b420b7f8bfa72ba052506e04303df22fe6257b384",
+    "vision/predict.py": "4efc1a6ced5a6b939d77557a3750cc17bd36754bbd2bcaa84bcb473bf12da352",
     "reporting/__main__.py": "f2f7569873fbe7956fa29992ce677c67b2f73b67652a252b8f5ae494479f7c9b",
-    "biopsy_to_report.py": "0dedd884f2a258460bf03652a67efce58af0225dcfacbc1c59db23aca3606b45"
+    "biopsy_to_report.py": "c17a4a84519ccacfe898486fd42ed56b6bed239b416e4ec3724e11dbc23de470"
   },
-  "verification": "4 command-contract tests passed on Mac mini; emitted flags checked against actual CLI source AST. Expensive commands stubbed, no actual model inference.",
+  "verification": "5 asset-free command-contract tests passed; actual three-synthetic-WSI smoke completed through all3 real encoders,15 fitted states and pinned writer on Cradle CPU. See vision/examples/smoke_verification.json.",
   "output_schema": "Uses probe-models/schema.json for reporting; best_probe preset; normalized reviewed-input manifest and original vision command flags.",
   "weight_scope": "Included stage1 proposal weight by default; user-supplied complete fitted probe bundle, pinned encoders, permissioned verifier and staged/cached writer. No third-party weights acquired."
 }

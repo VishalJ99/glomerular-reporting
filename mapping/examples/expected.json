@@ -8,5 +8,6 @@
       "All"
     ]
   },
-  "inconsistent": 0
+  "inconsistent": 0,
+  "fixture_contract": "The text explicitly states total N=4 and involvement of all 4; this expectation does not apply to wording that only counts affected glomeruli."
 }

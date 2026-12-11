@@ -4,7 +4,7 @@
       "cuts": [
         {
           "section": "Microscopic Description",
-          "starts_with": "Microscopic Description: Four glomeruli show global glomerulosclerosis."
+          "starts_with": "Microscopic Description: The biopsy contains 4 glomeruli in total."
         }
       ]
     }
@@ -14,7 +14,7 @@
       "cuts": [
         {
           "part": "glomeruli",
-          "starts_with": "Microscopic Description: Four glomeruli show global glomerulosclerosis."
+          "starts_with": "Microscopic Description: The biopsy contains 4 glomeruli in total."
         },
         {
           "part": "immunofluorescence",
@@ -29,7 +29,7 @@
         {
           "id": "F1",
           "evidence": [
-            "Four glomeruli show global glomerulosclerosis."
+            "The biopsy contains 4 glomeruli in total. All 4 glomeruli show global glomerulosclerosis."
           ]
         }
       ]

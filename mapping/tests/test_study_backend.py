@@ -76,3 +76,21 @@ def test_preextracted_entrypoint_skips_early_stages():
         calls.append(stage);return replay[stage][0]
     result=run(evidence,call,statements=[evidence])
     assert calls==['mapper','groups'] and result['probe_labels']['N']==4
+
+
+@pytest.mark.parametrize('returncode,error',[
+    (1,{'result':'API Error: OAuth token has expired. invented-sensitive-provider-body'}),
+    (0,{'error':{'type':'authentication_error','message':'invented-sensitive-provider-body'}}),
+])
+def test_explicit_cli_auth_failure_has_sanitized_distinct_diagnostic(monkeypatch,tmp_path,returncode,error):
+    monkeypatch.setenv('MAPPING_STUDY_ROUTE','claude_p');monkeypatch.setenv('MAPPING_STUDY_TMPDIR',str(tmp_path))
+    payload={'is_error':True,'subtype':'error_during_execution',**error}
+    calls=[]
+    def fake(*args,**kwargs):
+        calls.append(1);return SimpleNamespace(returncode=returncode,stderr='',stdout=json.dumps(payload))
+    monkeypatch.setattr(backend.subprocess,'run',fake)
+    with pytest.raises(backend.AuthenticationError) as failure:
+        backend.call('mapper','invented system','invented user',SCHEMA)
+    assert str(failure.value)=='Claude CLI authentication failed or expired; refresh the CLI login and retry. No fallback used.'
+    assert 'invented-sensitive-provider-body' not in str(failure.value) and len(calls)==1
+    assert not list(tmp_path.iterdir())

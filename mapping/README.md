@@ -108,3 +108,15 @@ Transport errors are generic, provider bodies are discarded, and transport adds
 no logs. The pipeline's requested output still contains private evidence and
 prompts in its trace, as documented above. Tests mock both transports; they do
 not establish a successful current provider call or subscription availability.
+
+Live transport checks differed by host: the Mac CLI reported logged in but rejected
+generation because its OAuth credential had expired. A separate Cradle subscription
+successfully ran the full raw pipeline on the exact bundled invented example.
+It returned N=4, 235 label keys, global sclerosis present with All/All involvement,
+zero pipeline errors, and excluded IF from the extracted statements and mapper.
+Matching replay/tests verify the same deterministic expectations.
+
+The example explicitly states that the biopsy contains 4 glomeruli in total and
+all 4 are affected. An earlier wording only counted affected glomeruli; its unknown
+N in a prior live check was valid. `verification.json` distinguishes the successful
+Cradle generation from the Mac credential block and from mocked transport tests.

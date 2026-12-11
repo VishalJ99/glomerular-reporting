@@ -1,0 +1,17 @@
+# Cradle CPU three-encoder WSI-to-report smoke, Python3.12.16.
+# Actually loaded CONCH-Z, GloPath and CONCH and processed three synthetic WSIs.
+# This is an alternate tested environment, not the original eight-encoder stack.
+torch==2.14.0
+torchvision==0.29.0
+timm==1.0.26
+transformers==4.57.6
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+numpy==2.3.5
+Pillow==13.0.0
+opencv-python-headless==5.0.0.93
+safetensors==0.8.0
+einops==0.8.2
+openslide-python==1.4.7
+openslide-bin==4.0.1.2
+tifffile==2026.11.26

@@ -46,6 +46,18 @@ def _validate(value,schema):
     return value
 
 
+
+class AuthenticationError(RuntimeError):
+    """The CLI explicitly rejected its authentication; provider text is withheld."""
+
+
+def _auth_failure(result):
+    if not isinstance(result,dict):
+        return False
+    diagnostic=json.dumps({key:result.get(key) for key in ('error','errors','result')},ensure_ascii=True)
+    return bool(re.search(r'oauth.{0,60}(?:expired|invalid)|authentication[ _-](?:error|failed|failure)|invalid_api_key|invalid_grant|expired_token|token_expired|unauthenticated',diagnostic,re.I))
+
+
 def _claude(settings,system,user,schema):
     model,_,effort,max_tokens=settings
     if effort=='off':
@@ -66,10 +78,15 @@ def _claude(settings,system,user,schema):
                                     timeout=float(os.environ.get('MAPPING_STUDY_TIMEOUT','1200')))
         except (OSError,subprocess.TimeoutExpired):
             raise RuntimeError('Claude CLI unavailable or timed out; no fallback used') from None
+        try:
+            result=json.loads(response.stdout)
+        except (ValueError,TypeError):
+            result=None
+        if (response.returncode or isinstance(result,dict) and result.get('is_error')) and _auth_failure(result):
+            raise AuthenticationError('Claude CLI authentication failed or expired; refresh the CLI login and retry. No fallback used.')
         if response.returncode or re.search(r'unknown.{0,30}--(?:effort|model)',response.stderr or '',re.I):
             raise RuntimeError('Claude CLI rejected the request; no fallback used')
         try:
-            result=json.loads(response.stdout)
             stop=result.get('stop_reason') or result.get('subtype')
             if result.get('is_error') or stop not in (None,'success','end_turn','tool_use','stop_sequence') or result.get('terminal_reason')=='refusal':
                 raise ValueError()

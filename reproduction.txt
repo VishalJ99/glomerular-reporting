@@ -12,14 +12,18 @@ Setup: follow INSTALL.md for the component being run. Work from the repository r
 4. Follow reporting/README.md to apply probe thresholds and produce a written paragraph.
 5. experiments/README.md documents the image baselines, ablations, fixed-statement mapper comparison, visual benchmarks, and report and recognition scores.
 
-Verification with private study records:
+Verification (private cohort and invented test inputs):
+- A live first-party Claude run on the invented report with four total glomeruli recovered N=4, 235 target keys and global glomerulosclerosis present in All. The immunofluorescence statement was excluded from the light-microscopy target path.
 - The released clinical split generator reproduced all 995 train/validation/test assignments and all 895 development fold assignments.
 - Applied to the 895 archived development group-target records, mapping.matrix.labels_for reproduced 895/895 glomerulus counts and 210,325/210,325 per-target label records. This checks deterministic conversion. Live clinician audit and re-extraction of patient reports were separate study activities.
 - Zero-shot score-to-writer projection reproduced all 100 archived input finding lists, using the 51 supported keys and the original 0.5 thresholds.
 - Using the regenerated five-fold probe at the original development thresholds, 5,022/5,100 supported recognition decisions matched the archived final scoring run. A separate early run supplied the structured inputs to the blinded report comparison. Its 100/100 supported finding lists and 100/100 system prompts replay exactly from its archived scores. See reporting/reproduction.txt.
 - On a held-out biopsy with 352 crops across three stains, reloading all 15 fitted states reproduced the regeneration run within 0.000018 maximum absolute probability error. Its real one-biopsy predictions passed through the pinned CPU writer to produce a nonempty 47-token draft.
+- A three-slide synthetic Aperio example (one reviewed box on each H&E, PAS and Jones slide) completed the published biopsy_to_report.py workflow on Linux CPU. The actual three encoder readouts had 768, 768 and 512 columns. The restored probe returned 234 finite scores; the pinned Qwen writer generated a paragraph. The raw-slide detector still requires an authorised copy of its fitted second-stage verifier.
 - A fresh synthetic finding passed through the actual Qwen/Qwen3.5-4B writer, revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a, on Linux CPU. Prompt replay and projected-array unit tests also run offline.
 
 Clinical data requests go through the relevant institution. Cohort membership and original case-level predictions are outside this release. This public-facing package contains synthetic fixtures only. Upstream checkpoint terms and the fitted verifier restriction are in weights/UPSTREAM.md.
 
 Clinical recognition replay: on the prespecified 73-biopsy primary test subset, restored versus archived final recognition yielded lesion micro-F1 0.7493 versus 0.7464. This comparison used the 28 supported lesion columns and their 1,612 known reference outcomes. It is separate from the earlier predictions used to write the drafts for blinded reading.
+
+Release checks: from an asset-free checkout on the Mac mini, the full suite passed 359 tests and 6 subtests using Python 3.13 with requirements/core.txt plus PyTorch, torchvision, timm, h5py and opencv-python-headless. Command: python -m pytest --import-mode=importlib -q. The draft GitHub assets were downloaded into a separate clone, verified against weights/SHA256SUMS, extracted, and all 35 probe manifest hashes were checked. The study's separately licensed encoder and verifier checkpoints are excluded from these downloads.
