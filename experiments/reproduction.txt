@@ -1,0 +1,6 @@
+Ticket: PER-722
+Sources and source/output SHA256: experiments/provenance.json
+Numerical verification: python -m pytest experiments/probes experiments/zeroshot reporting splits/test_grouped.py
+Image-prefix/report/tree integration: python -m pytest experiments/test_integration.py
+Only synthetic inputs used by these tests. No GPU training or paid inference run.
+Source adapters and runtime schemas: experiments/README.md

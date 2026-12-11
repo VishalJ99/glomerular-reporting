@@ -1,0 +1,101 @@
+{
+  "about": "Banff score share constraints used by ranges-2026-11-30. Denominators differ: Banff g uses non-globally-sclerosed glomeruli and mm uses non-sclerotic glomeruli, whereas labels use all sampled glomeruli. This discrepancy is retained, without correction, from the study.",
+  "scores": [
+    {
+      "lesion": "Glomerulitis",
+      "attribute": "Banff g score",
+      "values": {
+        "g0": {
+          "share_pct": [
+            0,
+            0
+          ],
+          "amount": [
+            "None",
+            "None"
+          ],
+          "note": "no glomerulitis: absent"
+        },
+        "g1": {
+          "share_pct": [
+            0,
+            25
+          ],
+          "amount": [
+            "Few",
+            "Few"
+          ],
+          "note": "less than 25% of glomeruli"
+        },
+        "g2": {
+          "share_pct": [
+            25,
+            75
+          ],
+          "amount": [
+            "Some",
+            "Many"
+          ],
+          "note": "25 to 75% of glomeruli"
+        },
+        "g3": {
+          "share_pct": [
+            75,
+            100
+          ],
+          "amount": [
+            "Many",
+            "All"
+          ],
+          "note": "more than 75% of glomeruli"
+        }
+      }
+    },
+    {
+      "lesion": "Mesangial matrix expansion",
+      "attribute": "Banff mm score",
+      "values": {
+        "mm0": {
+          "note": "no more than mild expansion in any glomerulus: says nothing about mild expansion, so no absence"
+        },
+        "mm1": {
+          "share_pct": [
+            0,
+            25
+          ],
+          "amount": [
+            "Few",
+            "Few"
+          ],
+          "bound": "lower",
+          "note": "at least moderate increase in up to 25% of glomeruli; mild cases may add more"
+        },
+        "mm2": {
+          "share_pct": [
+            26,
+            50
+          ],
+          "amount": [
+            "Some",
+            "Some"
+          ],
+          "bound": "lower",
+          "note": "at least moderate increase in 26 to 50%"
+        },
+        "mm3": {
+          "share_pct": [
+            50,
+            100
+          ],
+          "amount": [
+            "Many",
+            "Many"
+          ],
+          "bound": "lower",
+          "note": "at least moderate increase in more than 50%"
+        }
+      }
+    }
+  ],
+  "drop_keys": []
+}

@@ -1,0 +1,705 @@
+{
+  "runs": [
+    {
+      "run": "z00-conch",
+      "config_sha256": "ad78a2c0e684a75547e061126dd392e5e81e1a58abe873f4446c638b2177e773",
+      "encoder": "conch",
+      "model_temperature": 56.347694396972656,
+      "learned_temperature": 56.347694396972656
+    },
+    {
+      "run": "z00-conchz",
+      "config_sha256": "ea18739f2128afbbc1162a41b8ff705e4644bdc207e74f941e0ce50fb02e052d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z00-keep",
+      "config_sha256": "278e4503a965c428124529ba6f4e17caefe93fb262b0bee21b066aab3dcdbc18",
+      "encoder": "keep",
+      "model_temperature": 28.39988899230957,
+      "learned_temperature": 28.39988899230957
+    },
+    {
+      "run": "z00-musk",
+      "config_sha256": "ea0efe327d91f2ad5b50030292e36408982e7c6138c000fbc97e71d83393f3bc",
+      "encoder": "musk",
+      "model_temperature": 100.0,
+      "learned_temperature": 93.625
+    },
+    {
+      "run": "z01-conchz-name-syn",
+      "config_sha256": "5256f506e97416278777663b27c18e36df635e2a80e78edbef13e069ae20281f",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z02-conchz-name-def",
+      "config_sha256": "d23dacc903ea532135801f3570e4f0ffc9e3283df6361381d6667377d99006f3",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z03-conchz-name-syn-def",
+      "config_sha256": "791044a3727c2f1326350e303bcab879b5b57adda3b218d0e8f07959f9355961",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z04-conchz-conch22",
+      "config_sha256": "2b5dbce4f20eaa180a4f8b144c711778294b3a84e112e6a38e7086b85b54da7a",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z05-conchz-conch22-organ",
+      "config_sha256": "bbda5ea5ff0c1e2721eda2ce7038d7cef68aebdddcd2b49f511f2dbb59d3bb14",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z06-conchz-organ-prefix",
+      "config_sha256": "bca174ca8807ba143b031a276016d5936d637ab1cae101b86510741ea20de75d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z07-conchz-stain-aware",
+      "config_sha256": "8157e93f2c886bb93a9b80fac39d09670267580f4b4a648111c0f35101bd5115",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z08-conchz-neg-without",
+      "config_sha256": "a92ba1fa67948d5c91273632f157bb67b90f80d4a516acce646718a46f88ec9d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z09-conchz-neg-norm-without",
+      "config_sha256": "e6aea173854628b027d012c18de791a22331ca787a77195dbcbb9e76ac3c9793",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z10-conchz-neg-sibling",
+      "config_sha256": "f96af432af8447af17e7102608c9d0b1fc461b7f57ff26c947990cdcd830a4a1",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z11-conchz-score-cos-pos",
+      "config_sha256": "365c220e93504661309d508fb0c29b9fe7377227257239b5244097db7076bd94",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z12-conchz-score-margin",
+      "config_sha256": "55a1b57096244a3a299c7801c09b11d3d8489777758e50ea50240e8874388870",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z13-conchz-score-sibling-sm",
+      "config_sha256": "44dbbef756e82d425a5a6f68fbc0484b1446031a723a18610b2fa3a4e92c1187",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z14-conchz-temp10",
+      "config_sha256": "ba51a60feafa67b3410c76e908dae53eff9fa9d8ae4ff218d75dabbf88415687",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z15-conchz-temp20",
+      "config_sha256": "ac729f97b9f7deb87f5845b40ce77cb2a17dac70c62f9bd772fef9ad03a366e2",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z16-conchz-temp100",
+      "config_sha256": "b35c000686113cc6e7266c6a15ac78e4fa8bf6fc14f2a894358fc2f3cc850b6b",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z17-conchz-img-center-global",
+      "config_sha256": "9322a5ffe6991e0bea283ee7b4ee8a3b99c2ca53e123240154e930bf03498a71",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z18-conchz-img-center-stain",
+      "config_sha256": "7461c5690b1dec95a86acb53652eb6d86ed6941296f600b1c9ddbc11c0531e56",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z19-conchz-stain-zscore",
+      "config_sha256": "d247ea5c3752428188682c9508dfb147883e2c159bfbe660374b9b4b7852800b",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z20-conchz-text-center",
+      "config_sha256": "b92b5d90ee28efa5eadfcac07e578d2f702ffff5c84b276b7a2d0fe51b6f543a",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z21-conchz-pool-max",
+      "config_sha256": "f9039a6b4d8a5bcc58ab0320165dae3f36932f60739d605f09fd69a310150932",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z22-conchz-pool-topj5",
+      "config_sha256": "68ef5e8cca642a47e93341dcd59bbcbfa1aaa693a624d653539d0fb382836a17",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z23-conchz-pool-topp10",
+      "config_sha256": "b5cf593b51bef24def5c2d120f5e99e3b7889b88ef5f4ddc2792af5d2f254b65",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z24-conchz-pool-lse10",
+      "config_sha256": "97ff7a762214d89d48bac6b8b2be0ca6fe2c889bcfd494ffaecee31cf087f3a9",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z25-conchz-pool-noisyor",
+      "config_sha256": "2e495c2055a68734d35bcd53b87c33d615d4aa0e74c9b9fdeeb96db1cbfaf18c",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z26-conchz-pool-lse5",
+      "config_sha256": "0dc17892f9bf11d880452ed3314b53f3b0b672eb22c34987f846d9a4684ef39e",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z27-conchz-routed-lse10",
+      "config_sha256": "9ce6750b751c0d3b80c0a7b8b7183c0e1c037b1e5ee9aade9f0f3f3d8845957e",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z28-conchz-routed-topj5",
+      "config_sha256": "f2933b9cde12422b3c4a6e734707966ac659198f32c2760af88381f42240d2fa",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z29-conchz-fusion-late-mean",
+      "config_sha256": "9f907218c38644619986394b569ea100db12dea62bc9545cb3b8886c814b3902",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z30-conchz-fusion-late-zmean",
+      "config_sha256": "e55ebb8f139dcf7a9a05296c82e88070c4646dacad04f302fa8f7adc2e329977",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z31-conchz-fusion-late-max",
+      "config_sha256": "d68f4082fef6c335f0ecf27bf9950a1ad83076430438dbf42c40a1adbd364809",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z32-conchz-tree-upmax",
+      "config_sha256": "967fb9286c3774f27b9033e73650fa5c5709261b9cccc463f96c32b9b237027f",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z33-conchz-tree-c2f",
+      "config_sha256": "6cb1a683d0fe1da038ecf9e720e88a169f740835fa350dc2486400b89888451d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z34-conchz-cum-quantile",
+      "config_sha256": "0e433721913d6bc32930794d77696be805f836dc161c186096847d8698a0135c",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z35-conchz-banff-soft",
+      "config_sha256": "a8b7bfb47d1ab00136a099ff538fbe02479ae4ca4492208aa895a3b8d7f2080e",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z36-conchz-det-weight",
+      "config_sha256": "13b0d2b93d97ecb72877a6d83f4848af37194ba99cf6b51c9036d05e83bdf6fd",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z37-conchz-biopsy-center-lse",
+      "config_sha256": "04079516e6f91b48e7f080244d0fc492fda54f50857c41fde69d9b864ebe8ba7",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z38-conchz-imgcenter-zscore",
+      "config_sha256": "51876761f5bf3b0fb49dd2dd56eb00e828be65a7dfb1f6bcc06ae64a891ec301",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z39-conchz-lse10-upmax",
+      "config_sha256": "642c2172b8e7bf5d704dc2472b3ab60f69cdac2d1c1898453cbf1d32f9377dca",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z40-conchz-cum-power",
+      "config_sha256": "ecc1d3b55c723f8e971fb72faddc6e889a49c7635c280da8c5d49de3892f15fd",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z41-conchz-lse8-both-power",
+      "config_sha256": "1090c3cf1f8d7139eacbcaa4b2a148d96fc328e63c227351aa802851bc42fe61",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z42-conchz-logit-lse15-power",
+      "config_sha256": "e4cdb6c6ba9273c29af7aa1344f9032a2efc2040f77a876376b34f35cc7dc88d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z43-conchz-det-lse8-both-power",
+      "config_sha256": "2dee75d6b5c6bc5683359a917dffd79e654759fa1f7e3a625948905b2b3a0c5e",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z44-conchz-stain-multi",
+      "config_sha256": "ca898289e2688e78df982d843d17a5a0a76b8e674c325c049935bb0ffd8d5141",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z45-conchz-conch22-stain",
+      "config_sha256": "115a3cc70d2c99069cb45618a6b782ee72c69504c61b467552b41d28e5f77ac9",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z46-conchz-z41-name-def",
+      "config_sha256": "fd754f305506db11b1860739dda3d7fbbd75cafb031f26aa617609e93b32394c",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z47-conchz-z41-neg-matched",
+      "config_sha256": "b8d50a6dd9557cdd52f7083796418ab2f2a1428eba28b0ec2748bb8240110f9f",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z48-conchz-conch22-stain-def",
+      "config_sha256": "d5dad65b364504f1e6fe48e14de53d2a0d64f8e8fb03f045f91fd11b41db0af0",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z49-conchz-stain-multi-def",
+      "config_sha256": "f95d5139247597561c5ae83461954fb91e5aa9a73d3e33613714e9c73322abe8",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z50-conchz-conch22-stain-def-det",
+      "config_sha256": "fb4cbfc47dc3b8ca14a1580506db67eb62eb0a5b079eb0302002eb64a92be15d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z51-conchz-z41-name-syn-def",
+      "config_sha256": "be18c3bd14bd1454e59b005f498226ceab1df34af8d8789132e21c1841901676",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z52-conchz-bal-clean-syndef",
+      "config_sha256": "e1a1b255295c445e0305a8aa730960666714c4f527e799a88b6ccf7b0dcb29d7",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z53-conchz-stain-multi-bal-syndef",
+      "config_sha256": "770f0cb3e7dbf48f9c4c7bf11cb2e3785a6a7736d41a68d00272f378842314e8",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z54-conchz-conch22-stain-bal-syndef",
+      "config_sha256": "dc09898f6a59cf01fb5e267d7b74d1920064abe3cc114ba7a238fdcb0faf501d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z55-conchz-bal-syndef-dagtext",
+      "config_sha256": "6351b1c70ea3c0dcdd42a99e98285e6df1969d630a227fe46bca2d493449356a",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z56-conchz-syndef-dagtext",
+      "config_sha256": "38d2466e74dfdf763e1c80fc8f4f97de81f8e58b4edc28faad92b679d9ed9215",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z57-conchz-syndef-dagtext-det",
+      "config_sha256": "b2883222cd33f039fa30ae407e6e5a9093704018ac539f6b130a147b59a4534d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z58-conchz-c22stain-def-dagtext",
+      "config_sha256": "ccc46104a616c8a8b9a97aaedb457c3ad6b8de4ca1795ccf76705f7f044d4deb",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z59-conchz-c22stain-def-dagtext-det",
+      "config_sha256": "4dc59678782443071b0b4fc5905cebec63e9ba55fed379cefe1a7063989c0566",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z60-conchz-dual-cone",
+      "config_sha256": "ee5ccc2063b5d37217bca7fcfb5da2afe8203f0f7e8439345109ec54c9ca718d",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z61-conchz-abtt-pc2",
+      "config_sha256": "6ca855d029ae6cdf1be5ac1866b8e7b8c491c3f1be55bf65d129c8f48c647daa",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z62-conchz-abtt-pc6",
+      "config_sha256": "72ea22173c14c1c269fb0c2fae37620e9cadf772b89a4493eb8134793cb48bf4",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "z63-conchz-stain-multi-syndef-dag",
+      "config_sha256": "0bd970d538aa82adf46d91fccf2c9b237550e307e596f2f7a90f153c8334aef7",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-exploratory-dev-top2-conchz-musk-3dc981c72f47",
+      "config_sha256": "3dc981c72f4787ecc6f5d03ae2c14ad2b6bb59b8a3de6fa6ec8ea660fcd8eea4",
+      "encoder": "conchz+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top2-conchz-musk-7a9a730fa18e",
+      "config_sha256": "7a9a730fa18ee684131e05073852acaf2e0440e3fab71013fcb1ad941c61ac18",
+      "encoder": "conchz+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top2-conchz-musk-a1f5288fddaf",
+      "config_sha256": "a1f5288fddafb81fbc7571d5811c2428e0b64a6be9b8e8bb0f197f6f86c29e0f",
+      "encoder": "conchz+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top3-conch-conchz-musk-118c2bcd6c98",
+      "config_sha256": "118c2bcd6c981942b1d342ff8cfe8eeb5f09598ba598c73fd14929130dc56983",
+      "encoder": "conch+conchz+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top3-conch-conchz-musk-2426dc99bfe3",
+      "config_sha256": "2426dc99bfe354defd921b5332c1503c09c611f3ab809bcbb41005578571d4cf",
+      "encoder": "conch+conchz+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top3-conch-conchz-musk-64b51ad3f34d",
+      "config_sha256": "64b51ad3f34d1acf0a73e35306105e6769b06cd34eb88daeff01dd2f52d153a8",
+      "encoder": "conch+conchz+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top4-conch-conchz-keep-musk-5849ada2a3a9",
+      "config_sha256": "5849ada2a3a90d728332361d28256b0d2f5c0e93927d8016ca00c2f450df2e7d",
+      "encoder": "conch+conchz+keep+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top4-conch-conchz-keep-musk-6feac4077c7a",
+      "config_sha256": "6feac4077c7a6bf5d66c863a8f25ef1e7acd9db98b2069e6c41caf74c8a7fb53",
+      "encoder": "conch+conchz+keep+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-exploratory-dev-top4-conch-conchz-keep-musk-8aa26e473fe5",
+      "config_sha256": "8aa26e473fe5580e729f98ab18784c15154cde289fea9b3258e4b6d82edfd1e0",
+      "encoder": "conch+conchz+keep+musk",
+      "model_temperature": null,
+      "learned_temperature": null
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conch-6ff331ec",
+      "config_sha256": "6ff331ec407fed2bbe362330deed8ea1b503fe1fbb69a230ae323b51ecacc679",
+      "encoder": "conch",
+      "model_temperature": 56.347694396972656,
+      "learned_temperature": 56.347694396972656
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-8b382a1c",
+      "config_sha256": "8b382a1c9a272d14decc3a2524b6564c81c1418e19d2a1c4f6d7be4dbfce89a8",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-only_HE-ae8b52c6",
+      "config_sha256": "ae8b52c6f04fa1f9ff9ab5a42743779cb809acf72103c2fa7ff10e71ed3879af",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-only_Jones-a3ae0832",
+      "config_sha256": "a3ae0832964110412714579d815111dbc566292c4035194c1602029f63a91e96",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-only_PAS-085a4229",
+      "config_sha256": "085a42296a2bed38e4bdb525033a6e895ed34813368a768b5189e07401eff1fe",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-keep-68e63478",
+      "config_sha256": "68e63478e620e59eecac6c102daf91352b17235793f1d9a7257d302d184cb6ae",
+      "encoder": "keep",
+      "model_temperature": 28.39988899230957,
+      "learned_temperature": 28.39988899230957
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-musk-5c949bba",
+      "config_sha256": "5c949bba69afa2d8c20c85d40f20cf5f27ff59cc7d239b287c59ff3ecdc812cb",
+      "encoder": "musk",
+      "model_temperature": 100.0,
+      "learned_temperature": 93.625
+    },
+    {
+      "run": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-musk-literal-a88d4011",
+      "config_sha256": "a88d4011ed81f7e4890aa6c427c95e96a57eab57505ff3b620e286f8cb70e6ef",
+      "encoder": "musk",
+      "model_temperature": 100.0,
+      "learned_temperature": 93.625
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conch-fbdecff1",
+      "config_sha256": "fbdecff15c7e249a31950028f1b5bdab5e22d8a50207b727313b40d441e2b219",
+      "encoder": "conch",
+      "model_temperature": 56.347694396972656,
+      "learned_temperature": 56.347694396972656
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-36d65d2e",
+      "config_sha256": "36d65d2edd5e360772044618a96a2e7f447e20d0e7c70149c24a97bb0fe51ccb",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-only_HE-aa02e248",
+      "config_sha256": "aa02e2482cd460d945432c2bdb0ce68da390bf73fc603b2a7e268203ad833503",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-only_Jones-41101a6d",
+      "config_sha256": "41101a6d55e8a505fb14624e01528623bb39665dcb073b72a1daf4a62cab843b",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-only_PAS-2846a68d",
+      "config_sha256": "2846a68d8655835f0368c33c5354eb8146d80dc835e960917d1b6897bd93b9fd",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-keep-d37403c2",
+      "config_sha256": "d37403c26e5b77e66efa3e7ce3b05f503ba1df7310a747934537fab68d2fbfbe",
+      "encoder": "keep",
+      "model_temperature": 28.39988899230957,
+      "learned_temperature": 28.39988899230957
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-musk-a449f01d",
+      "config_sha256": "a449f01d776585c400b0fef004b8ddfdb40e16915c9bf509f8dcdab3104340a3",
+      "encoder": "musk",
+      "model_temperature": 100.0,
+      "learned_temperature": 93.625
+    },
+    {
+      "run": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-musk-literal-953a232f",
+      "config_sha256": "953a232f7c282b53bd604a512688e36c5c056120a7df11214d884ff9d812bfc8",
+      "encoder": "musk",
+      "model_temperature": 100.0,
+      "learned_temperature": 93.625
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conch-3bafaedd",
+      "config_sha256": "3bafaedd5464b6dfbb2c4afdd09e4dc2c116290ace4de207cc246dd0569a68c0",
+      "encoder": "conch",
+      "model_temperature": 56.347694396972656,
+      "learned_temperature": 56.347694396972656
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-d514d36f",
+      "config_sha256": "d514d36f4d4ce83424f060ef074383322a1a8a197e3ee067537fdfefbadbfc98",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-only_HE-c46f4b83",
+      "config_sha256": "c46f4b83b7c2286a38c9fd5b7f4538c459b8615632f1b04a39d38255a21b77d8",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-only_Jones-49f23921",
+      "config_sha256": "49f239217766a5ef5eb112f4d4fb76773221e5c4198fee470229f9df70b95d51",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-only_PAS-142d594c",
+      "config_sha256": "142d594ca9ab13fe9fbd152f05d6bb75111d95160735353d37604b4c65ee9776",
+      "encoder": "conchz",
+      "model_temperature": 57.31697463989258,
+      "learned_temperature": 57.31697463989258
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-keep-9a08459f",
+      "config_sha256": "9a08459f92113eb6f0359bf8edd5f5660323c05ab9edb36fed0f906bf0787a45",
+      "encoder": "keep",
+      "model_temperature": 28.39988899230957,
+      "learned_temperature": 28.39988899230957
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-musk-4f0bf512",
+      "config_sha256": "4f0bf51290d24f6214d1d523d32f1530104cc888d97c85dceec47502812a527a",
+      "encoder": "musk",
+      "model_temperature": 100.0,
+      "learned_temperature": 93.625
+    },
+    {
+      "run": "zp2-z56_conchz_syndef_da-f772dc70-38d246-musk-literal-cdd045ee",
+      "config_sha256": "cdd045ee0198a8bced24d6720e7e106697a8f3a23173fed2cbc3dba9a29af92c",
+      "encoder": "musk",
+      "model_temperature": 100.0,
+      "learned_temperature": 93.625
+    }
+  ],
+  "scope": "Config hashes and author temperature metadata only; no case inputs or outputs"
+}

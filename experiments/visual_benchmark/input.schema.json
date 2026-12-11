@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "crops"
+  ],
+  "properties": {
+    "synthetic": {
+      "type": "boolean"
+    },
+    "crops": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "HE": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "file",
+              "slide"
+            ],
+            "properties": {
+              "file": {
+                "type": "string"
+              },
+              "slide": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "PAS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "file",
+              "slide"
+            ],
+            "properties": {
+              "file": {
+                "type": "string"
+              },
+              "slide": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "Jones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "file",
+              "slide"
+            ],
+            "properties": {
+              "file": {
+                "type": "string"
+              },
+              "slide": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

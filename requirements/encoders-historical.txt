@@ -1,0 +1,19 @@
+# Separate Python 3.11 environment. Versions recorded by original encoder manifests.
+# These describe the study image-reader environment; full encoder loading is not
+# re-tested during the public release and weights/source repos remain external.
+torch==2.9.0
+torchvision==0.24.0
+timm==1.0.26
+transformers==4.57.6
+huggingface-hub==0.36.2
+albumentations==1.4.24
+opencv-python-headless==4.13.0.92
+# Reader/array extras; not claimed as recovered original version pins.
+openslide-python
+numpy
+Pillow
+safetensors
+sentencepiece
+einops
+fairscale
+pyisyntax>=0.1.7

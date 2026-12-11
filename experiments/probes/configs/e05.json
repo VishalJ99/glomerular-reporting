@@ -1,0 +1,32 @@
+{
+  "anchor_mode": "cumulative",
+  "cosine_lr": true,
+  "device": "cuda",
+  "eval_every": 10,
+  "inference_beta": 1.0,
+  "inference_gamma": 2.0,
+  "logistic_sum_inference": true,
+  "lr": 0.01,
+  "max_epochs": 120,
+  "mode": "mil",
+  "normalize_by_bag_size": false,
+  "pooling": "noisy_or",
+  "readouts": [
+    {
+      "arrays": [
+        "uni2h__resize__cls.npy"
+      ],
+      "view": "resize"
+    }
+  ],
+  "seed": 42,
+  "stain_mode": "joint",
+  "wd_grid": [
+    0.005,
+    0.02,
+    0.1,
+    0.5,
+    2.0,
+    8.0
+  ]
+}

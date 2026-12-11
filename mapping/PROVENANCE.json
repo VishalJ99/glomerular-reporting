@@ -1,0 +1,214 @@
+{
+  "ticket": "PER-722",
+  "source_commit": "2b2b84a5cbfe6c91885a5a53ecdd8c99e19cfbb0",
+  "entries": [
+    {
+      "source": "tools/discovery/map_reports.py",
+      "source_sha256": "808a4f0f6f6c5251af5612c613edf2804122bdea130c4dd68118ccb99fb73c79",
+      "functions": [
+        "definitions",
+        "mapper_definitions",
+        "ontology_text",
+        "compose",
+        "on_scale",
+        "wnorm",
+        "unlisted",
+        "schema"
+      ],
+      "assignments": [
+        "TYPE_TAG",
+        "WNORM"
+      ],
+      "adaptation": "AST-selected functions/constants, source docstrings retained, imports/path router replaced; private CLI, routes and data IO omitted"
+    },
+    {
+      "source": "tools/discovery/map_groups.py",
+      "source_sha256": "770dbdd8a8d05c989ce13a9f3d4dc102e74697466c517fccc3ca81126353f154",
+      "functions": [
+        "compose",
+        "schema",
+        "finding_lines"
+      ],
+      "assignments": [
+        "READING",
+        "SCHEMA"
+      ],
+      "adaptation": "AST-selected functions/constants, source docstrings retained, imports/path router replaced; private CLI, routes and data IO omitted"
+    },
+    {
+      "source": "tools/discovery/resolve_contradictions.py",
+      "source_sha256": "7bcd50411c0806c6eb15e8ba13faa85001ec5f08a8c008967b7f19de6ea38a53",
+      "functions": [
+        "ancestors",
+        "ups",
+        "clashes",
+        "compose",
+        "schema",
+        "live",
+        "fline",
+        "clash_text",
+        "user_message",
+        "cover_others",
+        "apply",
+        "tiny_onto"
+      ],
+      "assignments": [
+        "OTHERS"
+      ],
+      "adaptation": "AST-selected functions/constants, source docstrings retained, imports/path router replaced; private CLI, routes and data IO omitted"
+    },
+    {
+      "source": "tools/discovery/targets.py",
+      "source_sha256": "56d2958f1a82e294ca8f1428b6a4a194f719ea1ca0945e3c3ed88dc4c18faf3f",
+      "functions": [
+        "not_mentioned",
+        "propagate",
+        "inconsistent",
+        "build"
+      ],
+      "assignments": [
+        "A1",
+        "NO_GLOMERULI",
+        "ALL",
+        "CODE"
+      ],
+      "adaptation": "AST-selected functions/constants, source docstrings retained, imports/path router replaced; private CLI, routes and data IO omitted"
+    },
+    {
+      "source": "tools/discovery/resolve_lacking.py",
+      "source_sha256": "95f87e63048ef60a1ac02a26f69de7229e5301600311938856e8e53b0c7b549d",
+      "functions": [
+        "dropped_text",
+        "schema"
+      ],
+      "assignments": [],
+      "adaptation": "AST-selected functions/constants, source docstrings retained, imports/path router replaced; private CLI, routes and data IO omitted"
+    },
+    {
+      "source": "tools/discovery/split_agents.py",
+      "source_sha256": "9466880fcd66a7bb5e19a24fbcaafb782dfec7c6ef278d21c4d90f11167aca6f",
+      "functions": [
+        "cut",
+        "cuts_schema"
+      ]
+    },
+    {
+      "source": "data/structured/pipeline_v2/stage3/ontology_freeze_v1.json",
+      "source_sha256": "408be1f10b00e83153379d5ce88db11fc06beb71757794b7361550f00f737ee1",
+      "retained_fields": [
+        "root",
+        "lesions.name",
+        "lesions.definition",
+        "lesions.coding_notes",
+        "lesions.attributes",
+        "lesions.family",
+        "lesions.parents.parent",
+        "lesions.synonyms.name",
+        "lesions.synonyms.implies"
+      ],
+      "removed_fields": [
+        "source",
+        "recorded_values",
+        "stage2d_parents",
+        "stage2d_reason",
+        "parents.reason",
+        "synonyms.reason"
+      ],
+      "nodes": 75,
+      "non_root_lesions": 74,
+      "attributes": 66,
+      "attribute_values": 160
+    },
+    {
+      "source": "tools/discovery/mapper.md",
+      "source_sha256": "65d0d3edf41a607ee35fd4808adc662e888856994b3594464f3f67e8f1a89f05",
+      "release": "mapping/prompts/mapper.md"
+    },
+    {
+      "source": "tools/discovery/groups.md",
+      "source_sha256": "a4bf837c7bb5320be2e0a03b6200b1407710982098ea0ed88076b3d8df2304db",
+      "release": "mapping/prompts/groups.md"
+    },
+    {
+      "source": "tools/discovery/contradictions.md",
+      "source_sha256": "61927a99e37ffe19f9f4c801f8b3935be7558aa55d96d843fcdd55bbc0e12bc5",
+      "release": "mapping/prompts/contradictions.md"
+    },
+    {
+      "source": "tools/discovery/lacking.md",
+      "source_sha256": "c394ce569dc9396f2939fcb8972e73f81726968a396127841feb4a08def22b8a",
+      "release": "mapping/prompts/lacking.md"
+    },
+    {
+      "source": "tools/discovery/pass1_structure_report.md",
+      "source_sha256": "8eb835d8a49f1c952d443fafc24e3293ba20e8a39a523b0ce5a8a3a995a45065",
+      "release": "mapping/prompts/pass1_structure_report.md"
+    },
+    {
+      "source": "tools/discovery/probe_labels.py",
+      "source_sha256": "702ffbe4c0a055f2d6b9e386e923365fbb868bfd1195fb2118c4b6e3e02c221a",
+      "adaptation": "Functions, Tree and scientific constants selected; private multi-split CLI omitted. shares_index alias file relocated unchanged."
+    },
+    {
+      "source": "tools/discovery/map_glom.py",
+      "source_sha256": "6802db4c99b4413c16ee5dc723bc42a646d30880f68a3fe5d8b821645f3ac616",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "tools/discovery/prompt_parts/definitions.md",
+      "source_sha256": "5e7565f20fe0884a5f816b0203c14da4311e50807151cee72be33ac068ef9829",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "tools/discovery/prompt_parts/matching_rules.md",
+      "source_sha256": "af75e8632f8a0f0975aac829701dbb1c8633a0136e3834f392c78e3fe44ece47",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "tools/discovery/prompt_parts/lesion_or_attribute.md",
+      "source_sha256": "cdafdd64950d986e711c739f0b3a54b642455224b03a3180bef407074b212dad",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "tools/discovery/prompt_parts/sources.md",
+      "source_sha256": "0a0a372182cf9e1e615f427eb330a42f2d12f3974d88ec4b102d4d8db055305e",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "tools/discovery/score_shares.json",
+      "source_sha256": "406a0ceae943b12708b8ad1c8c23d004c81bc7af14ff987c933b0d2699109b4b",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "tools/discovery/freeze_edits.json",
+      "source_sha256": "e93973496da130b5cbb53beb935b28c538e78410ed528148c51b0555b10a1c79",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "data/structured/pipeline_v2/stage3/ontology_round3_dropped_attributes.json",
+      "source_sha256": "de3e1ab20bbe126dc7a56a6f9064efd4e87019a942e0b96c87eea01a17660937",
+      "adaptation": "Only scientific prompt/constants/scales required for exported lane retained; no whole private source file copied unless generic prompt part."
+    },
+    {
+      "source": "data/structured/split_haiku_all_v3.jsonl",
+      "selected_field": "calls[0].system",
+      "system_sha256": [
+        "38e51e9eb5393032609a8b8fd325b39c1af3cc8b91d6ec2e0969323d74d914cd"
+      ],
+      "adaptation": "System strings only; report inputs, raw outputs, IDs and costs excluded. Stored parts prompt generic IF example replaced as disclosed."
+    },
+    {
+      "source": "data/structured/split_haiku_all_v3.jsonl",
+      "selected_field": "calls[1].system",
+      "system_sha256": [
+        "76115954b7fa6aad0ae9ca1eb99332557ad157b23e1301bdb09f7483dca46b1f"
+      ],
+      "adaptation": "System strings only; report inputs, raw outputs, IDs and costs excluded. Stored parts prompt generic IF example replaced as disclosed."
+    }
+  ],
+  "prompt_changes": "The generic IF example in stored parts.md overlapped clinical corpus wording and was replaced by an explicitly synthetic processing sentence. No patient-report few-shots were copied or replaced. Raw ontology recorded-value examples and rationale were removed; short clinical synonyms and general pedagogical rule examples retained. Third-party reference tables are caller-supplied, not redistributed.",
+  "stored_split_prompt_variants": [
+    1,
+    1
+  ]
+}

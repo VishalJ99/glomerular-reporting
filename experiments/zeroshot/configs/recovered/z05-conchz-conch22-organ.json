@@ -1,0 +1,13 @@
+{
+  "encoder": "conchz",
+  "text_source": "name",
+  "template_bank": "conch22",
+  "conch_organ_prefix": true,
+  "neg_mode": "normal",
+  "image_center": "none",
+  "score_mode": "softmax2",
+  "temperature": "model",
+  "pool_mode": "mean",
+  "stain_fusion": "joint",
+  "tree_mode": "raw"
+}

@@ -1,0 +1,69 @@
+{
+  "_note": "Criteria for the glomerulus-detection evaluation set. 'design' picks the sampling design: 'marginal_floors' (final: balance the margins of six clinical criteria), or one of the two earlier designs 'g_cg_cells' (3 x 3 g x cg cells; scanner_allocation 'equal_overall' or 'proportional_within_stratum'). Edit the block of the chosen design and rerun tools/glom_check/draw_eval_sample.py; no code change needed.",
+  "seed": 20261122,
+  "n_total": 300,
+  "stains": ["PAS", "silver", "HE"],
+  "report_prefix": 60,
+  "inputs": {
+    "reports": "data/transplant_wsi_reports_v8_PRIVATE.csv",
+    "slide_join": "data/glom_sclerosis_check/slide_join.csv",
+    "slide_frame": ["data/glom_sclerosis_check/slides_phaseA.csv", "data/glom_sclerosis_check/slides_phaseB.csv"],
+    "sclerosed": "data/glom_sclerosis_check/sclerosed_cases.csv"
+  },
+  "output_dir": "data/glom_sclerosis_check/eval_set",
+  "design": "marginal_floors",
+  "variables": [
+    {
+      "name": "g",
+      "columns": ["Glomerulitis", "g"],
+      "levels": ["0", "1", "2-3"],
+      "map": {"0": "0", "1": "1", "2": "2-3", "3": "2-3"},
+      "ambiguous": []
+    },
+    {
+      "name": "cg",
+      "columns": ["Leica: CG", "Philips: cg"],
+      "levels": ["0", "1a", ">=1b"],
+      "map": {"0": "0", "1A": "1a", "1B": ">=1b", "2": ">=1b", "3": ">=1b"},
+      "ambiguous": ["1"]
+    }
+  ],
+  "designs": {
+    "marginal_floors": {
+      "_note": "Every level of every criterion gets a floor of min(floor, eligible). Levels are filled rarest first, then the common levels are evened out up to n_total. Criterion kinds: 'bands' (numeric column cut into bands), 'fraction' (count / total cut into bands), 'segmental' (count + type), 'score' (a variable above, coalesced across scanners), 'codes' (code groups over several columns, a biopsy may be in several groups), 'flags' (one 0/1 column per group in a source file keyed by biopsy id, a biopsy may be in several groups; 'take_all' levels are taken whole; 'flag_columns' adds 0/1 columns to sample.csv). A band holds values up to 'upto' (inclusive when 'inclusive'), the last band has no 'upto'. 'required': biopsies without a level are dropped. 'required_if_frame_at_least': required only if the eligible frame stays at least that large, otherwise the 'not recorded' level is kept.",
+      "floor": 30,
+      "reuse_from": "data/glom_sclerosis_check/eval_set/sample_spreadsheet_diagnosis_codes.csv",
+      "patient_key": "data/glom_sclerosis_check/eval_set/patient_key.csv",
+      "spread_min_level_size": 9,
+      "criteria": [
+        {"name": "glomeruli", "title": "Total glomeruli", "kind": "bands", "column": "G (nr)", "required": true,
+         "bands": [{"level": "<10", "upto": 10, "inclusive": false}, {"level": "10-19", "upto": 20, "inclusive": false}, {"level": ">=20"}]},
+        {"name": "global_sclerosed_fraction", "title": "Globally sclerosed fraction", "kind": "fraction", "count": "Obs G (nr)", "total": "G (nr)", "required": true,
+         "bands": [{"level": "none", "upto": 0, "inclusive": true}, {"level": "<25%", "upto": 0.25, "inclusive": false},
+                   {"level": "25-50%", "upto": 0.5, "inclusive": true}, {"level": ">50%"}]},
+        {"name": "segmental_sclerosis", "title": "Segmental sclerosis", "kind": "segmental", "count": "Segm G (nr)", "type": "Segm G type", "required_if_frame_at_least": 500,
+         "type_aliases": {"cellular": ["CELL"], "collapsing": ["COLL"], "perihilar": ["HILAR"], "tip": ["TIP"], "ischaemic": ["ISCH"]}},
+        {"name": "g", "title": "Glomerulitis (g)", "kind": "score", "required": true},
+        {"name": "cg", "title": "Transplant glomerulopathy (cg)", "kind": "score", "required": true},
+        {"name": "diagnosis", "title": "Diagnosis (from the report)", "kind": "flags",
+         "source": "data/glom_sclerosis_check/diagnosis/biopsy_diagnosis_levels.csv", "id_column": "biopsy",
+         "rules_file": "tools/glom_check/diagnosis/diagnosis_levels.json",
+         "groups": {"FSGS": "fsgs", "Diabetic nephropathy": "diabetic", "GN / other glomerular disease": "gn_other_glomerular", "Glomerular TMA": "tma_glomerular",
+                    "Ischaemia": "ischaemia", "AMR": "amr", "Infarction (stress test)": "infarction"},
+         "none_level": "None of these",
+         "take_all": ["Infarction (stress test)"],
+         "flag_columns": {"stress_infarction": "Infarction (stress test)"},
+         "methods_note": "The diagnosis levels are enrichment strata for morphological diversity. They describe the biopsy, not any single glomerulus: nothing is scored against a diagnosis, and no claim is made that a diagnosis can be recovered from glomerulus crops. Two calls in the rules above were confirmed by the clinical lead (2026-11-23): mixed rejection counts as AMR, and microangiopathic changes count as TMA when the report places them in glomeruli. The clinical lead advised excluding biopsies with infarction because infarction distorts morphology; it affects all compartments and is her example of a main diagnosis that a pathologist would miss from glomeruli alone. They were kept deliberately as a stress test of detection, flagged `stress_infarction` in sample.csv, so every result can be reported with and without them."}
+      ]
+    },
+    "g_cg_cells": {
+      "merge_below": 6,
+      "scanner_allocation": "equal_overall",
+      "_scanner_allocation_note": "equal_overall: each scanner gets n_total/2 biopsies; bucket totals stay as close to the equal-allocation target as that allows, then buckets are split as evenly as the frame allows between scanners. proportional_within_stratum: scanners in proportion to each bucket's eligible frame (the first draw). Remove reuse_from to draw without reusing a previous draw.",
+      "reuse_from": "data/glom_sclerosis_check/eval_set/sample_scanner_proportional.csv",
+      "mild_buckets": ["g=0 cg=0", "g=0 cg=1a", "g=1 cg=0"],
+      "diagnosis_column": "DIagnosis 1",
+      "inferred_code_meaning": {"10": "IgA / recurrent glomerular disease", "7": "diabetic", "22": "TMA"}
+    }
+  }
+}

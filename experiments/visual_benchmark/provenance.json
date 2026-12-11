@@ -1,0 +1,71 @@
+{
+  "ticket": "PER-722",
+  "sources": [
+    {
+      "source": "detached/vlm_frontier/run_flat_pilot.py",
+      "sha256": "0b5c435c225a338e942cab128c28bf7498b6dc0cfcde098be68e7f756aa7df26",
+      "exported_symbols": [
+        "CachedPrefix",
+        "canonical_crop_map",
+        "canonical_evidence",
+        "crop_id_sort_key",
+        "encode_jpeg_bytes",
+        "load_crop_b64_single",
+        "make_2x2_grid_b64",
+        "payload_limits",
+        "plan_chunks",
+        "prompt_hashes_digest",
+        "slide_key",
+        "stratified_crop_order",
+        "subset_crops",
+        "test_payload_limits",
+        "validate_chunk_maps"
+      ],
+      "changes": "Filesystem-error decorators removed; explicit by_stain input required instead of private crop loader; public shared prompts imported."
+    },
+    {
+      "source": "detached/vlm_frontier/score_flat_pilot.py",
+      "sha256": "fb980b37103493fa29958f2b8f53dcafc97e9a6acad8730ad1f410e363e03978",
+      "exported_symbols": [
+        "AMOUNT_BIN_MIDPOINTS",
+        "aggregate_chunk_predictions"
+      ]
+    },
+    {
+      "source": "tools/glom_stage2/per708_score.py",
+      "sha256": "6e11fb0a0789f82224010f85c3eaf0609f1062fd8743293f3b74ca9838d65d8f",
+      "exported_symbols": [
+        "VLM_CONFIGURATIONS"
+      ]
+    },
+    {
+      "source": "detached/vlm_local/protocol.py",
+      "sha256": "0aa968548e17d545c3004c713bdd99f77fdf6097219f12b2bc4d3c19cb8e6043",
+      "exported_symbols": [
+        "Prefix",
+        "encoded_image",
+        "text_part"
+      ],
+      "changes": "Constructor accepts explicit crop paths, replacing private inventory reader; metadata hashes derive from caller bytes. Added standard non-streamed OpenAI request adapter; image layout/encoding text retained."
+    },
+    {
+      "source": "detached/vlm_frontier/run_opus_anthropic.py",
+      "sha256": "f86880c219cd743fd7023207275d33fac3a16e53f0eef23b124fad39413ed850",
+      "exported_symbols": [
+        "encoded",
+        "image_block",
+        "plan",
+        "prefix_blocks",
+        "prefix_parts",
+        "suffix_bytes",
+        "text_block"
+      ],
+      "changes": "Scientific constants and system prompt references retained; personal authentication, spend gates and private cohort runner omitted."
+    }
+  ],
+  "new_integration": [
+    "cli.py",
+    "transport.py"
+  ],
+  "limitations": "Portable runner does not include private checkpoint downloads, provider credentials, experiment spend/caching gates, private receipts, GPU replay jobs or study cohort manifests."
+}

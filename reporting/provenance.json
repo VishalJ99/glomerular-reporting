@@ -1,0 +1,16 @@
+{
+  "ticket": "PER-722",
+  "sources": [
+    {
+      "path": "tools/glom_stage2/stage2_verbalize.py",
+      "ref": "working-tree",
+      "sha256": "b6316beeb160fb25717f0dcebc8d5ddc5bb948ab99ecb9da00d56b5fb324db06"
+    },
+    {
+      "path": "tools/glom_stage2/stage2_verbalize.py",
+      "ref": "origin/report-structuring",
+      "sha256": "8f88755500cd0ced0c3f02cec7c4fa45e4b186840d1b51b94195dc12ee571176"
+    }
+  ],
+  "adaptation": "Pure prompt/finding/floor functions retained; portable CLI, numeric-array projection and local model invocation added. No clinical examples exported."
+}

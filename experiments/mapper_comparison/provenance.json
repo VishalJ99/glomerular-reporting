@@ -1,0 +1,16 @@
+{
+  "ticket": "PER-722",
+  "sources": [
+    {
+      "path": "PER-713/inference/run.py",
+      "sha256": "11a7aa7508bbc0a166fc10f4d08b304678e7c634e9860326ba549b49665bf751",
+      "use": "same-model stages, fixed extracted inputs, hosted/local decoding adapter"
+    },
+    {
+      "path": "PER-713/scoring/score.py",
+      "sha256": "cbfc4fdf7e92a36a5908986068b46fbb7a509b553e95ed38dffa700d6b41b4e8",
+      "use": "rate/prf/scores/reviewed_report_metrics exact scientific functions"
+    }
+  ],
+  "integration": "Uses released mapping prompt/schema/functions; skips extraction. Private audit inputs, report tables, responses and host paths excluded."
+}

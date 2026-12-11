@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "cuts": [
+        {
+          "section": "Microscopic Description",
+          "starts_with": "Microscopic Description: Four glomeruli show global glomerulosclerosis."
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "cuts": [
+        {
+          "part": "glomeruli",
+          "starts_with": "Microscopic Description: Four glomeruli show global glomerulosclerosis."
+        },
+        {
+          "part": "immunofluorescence",
+          "starts_with": "Immunofluorescence: deposits are present."
+        }
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "findings": [
+        {
+          "id": "F1",
+          "evidence": [
+            "Four glomeruli show global glomerulosclerosis."
+          ]
+        }
+      ]
+    }
+  ],
+  "mapper": [
+    {
+      "findings": [
+        {
+          "statement_ids": [
+            "F1"
+          ],
+          "lesion": "Global glomerulosclerosis",
+          "lesion_words": "global glomerulosclerosis",
+          "presence": "present",
+          "attributes": [],
+          "why": "Synthetic replay fixture."
+        }
+      ],
+      "unplaced": []
+    }
+  ],
+  "groups": [
+    {
+      "groups": [
+        {
+          "id": "all",
+          "size": 4,
+          "counted_in": null,
+          "inside": [],
+          "apart_from": [],
+          "rest": false,
+          "region": null
+        }
+      ],
+      "findings": [
+        {
+          "finding": "D1",
+          "group": "all"
+        }
+      ]
+    }
+  ]
+}

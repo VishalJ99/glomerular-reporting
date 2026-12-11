@@ -1,0 +1,1682 @@
+{
+  "attributes": [
+    {
+      "attribute": "location within the tuft",
+      "definition": "Which part of the tuft is attached to Bowman's capsule.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "perihilar",
+          "definition": "Adhesion at or next to the vascular pole."
+        },
+        {
+          "value": "tip",
+          "definition": "Adhesion at the tubular pole."
+        },
+        {
+          "value": "peripheral",
+          "definition": "Adhesion away from both poles."
+        }
+      ],
+      "lesion": "Adhesion of the tuft to Bowman's capsule"
+    },
+    {
+      "attribute": "severity",
+      "definition": "Subjective grade of how thick the capsule is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight thickening (slight, some)."
+        },
+        {
+          "value": "moderate",
+          "definition": "Clearly developed thickening, between mild and marked."
+        },
+        {
+          "value": "marked",
+          "definition": "Prominent or severe thickening."
+        }
+      ],
+      "lesion": "Bowman's capsule thickening"
+    },
+    {
+      "attribute": "composition",
+      "definition": "What the thickened capsule is made of, when the report says.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "fibrous",
+          "definition": "Fibrous (collagenous) thickening with few or no cells."
+        },
+        {
+          "value": "fibrocellular",
+          "definition": "Fibrous thickening with a share of cells."
+        }
+      ],
+      "lesion": "Bowman's capsule thickening"
+    },
+    {
+      "attribute": "distribution around the capsule",
+      "definition": "How much of the circumference of the capsule is thickened.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "eccentric",
+          "definition": "One side or part of the circumference only."
+        },
+        {
+          "value": "circumferential",
+          "definition": "All the way round the capsule."
+        }
+      ],
+      "lesion": "Bowman's capsule thickening"
+    },
+    {
+      "attribute": "severity",
+      "definition": "Subjective grade of how wrinkled the capsule is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight wrinkling."
+        },
+        {
+          "value": "moderate",
+          "definition": "Clearly developed wrinkling, between mild and marked."
+        },
+        {
+          "value": "marked",
+          "definition": "Prominent or severe wrinkling."
+        }
+      ],
+      "lesion": "Bowman's capsule wrinkling"
+    },
+    {
+      "attribute": "form",
+      "definition": "Whether the dilated space is cyst-like.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "cystic",
+          "definition": "Dilated to a rounded, cyst-like space."
+        },
+        {
+          "value": "non-cystic",
+          "definition": "Widened but not cyst-like."
+        }
+      ],
+      "lesion": "Bowman's space dilatation"
+    },
+    {
+      "attribute": "tuft visibility",
+      "definition": "Whether a capillary tuft is seen inside the dilated space in the sections examined.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "tuft visible",
+          "definition": "A tuft, often shrunken, is seen within the space."
+        },
+        {
+          "value": "no visible tuft",
+          "definition": "No tuft is seen within the dilated space."
+        }
+      ],
+      "lesion": "Bowman's space dilatation"
+    },
+    {
+      "attribute": "stage",
+      "definition": "How old the microaneurysm is, from fresh dilatation to scarred remnant.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "new",
+          "definition": "Fresh, open dilated capillary space."
+        },
+        {
+          "value": "healing",
+          "definition": "Organising microaneurysm that is filling in."
+        },
+        {
+          "value": "sclerotic",
+          "definition": "Healed microaneurysm replaced by a sclerotic nodule."
+        }
+      ],
+      "lesion": "Capillary microaneurysm"
+    },
+    {
+      "attribute": "size",
+      "definition": "Size of the microaneurysmal area.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "small",
+          "definition": "A small area."
+        },
+        {
+          "value": "large",
+          "definition": "A large or prominent area."
+        }
+      ],
+      "lesion": "Capillary microaneurysm"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft shows microaneurysm formation.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Part of the tuft (fewer than all capillary loops or segments) shows microaneurysm formation."
+        },
+        {
+          "value": "global",
+          "definition": "The whole tuft shows microaneurysm formation."
+        }
+      ],
+      "lesion": "Capillary microaneurysm"
+    },
+    {
+      "attribute": "severity",
+      "definition": "Subjective grade of how pronounced the capillary wall change is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight, minor or subtle capillary wall change."
+        },
+        {
+          "value": "moderate",
+          "definition": "Clearly developed capillary wall change, between mild and marked."
+        },
+        {
+          "value": "marked",
+          "definition": "Prominent or severe capillary wall change."
+        }
+      ],
+      "lesion": "Capillary wall abnormality"
+    },
+    {
+      "attribute": "severity",
+      "definition": "Subjective grade of how pronounced the capillary wall irregularity is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight, minor or subtle capillary wall irregularity."
+        },
+        {
+          "value": "moderate",
+          "definition": "Clearly developed capillary wall irregularity, between mild and marked."
+        },
+        {
+          "value": "marked",
+          "definition": "Prominent or severe capillary wall irregularity."
+        }
+      ],
+      "lesion": "Capillary wall irregularity"
+    },
+    {
+      "attribute": "location",
+      "definition": "Which part of the tuft the crescent lies over.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "Lies over a segment of the tuft that shows segmental sclerosis (a scar)."
+        },
+        {
+          "value": "overlying a non-sclerosed tuft",
+          "definition": "Lies over a part of the tuft that is not sclerosed."
+        }
+      ],
+      "lesion": "Crescent"
+    },
+    {
+      "attribute": "location",
+      "definition": "Which part of the tuft the crescent lies over.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "Lies over a segment of the tuft that shows segmental sclerosis (a scar)."
+        },
+        {
+          "value": "overlying a non-sclerosed tuft",
+          "definition": "Lies over a part of the tuft that is not sclerosed."
+        }
+      ],
+      "lesion": "Cellular crescent"
+    },
+    {
+      "attribute": "location",
+      "definition": "Which part of the tuft the crescent lies over.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "Lies over a segment of the tuft that shows segmental sclerosis (a scar)."
+        },
+        {
+          "value": "overlying a non-sclerosed tuft",
+          "definition": "Lies over a part of the tuft that is not sclerosed."
+        }
+      ],
+      "lesion": "Fibrocellular crescent"
+    },
+    {
+      "attribute": "location",
+      "definition": "Which part of the tuft the crescent lies over.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "Lies over a segment of the tuft that shows segmental sclerosis (a scar)."
+        },
+        {
+          "value": "overlying a non-sclerosed tuft",
+          "definition": "Lies over a part of the tuft that is not sclerosed."
+        }
+      ],
+      "lesion": "Fibrous crescent"
+    },
+    {
+      "attribute": "Oxford C score",
+      "definition": "The crescent score of the Oxford MEST-C classification, defined over all glomeruli of the biopsy as the share that have cellular or fibrocellular crescents.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "C0",
+          "definition": "No cellular or fibrocellular crescents in any glomerulus."
+        },
+        {
+          "value": "C1",
+          "definition": "Cellular or fibrocellular crescents in at least one glomerulus but in fewer than 25% of glomeruli."
+        },
+        {
+          "value": "C2",
+          "definition": "Cellular or fibrocellular crescents in 25% or more of glomeruli."
+        }
+      ],
+      "lesion": "Crescent"
+    },
+    {
+      "attribute": "Oxford C score",
+      "definition": "The crescent score of the Oxford MEST-C classification, defined over all glomeruli of the biopsy as the share that have cellular or fibrocellular crescents.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "C0",
+          "definition": "No cellular or fibrocellular crescents in any glomerulus."
+        },
+        {
+          "value": "C1",
+          "definition": "Cellular or fibrocellular crescents in at least one glomerulus but in fewer than 25% of glomeruli."
+        },
+        {
+          "value": "C2",
+          "definition": "Cellular or fibrocellular crescents in 25% or more of glomeruli."
+        }
+      ],
+      "lesion": "Cellular crescent"
+    },
+    {
+      "attribute": "Oxford C score",
+      "definition": "The crescent score of the Oxford MEST-C classification, defined over all glomeruli of the biopsy as the share that have cellular or fibrocellular crescents.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "C0",
+          "definition": "No cellular or fibrocellular crescents in any glomerulus."
+        },
+        {
+          "value": "C1",
+          "definition": "Cellular or fibrocellular crescents in at least one glomerulus but in fewer than 25% of glomeruli."
+        },
+        {
+          "value": "C2",
+          "definition": "Cellular or fibrocellular crescents in 25% or more of glomeruli."
+        }
+      ],
+      "lesion": "Fibrocellular crescent"
+    },
+    {
+      "attribute": "Oxford C score",
+      "definition": "The crescent score of the Oxford MEST-C classification, defined over all glomeruli of the biopsy as the share that have cellular or fibrocellular crescents.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "C0",
+          "definition": "No cellular or fibrocellular crescents in any glomerulus."
+        },
+        {
+          "value": "C1",
+          "definition": "Cellular or fibrocellular crescents in at least one glomerulus but in fewer than 25% of glomeruli."
+        },
+        {
+          "value": "C2",
+          "definition": "Cellular or fibrocellular crescents in 25% or more of glomeruli."
+        }
+      ],
+      "lesion": "Fibrous crescent"
+    },
+    {
+      "attribute": "severity",
+      "definition": "The pathologist's subjective grade of the increase in endocapillary cells.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "A slight increase in endocapillary cells."
+        },
+        {
+          "value": "moderate",
+          "definition": "An intermediate increase in endocapillary cells."
+        },
+        {
+          "value": "marked",
+          "definition": "A pronounced increase in endocapillary cells."
+        }
+      ],
+      "lesion": "Glomerulitis (endocapillary hypercellularity)"
+    },
+    {
+      "attribute": "predominant cell type",
+      "definition": "The kind of cell that the report names as making up the excess endocapillary cells.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mononuclear cells",
+          "definition": "Mononuclear leukocytes fill the lumens."
+        },
+        {
+          "value": "neutrophils (exudative)",
+          "definition": "Large numbers of neutrophils lie within the tuft, the exudative form."
+        }
+      ],
+      "lesion": "Glomerulitis (endocapillary hypercellularity)"
+    },
+    {
+      "attribute": "Oxford E score",
+      "definition": "The Oxford MEST-C score for endocapillary hypercellularity.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "E0",
+          "definition": "No endocapillary hypercellularity."
+        },
+        {
+          "value": "E1",
+          "definition": "Endocapillary hypercellularity present in any glomerulus."
+        }
+      ],
+      "lesion": "Glomerulitis (endocapillary hypercellularity)"
+    },
+    {
+      "attribute": "location within the tuft",
+      "definition": "The part of the tuft whose capillaries have swollen endothelium.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "hilar capillary loops",
+          "definition": "Capillaries at the vascular pole of the glomerulus."
+        },
+        {
+          "value": "peripheral capillary loops",
+          "definition": "Capillary loops away from the vascular pole."
+        }
+      ],
+      "lesion": "Endotheliosis (endothelial cell enlargement)"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the red cell entrapment involves.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole."
+        },
+        {
+          "value": "global",
+          "definition": "The whole tuft, or nearly all of it."
+        }
+      ],
+      "lesion": "Entrapped red blood cells"
+    },
+    {
+      "attribute": "composition",
+      "definition": "Whether the extracapillary material is of cells alone or of cells mixed with fibrous matrix.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "cellular",
+          "definition": "Cells with little or no fibrous matrix (compare RPS-037)."
+        },
+        {
+          "value": "fibrocellular",
+          "definition": "Cells mixed with a substantial share of fibrous matrix (compare RPS-038)."
+        }
+      ],
+      "lesion": "Extracapillary hypercellularity"
+    },
+    {
+      "attribute": "location",
+      "definition": "Which part of the tuft the extracapillary cells lie over.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "Lies over a segment of the tuft that shows segmental sclerosis (a scar)."
+        },
+        {
+          "value": "overlying a non-sclerosed tuft",
+          "definition": "Lies over a part of the tuft that is not sclerosed."
+        }
+      ],
+      "lesion": "Extracapillary hypercellularity"
+    },
+    {
+      "attribute": "morphology",
+      "definition": "Whether the extracapillary cells are arranged in the shape of a crescent.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "crescent-like",
+          "definition": "The cells form a crescent-shaped mass that resembles a true crescent."
+        },
+        {
+          "value": "not crescent-like",
+          "definition": "The cells do not form a crescent-shaped mass."
+        }
+      ],
+      "lesion": "Extracapillary hypercellularity"
+    },
+    {
+      "attribute": "amount",
+      "definition": "The pathologist's subjective estimate of how many fragmented red cells there are.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "few",
+          "definition": "A small number of fragments (some)."
+        },
+        {
+          "value": "many",
+          "definition": "Many fragments."
+        }
+      ],
+      "lesion": "Fragmented red blood cells"
+    },
+    {
+      "attribute": "number of capillary loops involved",
+      "definition": "Number of capillary loops of a glomerulus that show duplication, in the bands the reports use; 'more than three' is the threshold these reports apply on electron microscopy for Banff cg1a.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "a single loop",
+          "definition": "One capillary loop shows duplication."
+        },
+        {
+          "value": "two or three loops",
+          "definition": "Two or three capillary loops show duplication, at or below the reports' electron microscopy threshold."
+        },
+        {
+          "value": "more than three loops",
+          "definition": "More than three capillary loops show duplication (the reports' wording of the Banff cg1a electron microscopy criterion); with presence absent it means no glomerulus reaches this number."
+        }
+      ],
+      "lesion": "GBM duplication (double contours)"
+    },
+    {
+      "attribute": "amount",
+      "definition": "Subjective quantity of holes.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "occasional",
+          "definition": "Only rare or occasional holes."
+        },
+        {
+          "value": "some",
+          "definition": "Some holes, more than occasional but not numerous."
+        },
+        {
+          "value": "numerous",
+          "definition": "Many holes."
+        }
+      ],
+      "lesion": "GBM lucencies (holes)"
+    },
+    {
+      "attribute": "amount",
+      "definition": "Subjective quantity of spikes.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "occasional",
+          "definition": "Only rare or occasional spikes."
+        },
+        {
+          "value": "some",
+          "definition": "Some spikes, more than occasional but not numerous."
+        },
+        {
+          "value": "numerous",
+          "definition": "Many spikes."
+        }
+      ],
+      "lesion": "GBM spikes"
+    },
+    {
+      "attribute": "location",
+      "definition": "The compartment of the glomerulus that the general statement is limited to; no value means the whole glomerulus.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "glomerular tuft",
+          "definition": "The capillary tuft: capillary loops, mesangium and the visceral epithelial cells on them."
+        },
+        {
+          "value": "Bowman's capsule and urinary space",
+          "definition": "The extracapillary compartment outside the tuft: Bowman's capsule, its parietal epithelial cells and the urinary space."
+        }
+      ],
+      "lesion": "Glomerular abnormality"
+    },
+    {
+      "attribute": "severity",
+      "definition": "How marked the general abnormality is judged to be, as a subjective grade of its significance ('minor changes', 'no significant abnormality').",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "minor",
+          "definition": "A slight change that the pathologist does not regard as significant (KBC wording: mild)."
+        },
+        {
+          "value": "significant",
+          "definition": "A change marked enough for the pathologist to regard it as a real, reportable abnormality."
+        }
+      ],
+      "lesion": "Glomerular abnormality"
+    },
+    {
+      "attribute": "activity",
+      "definition": "Whether the unspecified lesions are of acute (active) or chronic kind, when the general statement says.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "acute",
+          "definition": "Acute or active lesions, as opposed to scars."
+        },
+        {
+          "value": "chronic",
+          "definition": "Chronic lesions."
+        }
+      ],
+      "lesion": "Glomerular abnormality"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerulus the unspecified abnormality involves.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Part of the glomerulus."
+        },
+        {
+          "value": "global",
+          "definition": "The whole glomerulus."
+        }
+      ],
+      "lesion": "Glomerular abnormality"
+    },
+    {
+      "attribute": "extent",
+      "definition": "How much of the affected structure or material is calcified.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "partial",
+          "definition": "Only part of the structure or material is calcified."
+        },
+        {
+          "value": "complete",
+          "definition": "All of the structure or material is calcified."
+        }
+      ],
+      "lesion": "Glomerular calcification"
+    },
+    {
+      "attribute": "location",
+      "definition": "What in the glomerulus is calcified.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "material in Bowman's space",
+          "definition": "Calcification of material lying within the urinary space."
+        },
+        {
+          "value": "glomerular tuft",
+          "definition": "Calcification within the tuft, such as in a sclerosed glomerulus."
+        },
+        {
+          "value": "Bowman's capsule",
+          "definition": "Calcification of the capsular basement membrane."
+        }
+      ],
+      "lesion": "Glomerular calcification"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the collapse involves: part of it or all of it.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Collapse of part of the tuft."
+        },
+        {
+          "value": "global",
+          "definition": "Collapse of the whole tuft."
+        }
+      ],
+      "lesion": "Glomerular capillary collapse"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the collapse involves: part of it or all of it.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Collapse of part of the tuft."
+        },
+        {
+          "value": "global",
+          "definition": "Collapse of the whole tuft."
+        }
+      ],
+      "lesion": "Ischaemic-type capillary collapse (deflation)"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the collapse involves: part of it or all of it.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Collapse of part of the tuft."
+        },
+        {
+          "value": "global",
+          "definition": "Collapse of the whole tuft."
+        }
+      ],
+      "lesion": "Capillary collapse with epithelial cell hyperplasia"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the wrinkling involves: part of it or all of it.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Wrinkling of some capillary wall segments only."
+        },
+        {
+          "value": "global",
+          "definition": "Wrinkling of capillary walls throughout the tuft."
+        }
+      ],
+      "lesion": "Glomerular capillary wall wrinkling"
+    },
+    {
+      "attribute": "severity",
+      "definition": "How abnormal the cells look.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight departure from normal cell appearance."
+        },
+        {
+          "value": "moderate",
+          "definition": "Clear atypia, between slight and marked."
+        },
+        {
+          "value": "marked",
+          "definition": "Strikingly abnormal cells."
+        }
+      ],
+      "lesion": "Glomerular cell atypia"
+    },
+    {
+      "attribute": "location",
+      "definition": "Where in the glomerulus the atypical cells lie; the three sites do not overlap.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "extracapillary cells (in Bowman's space or lining Bowman's capsule)",
+          "definition": "Cells lying in the urinary space or attached to Bowman's capsule, whatever their origin, including the cells of a crescent or of an epithelialised Bowman's space and the parietal epithelium (RPS-045)."
+        },
+        {
+          "value": "visceral epithelial cells (on the outer surface of the tuft)",
+          "definition": "Epithelial cells attached to the outer aspect of the GBM and not to Bowman's capsule (podocytes)."
+        },
+        {
+          "value": "cells within the tuft (endocapillary or mesangial)",
+          "definition": "Endothelial, mesangial or other cells internal to the GBM."
+        }
+      ],
+      "lesion": "Glomerular cell atypia"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the congestion involves.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole."
+        },
+        {
+          "value": "global",
+          "definition": "The whole tuft, or nearly all of it."
+        }
+      ],
+      "lesion": "Glomerular congestion"
+    },
+    {
+      "attribute": "amount",
+      "definition": "How much fibrin is seen, as judged subjectively by the pathologist.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "small",
+          "definition": "A small amount of fibrin, or 'some' fibrin."
+        },
+        {
+          "value": "moderate",
+          "definition": "More than a small amount but not abundant."
+        },
+        {
+          "value": "large",
+          "definition": "Abundant fibrin."
+        }
+      ],
+      "lesion": "Glomerular fibrin"
+    },
+    {
+      "attribute": "amount",
+      "definition": "The pathologist's subjective quantity of foam cells.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "some",
+          "definition": "A small, unspecified number of foam cells."
+        },
+        {
+          "value": "many",
+          "definition": "Numerous foam cells."
+        }
+      ],
+      "lesion": "Glomerular foam cells"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the hyalinosis involves: part of it or all of it.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Hyalinosis in part of the tuft."
+        },
+        {
+          "value": "global",
+          "definition": "Hyalinosis throughout the tuft."
+        }
+      ],
+      "lesion": "Glomerular hyalinosis"
+    },
+    {
+      "attribute": "location within the tuft",
+      "definition": "Which part of the tuft the hyaline material occupies.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "perihilar",
+          "definition": "At or next to the vascular pole (hilum) of the glomerulus; the reports' 'hilar hyalinosis'."
+        },
+        {
+          "value": "tip",
+          "definition": "At the tubular pole."
+        },
+        {
+          "value": "peripheral",
+          "definition": "In the tuft away from the hilum and the tubular pole."
+        }
+      ],
+      "lesion": "Glomerular hyalinosis"
+    },
+    {
+      "attribute": "severity",
+      "definition": "The pathologist's subjective grade of how pronounced the hyalinosis (how much hyaline material there is) is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight degree: reported as mild, slight, minor, subtle, very mild or 'some'."
+        },
+        {
+          "value": "moderate",
+          "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'."
+        },
+        {
+          "value": "severe",
+          "definition": "Pronounced degree: reported as severe, marked, prominent, conspicuous, extensive or 'very'; also the target of 'moderate to marked'."
+        }
+      ],
+      "lesion": "Glomerular hyalinosis"
+    },
+    {
+      "attribute": "form",
+      "definition": "The shape the hyaline material takes.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "nodular",
+          "definition": "A discrete rounded lump or nodule of hyaline."
+        },
+        {
+          "value": "non-nodular",
+          "definition": "Hyaline material without a discrete rounded shape, such as a smudge or band along capillary walls."
+        }
+      ],
+      "lesion": "Glomerular hyalinosis"
+    },
+    {
+      "attribute": "type",
+      "definition": "Whether the infarcted glomerulus is filled with extravasated blood.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "haemorrhagic",
+          "definition": "The infarcted glomerulus is haemorrhagic."
+        },
+        {
+          "value": "pale",
+          "definition": "The infarcted glomerulus is not haemorrhagic (pale, anaemic infarct)."
+        }
+      ],
+      "lesion": "Glomerular infarction"
+    },
+    {
+      "attribute": "stage",
+      "definition": "Whether the ischaemic change is still progressing or settled.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "evolving",
+          "definition": "Ischaemic change described as still developing."
+        },
+        {
+          "value": "established",
+          "definition": "Settled ischaemic change."
+        }
+      ],
+      "lesion": "Glomerular ischaemic change"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the karyorrhexis involves.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Involves part of the tuft."
+        },
+        {
+          "value": "global",
+          "definition": "Involves the whole tuft."
+        }
+      ],
+      "lesion": "Glomerular karyorrhexis"
+    },
+    {
+      "attribute": "location",
+      "definition": "The part of the glomerulus in which the nuclear debris lies.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "within a sclerosed segment",
+          "definition": "In a segment of the tuft that shows segmental sclerosis (a scar)."
+        },
+        {
+          "value": "within a non-sclerosed tuft",
+          "definition": "In a part of the tuft that is not sclerosed."
+        },
+        {
+          "value": "in Bowman's space",
+          "definition": "Outside the tuft, in Bowman's space or in a crescent."
+        }
+      ],
+      "lesion": "Glomerular karyorrhexis"
+    },
+    {
+      "attribute": "type of global sclerosis",
+      "definition": "The form a globally sclerosed glomerulus takes; applies only when the extent is global.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "ischaemic-type",
+          "definition": "Ischaemic obsolescence: collapsed, retracted tuft with collagenization of the urinary space (RPS-007 obsolescent glomerulus)."
+        },
+        {
+          "value": "non-ischaemic",
+          "definition": "Whole tuft replaced by sclerotic matrix without a collapsed tuft or collagen in the urinary space (the solid form of RPS-010 global sclerosis)."
+        }
+      ],
+      "lesion": "Glomerulosclerosis"
+    },
+    {
+      "attribute": "type of global sclerosis",
+      "definition": "The form a globally sclerosed glomerulus takes; applies only when the extent is global.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "ischaemic-type",
+          "definition": "Ischaemic obsolescence: collapsed, retracted tuft with collagenization of the urinary space (RPS-007 obsolescent glomerulus)."
+        },
+        {
+          "value": "non-ischaemic",
+          "definition": "Whole tuft replaced by sclerotic matrix without a collapsed tuft or collagen in the urinary space (the solid form of RPS-010 global sclerosis)."
+        }
+      ],
+      "lesion": "Segmental glomerulosclerosis"
+    },
+    {
+      "attribute": "type of global sclerosis",
+      "definition": "The form a globally sclerosed glomerulus takes; applies only when the extent is global.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "ischaemic-type",
+          "definition": "Ischaemic obsolescence: collapsed, retracted tuft with collagenization of the urinary space (RPS-007 obsolescent glomerulus)."
+        },
+        {
+          "value": "non-ischaemic",
+          "definition": "Whole tuft replaced by sclerotic matrix without a collapsed tuft or collagen in the urinary space (the solid form of RPS-010 global sclerosis)."
+        }
+      ],
+      "lesion": "Global glomerulosclerosis"
+    },
+    {
+      "attribute": "type of global sclerosis",
+      "definition": "The form a globally sclerosed glomerulus takes; applies only when the extent is global.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "ischaemic-type",
+          "definition": "Ischaemic obsolescence: collapsed, retracted tuft with collagenization of the urinary space (RPS-007 obsolescent glomerulus)."
+        },
+        {
+          "value": "non-ischaemic",
+          "definition": "Whole tuft replaced by sclerotic matrix without a collapsed tuft or collagen in the urinary space (the solid form of RPS-010 global sclerosis)."
+        }
+      ],
+      "lesion": "Nodular glomerulosclerosis"
+    },
+    {
+      "attribute": "severity",
+      "definition": "The pathologist's subjective grade of how pronounced the sclerosis is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight degree: reported as mild, slight, minor, subtle, very mild or 'some'."
+        },
+        {
+          "value": "moderate",
+          "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'."
+        },
+        {
+          "value": "severe",
+          "definition": "Pronounced degree: reported as severe, marked, prominent, conspicuous, extensive or 'very'; also the target of 'moderate to marked'."
+        }
+      ],
+      "lesion": "Glomerulosclerosis"
+    },
+    {
+      "attribute": "severity",
+      "definition": "The pathologist's subjective grade of how pronounced the sclerosis is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight degree: reported as mild, slight, minor, subtle, very mild or 'some'."
+        },
+        {
+          "value": "moderate",
+          "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'."
+        },
+        {
+          "value": "severe",
+          "definition": "Pronounced degree: reported as severe, marked, prominent, conspicuous, extensive or 'very'; also the target of 'moderate to marked'."
+        }
+      ],
+      "lesion": "Segmental glomerulosclerosis"
+    },
+    {
+      "attribute": "severity",
+      "definition": "The pathologist's subjective grade of how pronounced the sclerosis is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight degree: reported as mild, slight, minor, subtle, very mild or 'some'."
+        },
+        {
+          "value": "moderate",
+          "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'."
+        },
+        {
+          "value": "severe",
+          "definition": "Pronounced degree: reported as severe, marked, prominent, conspicuous, extensive or 'very'; also the target of 'moderate to marked'."
+        }
+      ],
+      "lesion": "Global glomerulosclerosis"
+    },
+    {
+      "attribute": "severity",
+      "definition": "The pathologist's subjective grade of how pronounced the sclerosis is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight degree: reported as mild, slight, minor, subtle, very mild or 'some'."
+        },
+        {
+          "value": "moderate",
+          "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'."
+        },
+        {
+          "value": "severe",
+          "definition": "Pronounced degree: reported as severe, marked, prominent, conspicuous, extensive or 'very'; also the target of 'moderate to marked'."
+        }
+      ],
+      "lesion": "Nodular glomerulosclerosis"
+    },
+    {
+      "attribute": "number of areas",
+      "definition": "The number of separate sclerosed areas counted in one glomerulus.",
+      "type": "numeric",
+      "unit": "areas per glomerulus",
+      "values": [],
+      "lesion": "Glomerulosclerosis"
+    },
+    {
+      "attribute": "number of areas",
+      "definition": "The number of separate sclerosed areas counted in one glomerulus.",
+      "type": "numeric",
+      "unit": "areas per glomerulus",
+      "values": [],
+      "lesion": "Segmental glomerulosclerosis"
+    },
+    {
+      "attribute": "number of areas",
+      "definition": "The number of separate sclerosed areas counted in one glomerulus.",
+      "type": "numeric",
+      "unit": "areas per glomerulus",
+      "values": [],
+      "lesion": "Global glomerulosclerosis"
+    },
+    {
+      "attribute": "number of areas",
+      "definition": "The number of separate sclerosed areas counted in one glomerulus.",
+      "type": "numeric",
+      "unit": "areas per glomerulus",
+      "values": [],
+      "lesion": "Nodular glomerulosclerosis"
+    },
+    {
+      "attribute": "Oxford S score",
+      "definition": "The Oxford MEST-C segmental sclerosis score for the biopsy, written as shorthand next to the lesion.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "S0",
+          "definition": "No glomerulus shows segmental sclerosis or adhesion."
+        },
+        {
+          "value": "S1",
+          "definition": "Segmental sclerosis or adhesion present in at least one glomerulus."
+        }
+      ],
+      "lesion": "Glomerulosclerosis"
+    },
+    {
+      "attribute": "Oxford S score",
+      "definition": "The Oxford MEST-C segmental sclerosis score for the biopsy, written as shorthand next to the lesion.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "S0",
+          "definition": "No glomerulus shows segmental sclerosis or adhesion."
+        },
+        {
+          "value": "S1",
+          "definition": "Segmental sclerosis or adhesion present in at least one glomerulus."
+        }
+      ],
+      "lesion": "Segmental glomerulosclerosis"
+    },
+    {
+      "attribute": "Oxford S score",
+      "definition": "The Oxford MEST-C segmental sclerosis score for the biopsy, written as shorthand next to the lesion.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "S0",
+          "definition": "No glomerulus shows segmental sclerosis or adhesion."
+        },
+        {
+          "value": "S1",
+          "definition": "Segmental sclerosis or adhesion present in at least one glomerulus."
+        }
+      ],
+      "lesion": "Global glomerulosclerosis"
+    },
+    {
+      "attribute": "Oxford S score",
+      "definition": "The Oxford MEST-C segmental sclerosis score for the biopsy, written as shorthand next to the lesion.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "S0",
+          "definition": "No glomerulus shows segmental sclerosis or adhesion."
+        },
+        {
+          "value": "S1",
+          "definition": "Segmental sclerosis or adhesion present in at least one glomerulus."
+        }
+      ],
+      "lesion": "Nodular glomerulosclerosis"
+    },
+    {
+      "attribute": "size",
+      "definition": "The size of the thrombi.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "small",
+          "definition": "Small thrombi."
+        },
+        {
+          "value": "large",
+          "definition": "Large thrombi."
+        }
+      ],
+      "lesion": "Glomerular thrombus"
+    },
+    {
+      "attribute": "number within a glomerulus",
+      "definition": "Whether one or several thrombi are seen in the glomerulus.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "single",
+          "definition": "One thrombus."
+        },
+        {
+          "value": "multiple",
+          "definition": "More than one thrombus."
+        }
+      ],
+      "lesion": "Glomerular thrombus"
+    },
+    {
+      "attribute": "age",
+      "definition": "How old the thrombus looks.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "recent",
+          "definition": "Fresh thrombus without organisation."
+        },
+        {
+          "value": "older (organising)",
+          "definition": "Older thrombus, organising or organised."
+        }
+      ],
+      "lesion": "Glomerular thrombus"
+    },
+    {
+      "attribute": "luminal occlusion",
+      "definition": "Whether the thrombus closes the vessel lumen.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "non-occlusive",
+          "definition": "The lumen is not closed."
+        },
+        {
+          "value": "occlusive",
+          "definition": "The lumen is closed by the thrombus."
+        }
+      ],
+      "lesion": "Glomerular thrombus"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the thrombus involves.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole."
+        },
+        {
+          "value": "global",
+          "definition": "The whole tuft, or nearly all of it."
+        }
+      ],
+      "lesion": "Glomerular thrombus"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the mesangial change involves.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole."
+        },
+        {
+          "value": "global",
+          "definition": "The whole tuft, or nearly all of it."
+        }
+      ],
+      "lesion": "Mesangial abnormality"
+    },
+    {
+      "attribute": "type",
+      "definition": "The nature the report gives to the unspecified mesangial change.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "ischaemic",
+          "definition": "The change is put down to ischaemia."
+        }
+      ],
+      "lesion": "Mesangial abnormality"
+    },
+    {
+      "attribute": "silver staining",
+      "definition": "Whether the abnormal mesangial areas stain with silver (PAMS/Jones).",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "positive",
+          "definition": "The areas are silver-positive, as mesangial matrix is."
+        },
+        {
+          "value": "negative",
+          "definition": "The areas are silver-negative, which points to material other than matrix or to loss of matrix."
+        }
+      ],
+      "lesion": "Mesangial abnormality"
+    },
+    {
+      "attribute": "Oxford M score",
+      "definition": "The Oxford MEST-C score for mesangial hypercellularity.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "M0",
+          "definition": "Mesangial hypercellularity in half or fewer of the glomeruli."
+        },
+        {
+          "value": "M1",
+          "definition": "Mesangial hypercellularity in more than half of the glomeruli."
+        }
+      ],
+      "lesion": "Mesangial hypercellularity"
+    },
+    {
+      "attribute": "nodule size",
+      "definition": "The pathologist's subjective size of the mesangial nodule(s); applies only when the pattern is nodular.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "small",
+          "definition": "Small nodule(s)."
+        },
+        {
+          "value": "large",
+          "definition": "Large nodule(s)."
+        }
+      ],
+      "lesion": "Mesangial matrix expansion"
+    },
+    {
+      "attribute": "nodule stage",
+      "definition": "How developed the nodules are; applies only when the pattern is nodular.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "early",
+          "definition": "Nodularity just beginning to form (early or vaguely formed nodules)."
+        },
+        {
+          "value": "established",
+          "definition": "Fully formed nodules."
+        }
+      ],
+      "lesion": "Mesangial matrix expansion"
+    },
+    {
+      "attribute": "severity",
+      "definition": "The pathologist's subjective grade of the mesangiolysis.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight or subtle dissolution."
+        },
+        {
+          "value": "moderate",
+          "definition": "Dissolution of intermediate degree."
+        },
+        {
+          "value": "marked",
+          "definition": "Pronounced dissolution."
+        }
+      ],
+      "lesion": "Mesangiolysis"
+    },
+    {
+      "attribute": "size",
+      "definition": "How large the pseudocrescent is, as judged subjectively by the pathologist.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "small",
+          "definition": "Called small: it occupies only a small part of Bowman's space or of the capsular circumference."
+        },
+        {
+          "value": "medium",
+          "definition": "Neither small nor large."
+        },
+        {
+          "value": "large",
+          "definition": "Called large: it occupies much or all of Bowman's space or of the capsular circumference."
+        }
+      ],
+      "lesion": "Pseudocrescent"
+    },
+    {
+      "attribute": "location",
+      "definition": "Which part of the tuft the pseudocrescent lies over.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "Lies over a segment of the tuft that shows segmental sclerosis (a scar)."
+        },
+        {
+          "value": "overlying a non-sclerosed tuft",
+          "definition": "Lies over a part of the tuft that is not sclerosed."
+        }
+      ],
+      "lesion": "Pseudocrescent"
+    },
+    {
+      "attribute": "type",
+      "definition": "The process the consolidation is attributed to.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "ischaemic-type",
+          "definition": "Consolidation attributed to ischaemia."
+        },
+        {
+          "value": "non-ischaemic",
+          "definition": "Consolidation attributed to something else, such as endocapillary cells or evolving sclerosis."
+        }
+      ],
+      "lesion": "Tuft consolidation (solidification)"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft the consolidation involves: part of it or all of it.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Consolidation of some segments of the tuft."
+        },
+        {
+          "value": "global",
+          "definition": "Consolidation of the whole tuft."
+        }
+      ],
+      "lesion": "Tuft consolidation (solidification)"
+    },
+    {
+      "attribute": "location",
+      "definition": "The glomerular compartment in which the material lies.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "Bowman's space",
+          "definition": "In the urinary space, between the tuft and Bowman's capsule."
+        },
+        {
+          "value": "capillary lumen",
+          "definition": "Inside the glomerular capillaries."
+        },
+        {
+          "value": "mesangium",
+          "definition": "In the mesangial areas of the tuft."
+        }
+      ],
+      "lesion": "Unclassified glomerular material"
+    },
+    {
+      "attribute": "appearance",
+      "definition": "The texture of the material on light microscopy.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "granular",
+          "definition": "Made of fine or coarse grains."
+        },
+        {
+          "value": "homogeneous",
+          "definition": "Smooth and structureless, without grains, in material the report does not name as hyaline."
+        },
+        {
+          "value": "refractile",
+          "definition": "Refractile (glassy, light-bending) material, here eosinophilic, that the report does not name as hyaline."
+        }
+      ],
+      "lesion": "Unclassified glomerular material"
+    },
+    {
+      "attribute": "severity",
+      "definition": "Subjective grade of how pronounced the podocyte hyperplasia is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight, minor or subtle podocyte hyperplasia."
+        },
+        {
+          "value": "moderate",
+          "definition": "Clearly developed podocyte hyperplasia, between mild and marked."
+        },
+        {
+          "value": "marked",
+          "definition": "Prominent or severe podocyte hyperplasia."
+        }
+      ],
+      "lesion": "Visceral epithelial cell hyperplasia"
+    },
+    {
+      "attribute": "location",
+      "definition": "Where on the tuft the hyperplastic visceral epithelial cells lie; hyperplastic cells filling Bowman's space are not a location of this lesion but the lesion Pseudocrescent (RPS-040).",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "On the surface of a segmental scar or sclerosed segment (capping, RPS-020)."
+        }
+      ],
+      "lesion": "Visceral epithelial cell hyperplasia"
+    },
+    {
+      "attribute": "location",
+      "definition": "Where the affected visceral epithelial cells lie.",
+      "type": "nominal",
+      "unit": null,
+      "values": [
+        {
+          "value": "overlying a sclerosed segment",
+          "definition": "On the surface of a segmental scar or sclerosed segment (capping, RPS-020)."
+        },
+        {
+          "value": "in Bowman's space",
+          "definition": "Lying in the urinary space, as within a pseudocrescent."
+        }
+      ],
+      "lesion": "Visceral epithelial cell hypertrophy"
+    },
+    {
+      "attribute": "severity",
+      "definition": "Subjective grade of how pronounced the podocyte vacuolation is.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "mild",
+          "definition": "Slight, minor or subtle podocyte vacuolation."
+        },
+        {
+          "value": "moderate",
+          "definition": "Clearly developed podocyte vacuolation, between mild and marked."
+        },
+        {
+          "value": "marked",
+          "definition": "Prominent or severe podocyte vacuolation."
+        }
+      ],
+      "lesion": "Visceral epithelial cell vacuolation"
+    },
+    {
+      "attribute": "extent within a glomerulus",
+      "definition": "How much of one glomerular tuft shows podocyte vacuolation.",
+      "type": "ordinal",
+      "unit": null,
+      "values": [
+        {
+          "value": "segmental",
+          "definition": "Part of the tuft (fewer than all capillary loops or segments) shows podocyte vacuolation."
+        },
+        {
+          "value": "global",
+          "definition": "The whole tuft shows podocyte vacuolation."
+        }
+      ],
+      "lesion": "Visceral epithelial cell vacuolation"
+    }
+  ]
+}

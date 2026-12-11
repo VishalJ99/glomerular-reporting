@@ -1,0 +1,7 @@
+Ticket: PER-722
+Generator and criteria digests: splits/provenance.json
+Synthetic checks: python -m pytest splits/test_grouped.py
+Private parity recipe: python -m splits.study --root CALLER_STUDY_INPUTS --output CALLER_OUTPUT --with-labels
+Compare split_v2.json split/folds/full JSON to the original generator output.
+Validated parity: 995 partition assignments and 895 fold assignments; whole JSON equality.
+No fixed membership/identity files distributed.

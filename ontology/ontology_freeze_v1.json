@@ -1,0 +1,4714 @@
+{
+  "root": "Glomerular abnormality",
+  "lesions": [
+    {
+      "name": "Adhesion of the tuft to Bowman's capsule",
+      "definition": "An area of continuity between the glomerular tuft and Bowman's capsule (synechia), as opposed to a Crescent, which fills Bowman's space with cells or fibrous tissue.",
+      "coding_notes": [
+        "And to thickening of the capsule without attachment (Bowman's capsule thickening)."
+      ],
+      "attributes": [],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "adhesions to bowman's capsule",
+          "implies": []
+        },
+        {
+          "name": "adhesion",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Bloodless glomerulus",
+      "definition": "A glomerulus with few red blood cells in it, which can go with other lesions (for example enlarged endothelium, thrombi in the lumen, or a consolidated, shrunken or collapsed tuft).",
+      "coding_notes": [
+        "It is the counterpart of Glomerular congestion.",
+        "In these reports it is recorded as absent from statements that the loops are open and perfused."
+      ],
+      "attributes": [],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "capillary loop non-perfusion",
+          "implies": []
+        },
+        {
+          "name": "capillary loops not perfused",
+          "implies": []
+        },
+        {
+          "name": "poorly perfused (bloodless) glomeruli",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Bowman's capsule abnormality",
+      "definition": "Any abnormality of Bowman's capsule itself: of its basement membrane (thickening, wrinkling), parietal epithelial cells (hyperplasia, atypia), or of material lying on its inner side. It is the general lesion for a report that says Bowman's capsule is abnormal without naming a narrower lesion.",
+      "coding_notes": [
+        "As opposed to cells or fibrous tissue in Bowman's space inside the capsule (Extracapillary hypercellularity, Crescent, Pseudocrescent), to fibrosis in the interstitium outside it (Periglomerular fibrosis) and to changes of the capillary walls of the tuft (Capillary wall abnormality)."
+      ],
+      "attributes": [],
+      "family": null,
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Bowman's capsule thickening",
+      "definition": "Thickening of Bowman's capsule itself (its basement membrane, with or without fibrous or fibrocellular layers), typically around an ischaemic, shrunken tuft.",
+      "coding_notes": [
+        "As opposed to Periglomerular fibrosis, which lies in the interstitium outside the capsule, to a Fibrous crescent or extracapillary cells, which lie in Bowman's space inside it, to an Adhesion of the tuft to Bowman's capsule and to thickening of the capillary walls of the tuft."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Bowman's capsule abnormality"
+        },
+        {
+          "parent": "Glomerular ischaemic change"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "bowman's capsule thickening",
+          "implies": []
+        },
+        {
+          "name": "thickening of bowman's capsule",
+          "implies": []
+        },
+        {
+          "name": "thickening of bowman capsule",
+          "implies": []
+        },
+        {
+          "name": "thickened bowman capsule",
+          "implies": []
+        },
+        {
+          "name": "thickening of bowman capsules",
+          "implies": []
+        },
+        {
+          "name": "fibrosis of bowman's capsule",
+          "implies": []
+        },
+        {
+          "name": "fibrous thickening of bowman capsule",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Bowman's capsule wrinkling",
+      "definition": "Wrinkled, folded outline of Bowman's capsule.",
+      "coding_notes": [
+        "Reported with or without capsular thickening (Bowman's capsule thickening).",
+        "As opposed to wrinkling of the capillary walls of the tuft (Glomerular capillary wall wrinkling)."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Bowman's capsule abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "wrinkling of bowman capsule",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Bowman's space dilatation",
+      "definition": "Widening of Bowman's (urinary) space with a distended capsule, up to a cyst-like space around a shrunken or no longer visible tuft.",
+      "coding_notes": [
+        "As opposed to enlargement of the whole glomerulus including its tuft (Glomerulomegaly) and to dilatation of capillaries within the tuft (Capillary microaneurysm)."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "dilatation of bowman's capsule",
+          "implies": []
+        },
+        {
+          "name": "dilated bowman capsule",
+          "implies": []
+        },
+        {
+          "name": "dilated bowman space",
+          "implies": []
+        },
+        {
+          "name": "without visible tuft",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Capillary collapse with epithelial cell hyperplasia",
+      "definition": "Collapse of the capillary tuft with hyperplasia of the overlying visceral epithelial cells, as in collapsing glomerulopathy (KBC 'Capillary collapse with epithelial cell hyperplasia'). It is also the collapsing variant of FSGS.",
+      "coding_notes": [],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of how pronounced the collapse or shrinkage of the tuft is. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight degree: reported as mild, slight, minor, subtle or very mild.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "severe",
+              "definition": "Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular capillary collapse"
+        },
+        {
+          "parent": "Segmental glomerulosclerosis"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "capillary collapse with epithelial cell hyperplasia",
+          "implies": []
+        },
+        {
+          "name": "glomerular capillary wall collapse with overlying hyperplastic visceral epithelial cells",
+          "implies": []
+        },
+        {
+          "name": "collapsing pattern",
+          "implies": []
+        },
+        {
+          "name": "collapsing",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Capillary lumen abnormality",
+      "definition": "Any abnormality of the glomerular capillary lumens: narrowing or occlusion, or dilatation (capillary microaneurysm).",
+      "coding_notes": [
+        "Used when a report describes an abnormal capillary lumen without saying which change."
+      ],
+      "attributes": [],
+      "family": "general glomerular abnormality",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Capillary luminal narrowing or occlusion",
+      "definition": "Any lesion that closes the capillary loops, or narrowing or closure of the loops whatever the cause.",
+      "coding_notes": [
+        "Its kinds are Glomerulitis (endocapillary hypercellularity), Glomerular thrombus, Glomerular capillary collapse, and Segmental and Global glomerulosclerosis (closure by scar).",
+        "A statement that the loops are open or patent is this lesion recorded absent.",
+        "A solid-looking tuft is Tuft consolidation.",
+        "For 'narrowing or occlusion' or 'occlusion/narrowing', record the lesion and leave the degree unset. 'Occluded' alone is complete occlusion."
+      ],
+      "attributes": [
+        {
+          "name": "capillary luminal occlusion",
+          "definition": "How far the capillary lumen is closed, whatever the cause. A bare 'occlusion' or 'occluded', with no degree word, is complete occlusion.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "partial (narrowing)",
+              "definition": "The capillary lumen is narrowed but clearly still open.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "near-occlusion",
+              "definition": "The capillary lumen is almost closed, with only a slit left.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "complete occlusion",
+              "definition": "The capillary lumen is fully closed.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Capillary lumen abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "luminal occlusion",
+          "implies": []
+        },
+        {
+          "name": "occlusion",
+          "implies": []
+        },
+        {
+          "name": "capillary occlusion",
+          "implies": []
+        },
+        {
+          "name": "loop occlusion",
+          "implies": []
+        },
+        {
+          "name": "capillary lumen occlusion",
+          "implies": []
+        },
+        {
+          "name": "capillary luminal occlusion",
+          "implies": []
+        },
+        {
+          "name": "lumen occlusion",
+          "implies": []
+        },
+        {
+          "name": "occluded capillary loop",
+          "implies": []
+        },
+        {
+          "name": "occlusion of capillary loop",
+          "implies": []
+        },
+        {
+          "name": "occlusion of capillary loops",
+          "implies": []
+        },
+        {
+          "name": "occlusion of capillary lumen",
+          "implies": []
+        },
+        {
+          "name": "occlusion of capillary lumens",
+          "implies": []
+        },
+        {
+          "name": "occlusion of loops",
+          "implies": []
+        },
+        {
+          "name": "occlusion of the loop",
+          "implies": []
+        },
+        {
+          "name": "occlusion/narrowing",
+          "implies": []
+        },
+        {
+          "name": "lumen narrowing / occlusion",
+          "implies": []
+        },
+        {
+          "name": "luminal occlusion/consolidation",
+          "implies": []
+        },
+        {
+          "name": "loop narrowing",
+          "implies": []
+        },
+        {
+          "name": "capillary loop narrowing",
+          "implies": []
+        },
+        {
+          "name": "capillary luminal narrowing",
+          "implies": []
+        },
+        {
+          "name": "capillary narrowing",
+          "implies": []
+        },
+        {
+          "name": "leak narrowing",
+          "implies": []
+        },
+        {
+          "name": "lumen narrowing",
+          "implies": []
+        },
+        {
+          "name": "narrowing",
+          "implies": []
+        },
+        {
+          "name": "narrowing of loops",
+          "implies": []
+        },
+        {
+          "name": "narrowing of the loop",
+          "implies": []
+        },
+        {
+          "name": "capillary loop occlusion",
+          "implies": []
+        },
+        {
+          "name": "capillary loop luminal occlusion",
+          "implies": []
+        },
+        {
+          "name": "capillary loops occluded",
+          "implies": []
+        },
+        {
+          "name": "occluded capillary loops",
+          "implies": []
+        },
+        {
+          "name": "capillary lumen narrowing",
+          "implies": []
+        },
+        {
+          "name": "endocapillary occlusion",
+          "implies": []
+        },
+        {
+          "name": "endocapillar occlusion",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Capillary microaneurysm",
+      "definition": "Ballooning dilatation of one or more glomerular capillaries due to detachment of the basement membrane from its mesangial anchoring points, usually with mesangiolysis (recorded as its own lesion).",
+      "coding_notes": [
+        "As opposed to capillaries distended by packed red cells (Glomerular congestion).",
+        "As opposed to dilatation of Bowman's space around the tuft (Bowman's space dilatation)."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        },
+        {
+          "parent": "Capillary lumen abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "microanurysm",
+          "implies": []
+        },
+        {
+          "name": "microaneuryms",
+          "implies": []
+        },
+        {
+          "name": "microaneurysm",
+          "implies": []
+        },
+        {
+          "name": "microaneurysms",
+          "implies": []
+        },
+        {
+          "name": "microaneurysmal change",
+          "implies": []
+        },
+        {
+          "name": "microaneurymal change",
+          "implies": []
+        },
+        {
+          "name": "microaneurysm formation",
+          "implies": []
+        },
+        {
+          "name": "aneurysmal dilatation",
+          "implies": []
+        },
+        {
+          "name": "microaneurym",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Capillary wall abnormality",
+      "definition": "Any abnormality of the glomerular capillary walls.",
+      "coding_notes": [
+        "Used when stated without naming which (thickening, duplication, irregularity, wrinkling, spikes or holes, endothelial enlargement, microaneurysm)."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "capillary wall abnormality",
+          "implies": []
+        },
+        {
+          "name": "capillary wall abnormalities",
+          "implies": []
+        },
+        {
+          "name": "capillary wall changes",
+          "implies": []
+        },
+        {
+          "name": "capillary walls",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Capillary wall irregularity",
+      "definition": "Irregular, non-smooth outline of the glomerular capillary wall without definite duplication, thickening, spikes or holes.",
+      "coding_notes": [
+        "Used when not called wrinkling (Glomerular capillary wall wrinkling, the folded wall of an ischaemic or collapsed tuft)."
+      ],
+      "attributes": [
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft shows capillary wall irregularity.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "Candice review 2026-11-26 (W8)"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "Candice review 2026-11-26 (W8)"
+            }
+          ]
+        }
+      ],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "capillary wall irregularity",
+          "implies": []
+        },
+        {
+          "name": "capillary wall irregularities",
+          "implies": []
+        },
+        {
+          "name": "irregular capillary walls",
+          "implies": []
+        },
+        {
+          "name": "irregularities of capillary walls",
+          "implies": []
+        },
+        {
+          "name": "capillary irregularities",
+          "implies": []
+        },
+        {
+          "name": "irregular capillary loops",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Capsular hyaline drop",
+      "definition": "Rounded drop of hyaline material on the inner side of Bowman's capsule protruding into the urinary space.",
+      "coding_notes": [
+        "As opposed to hyaline within the tuft (Glomerular hyalinosis), to protein droplets inside podocytes, and to thickening of the capsule itself (Bowman's capsule thickening)."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Bowman's capsule abnormality"
+        },
+        {
+          "parent": "Glomerular hyaline deposition"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "capsular drop",
+          "implies": []
+        },
+        {
+          "name": "capsular drops",
+          "implies": []
+        },
+        {
+          "name": "subcapsular drop",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Cellular crescent",
+      "definition": "A crescent of the cellular type. Cellular and fibrocellular crescents are largely made up of cells.",
+      "coding_notes": [],
+      "attributes": [
+        {
+          "name": "size",
+          "definition": "How large the crescent is, as judged subjectively by the pathologist.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "small",
+              "definition": "Called small: it occupies only a small part of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "medium",
+              "definition": "Neither small nor large.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "large",
+              "definition": "Called large: it occupies much or all of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "share of the circumference",
+          "definition": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%.",
+          "type": "numeric",
+          "unit": "percent",
+          "values": []
+        },
+        {
+          "name": "thickness",
+          "definition": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer.",
+          "type": "numeric",
+          "unit": "cell layers",
+          "values": []
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Crescent"
+        },
+        {
+          "parent": "Extracapillary hypercellularity"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "cellular crescent",
+          "implies": []
+        },
+        {
+          "name": "cellular crescents",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Congophilic (amyloid) deposits",
+      "definition": "Congo red-positive (amyloid) material in the glomerulus.",
+      "coding_notes": [
+        "As opposed to immune-type deposits and hyaline, which are Congo red-negative."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "congo red positive deposits",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Crescent",
+      "definition": "Extracapillary cells or fibrosis that the pathologist calls a true crescent: more than two cell layers involving more than 10% of the circumference of Bowman's capsule, as opposed to a Pseudocrescent or to extracapillary cells described without that diagnosis (Extracapillary hypercellularity). Crescents are cellular, fibrocellular or fibrous. A fibrous crescent lies in Bowman's space, as opposed to thickening of the capsule wall (Bowman's capsule thickening), fibrosis outside it (Periglomerular fibrosis) and a simple attachment of tuft to capsule (Adhesion of the tuft to Bowman's capsule).",
+      "coding_notes": [
+        "Only the cellular and fibrocellular ones are also Extracapillary hypercellularity."
+      ],
+      "attributes": [
+        {
+          "name": "size",
+          "definition": "How large the crescent is, as judged subjectively by the pathologist.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "small",
+              "definition": "Called small: it occupies only a small part of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "medium",
+              "definition": "Neither small nor large.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "large",
+              "definition": "Called large: it occupies much or all of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "share of the circumference",
+          "definition": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%.",
+          "type": "numeric",
+          "unit": "percent",
+          "values": []
+        },
+        {
+          "name": "thickness",
+          "definition": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer.",
+          "type": "numeric",
+          "unit": "cell layers",
+          "values": []
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "crescents",
+          "implies": []
+        },
+        {
+          "name": "crescent",
+          "implies": []
+        },
+        {
+          "name": "crescent formation",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Displaced tubule within the glomerulus",
+      "definition": "A tubule or tubular epithelium lying inside a glomerulus, where it does not belong. It is an artefact rather than disease, and can be mistaken for Extracapillary hypercellularity.",
+      "coding_notes": [
+        "The reports call it displaced.",
+        "As opposed to epithelial cells of glomerular origin in Bowman's space (Extracapillary hypercellularity, Pseudocrescent, Crescent)."
+      ],
+      "attributes": [],
+      "family": "Miscellaneous lesions and key normal structures",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "displaced tubule",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Endothelial cell atypia",
+      "definition": "Atypia of glomerular endothelial cells: abnormal nuclear or cytoplasmic appearance, such as viral cytopathic change, apart from any change in their number or size.",
+      "coding_notes": [],
+      "attributes": [],
+      "family": null,
+      "parents": [
+        {
+          "parent": "Glomerular cell atypia"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Endotheliosis (endothelial cell enlargement)",
+      "definition": "Enlargement of glomerular endothelial cells. Older reports call it endothelial swelling or swollen endothelium.",
+      "coding_notes": [
+        "Enlarged endothelium that occludes capillary lumens, with or without leukocytes, is coded as Glomerulitis (endocapillary hypercellularity) only, not as this lesion.",
+        "A report that says only that the capillary loops are patent, without mentioning the endothelium, codes this lesion absent."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of the endothelial enlargement. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight enlargement or prominence of endothelial cells.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Enlargement of intermediate degree.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "marked",
+              "definition": "Pronounced enlargement.",
+              "comes_from": "pretrained"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the endothelial enlargement involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "pretrained (task definition of segmental and global; cf. RPS-010, RPS-012)"
+            }
+          ]
+        },
+        {
+          "name": "capillary luminal occlusion",
+          "definition": "How far the capillary lumen is narrowed by the enlarged endothelium. Closure is coded as Glomerulitis (endocapillary hypercellularity), not here.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "none",
+              "definition": "The capillary lumen stays open and is not narrowed.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "partial (narrowing)",
+              "definition": "The capillary lumen is narrowed but clearly still open.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "endothelial cell swelling",
+          "implies": []
+        },
+        {
+          "name": "endothelial swelling",
+          "implies": []
+        },
+        {
+          "name": "swollen endothelial cells",
+          "implies": []
+        },
+        {
+          "name": "swollen endothelium",
+          "implies": []
+        },
+        {
+          "name": "endothelial cell enlargement",
+          "implies": []
+        },
+        {
+          "name": "endotheliosis",
+          "implies": []
+        },
+        {
+          "name": "prominence of endothelial cells",
+          "implies": []
+        },
+        {
+          "name": "prominent endothelial cell",
+          "implies": []
+        },
+        {
+          "name": "endothelial changes",
+          "implies": []
+        },
+        {
+          "name": "endothelial cell changes",
+          "implies": []
+        },
+        {
+          "name": "endothelial change",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Entrapped red blood cells",
+      "definition": "Intact red blood cells trapped within enlarged endothelium, the subendothelial space or lysed mesangium of a glomerulus.",
+      "coding_notes": [
+        "Rather than lying free in the lumen (Glomerular congestion)."
+      ],
+      "attributes": [],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "entrapped red cells",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Extracapillary hypercellularity",
+      "definition": "Excess cells, with or without some matrix, in Bowman's space outside the tuft, as the general descriptive finding of which Cellular crescent, Fibrocellular crescent and Pseudocrescent are the specific kinds; used when the report describes the presence of the lesion without, or before, calling it crescent or pseudocrescent.",
+      "coding_notes": [
+        "Leukocytes in Bowman's space are part of it.",
+        "Hyperplastic podocytes still on the tuft surface are Visceral epithelial cell hyperplasia.",
+        "A displaced tubule is not counted here.",
+        "Epithelialisation describing a single prominent parietal layer is Prominent parietal epithelium."
+      ],
+      "attributes": [
+        {
+          "name": "amount",
+          "definition": "How much extracapillary cellularity is seen, whether worded as a degree, an amount or the size of the area, as judged subjectively by the pathologist and without implying a share of Bowman's space. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "slight",
+              "definition": "A small amount or small area of excess extracapillary cells.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "More than slight but not marked.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "marked",
+              "definition": "Pronounced: 'prominent' or 'marked' extracapillary cellularity, or a large area.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "share of the circumference",
+          "definition": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%.",
+          "type": "numeric",
+          "unit": "percent",
+          "values": []
+        },
+        {
+          "name": "thickness",
+          "definition": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer.",
+          "type": "numeric",
+          "unit": "cell layers",
+          "values": []
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Glomerular hypercellularity"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "extracapillary hypercellularity",
+          "implies": []
+        },
+        {
+          "name": "extra capillary cells",
+          "implies": []
+        },
+        {
+          "name": "extracapillary cells",
+          "implies": []
+        },
+        {
+          "name": "cellularity in bowman space",
+          "implies": []
+        },
+        {
+          "name": "infilling of bowman space",
+          "implies": []
+        },
+        {
+          "name": "epithelial reactions",
+          "implies": []
+        },
+        {
+          "name": "neutrophil infiltration of bowman's space",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Fibrocellular crescent",
+      "definition": "A crescent of the fibrocellular type. Cellular and fibrocellular crescents are largely made up of cells.",
+      "coding_notes": [],
+      "attributes": [
+        {
+          "name": "size",
+          "definition": "How large the crescent is, as judged subjectively by the pathologist.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "small",
+              "definition": "Called small: it occupies only a small part of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "medium",
+              "definition": "Neither small nor large.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "large",
+              "definition": "Called large: it occupies much or all of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "share of the circumference",
+          "definition": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%.",
+          "type": "numeric",
+          "unit": "percent",
+          "values": []
+        },
+        {
+          "name": "thickness",
+          "definition": "The number of layers of cells in the lesion. A crescent needs at least three layers; extracapillary hypercellularity is looser and can have fewer.",
+          "type": "numeric",
+          "unit": "cell layers",
+          "values": []
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Crescent"
+        },
+        {
+          "parent": "Extracapillary hypercellularity"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "fibrocellular crescent",
+          "implies": []
+        },
+        {
+          "name": "fibrocellular crescents",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Fibrous crescent",
+      "definition": "A crescent mainly made up of matrix. It is more germane to glomerular sclerosis than to a crescent or a pseudocrescent, but is still called a crescent because of its shape.",
+      "coding_notes": [],
+      "attributes": [
+        {
+          "name": "size",
+          "definition": "How large the crescent is, as judged subjectively by the pathologist.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "small",
+              "definition": "Called small: it occupies only a small part of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "medium",
+              "definition": "Neither small nor large.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "large",
+              "definition": "Called large: it occupies much or all of Bowman's space or of the capsular circumference.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "share of the circumference",
+          "definition": "The share of the circumference of the glomerulus that the lesion occupies, for example 25%, 50% or 100%.",
+          "type": "numeric",
+          "unit": "percent",
+          "values": []
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Crescent"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "fibrous crescent",
+          "implies": []
+        },
+        {
+          "name": "fibrous crescents",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Fragmented red blood cells",
+      "definition": "Fragments of red blood cells (schistocytes) in glomerular capillaries, capillary walls or the mesangium.",
+      "coding_notes": [
+        "As opposed to intact red cells (Glomerular congestion, Entrapped red blood cells) and to fragments of nuclei (Glomerular karyorrhexis)."
+      ],
+      "attributes": [],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "fragmented red blood cells",
+          "implies": []
+        },
+        {
+          "name": "fragmented red cells",
+          "implies": []
+        },
+        {
+          "name": "red cell fragments",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "GBM duplication (double contours)",
+      "definition": "Two or more contours or layers of the glomerular basement membrane around part or all of a capillary loop, seen on light microscopy (silver or PAS) as double contours, splitting or multilayering of the glomerular basement membrane.",
+      "coding_notes": [
+        "It is coded here whenever duplication is stated.",
+        "Wrinkling or irregularity of a single-layered wall are separate lesions."
+      ],
+      "attributes": [
+        {
+          "name": "Banff cg score",
+          "definition": "Banff chronic glomerulopathy score: the extent of GBM double contours in the most severely affected non-sclerotic, non-ischaemic glomerulus.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "cg0",
+              "definition": "No GBM double contours by light or electron microscopy. Double contours next to segmental sclerosis or in ischaemic areas still score cg0, even when small duplications are seen.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "cg1a",
+              "definition": "No double contours by light microscopy but double contours in at least 3 glomerular capillaries by electron microscopy; a finding recorded absent with this score is absent on light microscopy only.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "cg1b",
+              "definition": "Double contours in 1-25% of capillary loops of the most affected non-sclerotic glomerulus by light microscopy.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "cg2",
+              "definition": "Double contours in 26-50% of peripheral capillary loops of the most affected non-sclerotic glomerulus.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "cg3",
+              "definition": "Double contours in more than 50% of peripheral capillary loops of the most affected non-sclerotic glomerulus.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft shows GBM duplication.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft (fewer than all capillary loops or segments) shows GBM duplication.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft shows GBM duplication.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "share of capillary loops involved",
+          "definition": "Proportion of the capillary loops (or of the tuft) of one glomerulus that show duplication, in the Banff cg bands.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "1-25% of loops",
+              "definition": "Up to a quarter of the loops: a single loop, occasional loops, short segments or a stated share of 25% or less.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "26-50% of loops",
+              "definition": "More than a quarter and up to half of the loops.",
+              "comes_from": "observed"
+            },
+            {
+              "value": ">50% of loops",
+              "definition": "More than half of the loops, including severe duplication and the whole tuft.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "location relative to other lesions",
+          "definition": "Which part of the tuft, defined by a neighbouring lesion, carries the duplication.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "adjacent to segmental sclerosis",
+              "definition": "In or next to segmentally sclerosed (scarred, FSGS) areas.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "in ischaemic areas",
+              "definition": "In ischaemic glomeruli or ischaemic parts of the tuft.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "in areas of glomerulitis",
+              "definition": "In segments that also show glomerulitis.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "in areas of mesangiolysis",
+              "definition": "In segments that also show mesangiolysis.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "in preserved tuft away from sclerosis and ischaemia",
+              "definition": "In preserved loops, outside segmental sclerosis and ischaemic change.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "double contours",
+          "implies": []
+        },
+        {
+          "name": "gbm double contours",
+          "implies": []
+        },
+        {
+          "name": "double contour formation",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double contours",
+          "implies": []
+        },
+        {
+          "name": "double contouring",
+          "implies": []
+        },
+        {
+          "name": "capillary walls multi-layered (double contours)",
+          "implies": []
+        },
+        {
+          "name": "double contours of capillary walls",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double contour formation",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double contour",
+          "implies": []
+        },
+        {
+          "name": "double contours formation",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double contours (gbm duplication)",
+          "implies": []
+        },
+        {
+          "name": "double-contour formation",
+          "implies": []
+        },
+        {
+          "name": "capillary wall multilayering (gbm double contours)",
+          "implies": []
+        },
+        {
+          "name": "double contour",
+          "implies": []
+        },
+        {
+          "name": "capillary walls double layered (gbm double contours)",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double contours (multilayering)",
+          "implies": []
+        },
+        {
+          "name": "double-contours",
+          "implies": []
+        },
+        {
+          "name": "double-contouring",
+          "implies": []
+        },
+        {
+          "name": "multilayered capillary walls (gbm double contours)",
+          "implies": []
+        },
+        {
+          "name": "capillary wall duplication (double contours)",
+          "implies": []
+        },
+        {
+          "name": "capillary walls multilayered (double contours)",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double contours duplications",
+          "implies": []
+        },
+        {
+          "name": "capillary wall multilayering (double contours)",
+          "implies": []
+        },
+        {
+          "name": "capillary wall gbm double contours",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double contours (multiple layering)",
+          "implies": []
+        },
+        {
+          "name": "capillary walls layered (double contours)",
+          "implies": []
+        },
+        {
+          "name": "capillary walls double contours",
+          "implies": []
+        },
+        {
+          "name": "multi-layered capillary walls (gbm duplication)",
+          "implies": []
+        },
+        {
+          "name": "splitting of capillary walls",
+          "implies": []
+        },
+        {
+          "name": "gbm splitting",
+          "implies": []
+        },
+        {
+          "name": "splits of capillary walls",
+          "implies": []
+        },
+        {
+          "name": "capillary walls splitting",
+          "implies": []
+        },
+        {
+          "name": "splitting of basement membranes",
+          "implies": []
+        },
+        {
+          "name": "capillary wall splits",
+          "implies": []
+        },
+        {
+          "name": "capillary wall splitting",
+          "implies": []
+        },
+        {
+          "name": "splitting",
+          "implies": []
+        },
+        {
+          "name": "capillary wall multilayering",
+          "implies": []
+        },
+        {
+          "name": "multilayered capillary walls",
+          "implies": []
+        },
+        {
+          "name": "layered capillary walls",
+          "implies": []
+        },
+        {
+          "name": "capillary walls multilayered",
+          "implies": []
+        },
+        {
+          "name": "capillary walls multiple layered",
+          "implies": []
+        },
+        {
+          "name": "multilayering of capillary walls",
+          "implies": []
+        },
+        {
+          "name": "capillary walls layered",
+          "implies": []
+        },
+        {
+          "name": "capillary walls double layered",
+          "implies": []
+        },
+        {
+          "name": "capillary wall double layering",
+          "implies": []
+        },
+        {
+          "name": "double layered capillary walls",
+          "implies": []
+        },
+        {
+          "name": "double-layered capillary walls",
+          "implies": []
+        },
+        {
+          "name": "contour formation",
+          "implies": []
+        },
+        {
+          "name": "cg",
+          "implies": []
+        },
+        {
+          "name": "capillary wall duplication",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "GBM lucencies (holes)",
+      "definition": "Lucent areas or holes within the glomerular basement membrane, seen on silver stain.",
+      "coding_notes": [
+        "As opposed to projections from its outer aspect (GBM spikes) and to electron-lucent widening of the subendothelial zone on electron microscopy."
+      ],
+      "attributes": [
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft shows GBM lucencies.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "Candice review 2026-11-26 (W9)"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "Candice review 2026-11-26 (W9)"
+            }
+          ]
+        }
+      ],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "holes",
+          "implies": []
+        },
+        {
+          "name": "capillary wall holes",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "GBM spikes",
+      "definition": "Projections of matrix from the outer aspect of the glomerular basement membrane, seen on silver stain.",
+      "coding_notes": [
+        "As opposed to holes within the membrane (GBM lucencies) and to a second contour (GBM duplication)."
+      ],
+      "attributes": [
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft shows GBM spikes.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "Candice review 2026-11-26 (W10)"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "Candice review 2026-11-26 (W10)"
+            }
+          ]
+        }
+      ],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "spikes",
+          "implies": []
+        },
+        {
+          "name": "capillary wall spikes",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Global glomerulosclerosis",
+      "definition": "Increased extracellular collagenous matrix (scar) in all of the glomerular tuft, 100% (RPS-010), that obliterates capillary lumens.",
+      "coding_notes": [
+        "Includes the reports' 'globally sclerosed' or 'obsolete' glomerulus.",
+        "Glomerular scar, scarring or sclerosis without stated extent is Glomerulosclerosis. A scar involving part of the tuft, or a lesion called FSGS, is Segmental glomerulosclerosis. A scar involving the whole tuft is Global glomerulosclerosis."
+      ],
+      "attributes": [],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerulosclerosis"
+        },
+        {
+          "parent": "Capillary luminal narrowing or occlusion"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "global glomerulosclerosis",
+          "implies": []
+        },
+        {
+          "name": "global glomerular sclerosis",
+          "implies": []
+        },
+        {
+          "name": "globally sclerosed",
+          "implies": []
+        },
+        {
+          "name": "obsolete",
+          "implies": []
+        },
+        {
+          "name": "obsolete glomerulus",
+          "implies": []
+        },
+        {
+          "name": "obsolete glomeruli",
+          "implies": []
+        },
+        {
+          "name": "obsolescent glomerulus",
+          "implies": []
+        },
+        {
+          "name": "globally closed",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular abnormality",
+      "definition": "Any abnormality of a glomerulus.",
+      "coding_notes": [
+        "Absent means no lesion of any kind in the glomeruli the statement is about.",
+        "Present only when the report names an abnormality without saying what kind."
+      ],
+      "attributes": [],
+      "family": "general glomerular abnormality",
+      "parents": [],
+      "synonyms": [
+        {
+          "name": "glomerular abnormalities",
+          "implies": []
+        },
+        {
+          "name": "glomerular abnormality",
+          "implies": []
+        },
+        {
+          "name": "abnormality of glomerular tufts",
+          "implies": []
+        },
+        {
+          "name": "glomerular tuft abnormality",
+          "implies": []
+        },
+        {
+          "name": "specific abnormality",
+          "implies": []
+        },
+        {
+          "name": "normal",
+          "implies": []
+        },
+        {
+          "name": "unremarkable",
+          "implies": []
+        },
+        {
+          "name": "no glomerular abnormalities",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular calcification",
+      "definition": "Calcium salt deposits in a glomerular structure or in material lying within the glomerulus.",
+      "coding_notes": [
+        "The structure or material that is calcified is recorded as its own lesion."
+      ],
+      "attributes": [],
+      "family": "Miscellaneous lesions and key normal structures",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "calcified",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular capillary collapse",
+      "definition": "Capillary luminal narrowing or occlusion qualified as a collapse, meaning that the capillary wall, rather than surrounding an open lumen in a vaguely semi-circular configuration, has collapsed inwards, with wrinkling of its outline.",
+      "coding_notes": [
+        "Wrinkling reported on its own is Glomerular capillary wall wrinkling.",
+        "'ischaemic' with no component named is Glomerular ischaemic change.",
+        "Closed lumens without collapse are coded by their cause (Glomerulitis (endocapillary hypercellularity), Glomerular thrombus, Capillary luminal narrowing or occlusion).",
+        "It has two kinds, which differ greatly in clinical significance: Ischaemic-type capillary collapse (deflation) and Capillary collapse with epithelial cell hyperplasia.",
+        "Collapse has no added collagenous matrix; a scar is Glomerulosclerosis."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of how pronounced the collapse or shrinkage of the tuft is. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight degree: reported as mild, slight, minor, subtle or very mild.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "severe",
+              "definition": "Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Capillary luminal narrowing or occlusion"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "tuft collapse",
+          "implies": []
+        },
+        {
+          "name": "capillary collapse",
+          "implies": []
+        },
+        {
+          "name": "capillary tuft collapse",
+          "implies": []
+        },
+        {
+          "name": "collapse",
+          "implies": []
+        },
+        {
+          "name": "collapse of basement membranes",
+          "implies": []
+        },
+        {
+          "name": "collapsed",
+          "implies": []
+        },
+        {
+          "name": "tuft contraction",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular capillary wall wrinkling",
+      "definition": "Wrinkling (corrugation) of the glomerular basement membrane / capillary walls of the tuft.",
+      "coding_notes": [
+        "Reported on its own whether or not the tuft is collapsed or the lumens closed.",
+        "As opposed to an irregular wall outline not called wrinkling (Capillary wall irregularity), to a second basement membrane layer (GBM duplication) and to wrinkling of Bowman's capsule (Bowman's capsule wrinkling)."
+      ],
+      "attributes": [
+        {
+          "name": "type",
+          "definition": "The setting the wrinkling is attributed to.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "ischaemic-type",
+              "definition": "Wrinkling attributed to ischaemia, without visceral epithelial cell hyperplasia (RPS-003 wording).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "collapsing-type",
+              "definition": "Wrinkling as part of collapse with visceral epithelial cell hyperplasia (KBC 'Capillary collapse with epithelial cell hyperplasia').",
+              "comes_from": "KBC Capillary collapse with epithelial cell hyperplasia"
+            }
+          ]
+        },
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of how pronounced the wrinkling is. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight degree: reported as mild, slight, minor, subtle or very mild.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "severe",
+              "definition": "Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "tuft wrinkling",
+          "implies": []
+        },
+        {
+          "name": "wrinkling of basement membranes",
+          "implies": []
+        },
+        {
+          "name": "capillary wall wrinkling",
+          "implies": []
+        },
+        {
+          "name": "wrinkling of capillary walls",
+          "implies": []
+        },
+        {
+          "name": "wrinkled capillary walls",
+          "implies": []
+        },
+        {
+          "name": "capillary walls wrinkling",
+          "implies": []
+        },
+        {
+          "name": "ischaemic wrinkling",
+          "implies": [
+            {
+              "attribute": "type",
+              "value": "ischaemic-type"
+            }
+          ]
+        },
+        {
+          "name": "wrinkled capillary wall segments",
+          "implies": []
+        },
+        {
+          "name": "wrinkled tufts",
+          "implies": []
+        },
+        {
+          "name": "wrinkling of gbm",
+          "implies": []
+        },
+        {
+          "name": "wrinkling of the glomerular basement membranes",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular cell atypia",
+      "definition": "Abnormal nuclear or cytoplasmic appearance of cells in a glomerulus, such as viral cytopathic change, apart from any change in their number (the hypercellularity lesions) or size (Visceral epithelial cell hypertrophy, Endotheliosis).",
+      "coding_notes": [
+        "When the report names the cell it is coded as Endothelial cell atypia, Visceral epithelial cell (podocyte) atypia or Parietal epithelial cell atypia.",
+        "This lesion is for atypia of another or an unstated cell."
+      ],
+      "attributes": [],
+      "family": "Miscellaneous lesions and key normal structures",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "cellular atypia",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular congestion",
+      "definition": "Distension of glomerular capillaries by intact red blood cells.",
+      "coding_notes": [
+        "As opposed to Red blood cell sludging (cell outlines lost), Fragmented red blood cells, Entrapped red blood cells (within the wall or mesangium), the haemorrhagic form of Glomerular infarction, a ballooned capillary (Capillary microaneurysm) and its opposite, the Bloodless glomerulus."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of the congestion. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight congestion.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Congestion of intermediate degree (quite congested).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "marked",
+              "definition": "Pronounced congestion (markedly).",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "congestion",
+          "implies": []
+        },
+        {
+          "name": "congested",
+          "implies": []
+        },
+        {
+          "name": "vascular congestion",
+          "implies": []
+        },
+        {
+          "name": "loops congested by red blood cells",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular fibrin",
+      "definition": "Fibrin seen in or around a glomerulus and reported as material in its own right (in a capillary lumen, in Bowman's space or at the hilum) without being called a thrombus (Glomerular thrombus), fibrinoid necrosis (Glomerular fibrinoid necrosis) or a crescent.",
+      "coding_notes": [
+        "Material that the report says is not typical of fibrin is Unclassified glomerular material."
+      ],
+      "attributes": [
+        {
+          "name": "location",
+          "definition": "The compartment of the glomerulus, or of its vascular pole, in which the fibrin lies.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "capillary lumen",
+              "definition": "Inside the glomerular capillaries, for fibrin that the report does not call a thrombus; fibrin called a thrombus is Glomerular thrombus with composition fibrin (RPS-029).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "Bowman's space",
+              "definition": "In the urinary space, outside the tuft.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "hilar arteriole",
+              "definition": "Inside the arteriole at the vascular pole, outside the tuft, which is an arteriolar rather than a glomerular site.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "perihilar, around the arteriole",
+              "definition": "At the vascular pole around the hilar arteriole and outside its lumen and the tuft, which is an arteriolar rather than a glomerular site.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "fibrin",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular fibrinoid necrosis",
+      "definition": "Necrosis of the glomerular tuft marked by fibrin directly associated with disruption of the GBM or lysis of the mesangial matrix, and often accompanied by karyorrhexis.",
+      "coding_notes": [
+        "As opposed to the coagulative necrosis of an infarcted glomerulus (Glomerular infarction), to fibrin without such disruption (Glomerular fibrin, Glomerular thrombus) and to nuclear debris alone (Glomerular karyorrhexis)."
+      ],
+      "attributes": [
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the fibrinoid necrosis involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "Candice review 2026-11-26 (C14)"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "Candice review 2026-11-26 (C14)"
+            }
+          ]
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "fibrinoid necrosis",
+          "implies": []
+        },
+        {
+          "name": "necrosis",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular foam cells",
+      "definition": "Lipid-filled cells with vacuolated (foamy) cytoplasm, usually macrophages, within the glomerular tuft (capillary lumens, mesangium or a sclerosed segment).",
+      "coding_notes": [
+        "As opposed to vacuolated podocytes on the outside of the tuft (Visceral epithelial cell vacuolation)."
+      ],
+      "attributes": [
+        {
+          "name": "location",
+          "definition": "Where in the glomerulus the foam cells lie.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "endocapillary",
+              "definition": "Within capillary lumens (endocapillary, intracapillary, intraluminal).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "within segmental sclerosis",
+              "definition": "Within or right next to a sclerosed segment (a scar; Segmental glomerulosclerosis).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "mesangial",
+              "definition": "Within the mesangium.",
+              "comes_from": "pretrained"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the foam cell accumulation involves: part of it or all of it.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Foam cells in one or several segments of the tuft.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "Foam cells throughout the tuft.",
+              "comes_from": "pretrained"
+            }
+          ]
+        }
+      ],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Intraglomerular leukocyte infiltration"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "foam cells",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular hyaline deposition",
+      "definition": "Accumulation of hyaline, that is amorphous, glassy, eosinophilic, PAS-positive, silver-negative material, anywhere in a glomerulus: in the tuft or at its hilum (Glomerular hyalinosis) or as a rounded drop on the inner side of Bowman's capsule (Capsular hyaline drop).",
+      "coding_notes": [
+        "It is the general lesion over these two site-specific hyaline lesions; a report that says hyaline or hyalinosis without a site is coded as Glomerular hyalinosis, so this row holds no findings of its own.",
+        "As opposed to protein droplets inside podocytes (Visceral epithelial cell protein reabsorption droplets), to immune-type deposits and Congo red-positive deposits, to fibrin (Glomerular fibrin) and to material that the report does not call hyaline (Unclassified glomerular material)."
+      ],
+      "attributes": [],
+      "family": null,
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Glomerular hyalinosis",
+      "definition": "Accumulation of amorphous, eosinophilic, PAS-positive, silver-negative hyaline material in the glomerular tuft or at its hilum, with or without sclerosis.",
+      "coding_notes": [
+        "As opposed to a hyaline drop on Bowman's capsule (Capsular hyaline drop), to protein droplets in podocytes, to immune-type or congophilic deposits, to fibrin and to material that the report does not call hyaline (Unclassified glomerular material)."
+      ],
+      "attributes": [],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular hyaline deposition"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "hyalinosis",
+          "implies": []
+        },
+        {
+          "name": "hyaline",
+          "implies": []
+        },
+        {
+          "name": "areas of hyalinosis",
+          "implies": []
+        },
+        {
+          "name": "eosinophilic material hyaline lesions",
+          "implies": []
+        },
+        {
+          "name": "hyalinosing lesions",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular hypercellularity",
+      "definition": "Increased cellularity in the glomerulus, whether mesangial, endocapillary or extracapillary; coded directly when the compartment is not stated.",
+      "coding_notes": [
+        "As opposed to Mesangial hypercellularity, Glomerulitis (endocapillary hypercellularity), Extracapillary hypercellularity and Segmental glomerulosclerosis of the cellular variant."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of the increase in cells. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "A slight increase (mild, slightly cellular).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "An increase of intermediate degree.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "marked",
+              "definition": "A pronounced increase.",
+              "comes_from": "pretrained"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the hypercellularity involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "pretrained (task definition of segmental and global; cf. RPS-010, RPS-012)"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "hypercellularity",
+          "implies": []
+        },
+        {
+          "name": "increase in cellularity",
+          "implies": []
+        },
+        {
+          "name": "increased cellularity",
+          "implies": []
+        },
+        {
+          "name": "increase in glomerular cellularity",
+          "implies": []
+        },
+        {
+          "name": "cellular segment",
+          "implies": []
+        },
+        {
+          "name": "cellularity",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular infarction",
+      "definition": "Coagulative (ischaemic) necrosis of a whole glomerulus as part of an infarct of the cortex, which can leave only a ghost outline.",
+      "coding_notes": [
+        "As opposed to Glomerular fibrinoid necrosis with fibrin and GBM disruption, to the living but shrunken tuft of Glomerular ischaemic change or Glomerular capillary collapse, and to the scar of Global glomerulosclerosis."
+      ],
+      "attributes": [],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "infarction",
+          "implies": []
+        },
+        {
+          "name": "infarcted",
+          "implies": []
+        },
+        {
+          "name": "ghost outlines of glomeruli",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular ischaemic change",
+      "definition": "A glomerulus described as ischaemic or showing ischaemic change without naming which feature is meant. Its features are ischaemic-type capillary collapse (deflation), Bowman's capsule thickening, periglomerular fibrosis, glomerular capillary wall wrinkling and widening of Bowman's space.",
+      "coding_notes": [
+        "Ischaemic-type capillary collapse, Bowman's capsule thickening and periglomerular fibrosis, when reported, also make this lesion present. Wrinkling and Bowman's space dilatation are coded as their own lesions and do not by themselves make it present, because wrinkling also occurs with podocyte injury in FSGS.",
+        "As opposed to necrosis from infarction (Glomerular infarction) and to empty capillary loops (Bloodless glomerulus)."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of how pronounced the ischaemic change is. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight degree: reported as mild, slight, minor, subtle or very mild.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "severe",
+              "definition": "Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "chronicity",
+          "definition": "Whether the ischaemic change looks recent or long-standing.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "acute",
+              "definition": "Recent ischaemic change without chronic features; it can include wrinkling of basement membranes.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "chronic",
+              "definition": "Long-standing ischaemic change, typically with Bowman's capsule thickening, periglomerular fibrosis and wrinkled basement membranes.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "ischaemic changes",
+          "implies": []
+        },
+        {
+          "name": "ischaemic",
+          "implies": []
+        },
+        {
+          "name": "ischaemic change",
+          "implies": []
+        },
+        {
+          "name": "ischaemia",
+          "implies": []
+        },
+        {
+          "name": "ischaemic glomerulus",
+          "implies": []
+        },
+        {
+          "name": "glomerular ischaemia",
+          "implies": []
+        },
+        {
+          "name": "ischemic changes",
+          "implies": []
+        },
+        {
+          "name": "ischemic",
+          "implies": []
+        },
+        {
+          "name": "ischemic type changes",
+          "implies": []
+        },
+        {
+          "name": "glomerular capillary tufts ischaemic change",
+          "implies": []
+        },
+        {
+          "name": "ischaemic appearance",
+          "implies": []
+        },
+        {
+          "name": "ischaemic areas",
+          "implies": []
+        },
+        {
+          "name": "ischaemic glomeruli",
+          "implies": []
+        },
+        {
+          "name": "ischaemic related changes",
+          "implies": []
+        },
+        {
+          "name": "ischaemic type changes",
+          "implies": []
+        },
+        {
+          "name": "ischemic capillary walls in appearance",
+          "implies": []
+        },
+        {
+          "name": "limited ischemic change",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular karyorrhexis",
+      "definition": "Apoptotic, pyknotic and fragmented nuclei (nuclear debris) in the glomerulus.",
+      "coding_notes": [
+        "As opposed to fragments of red blood cells (Fragmented red blood cells)."
+      ],
+      "attributes": [
+        {
+          "name": "amount",
+          "definition": "How much nuclear debris is seen, as judged subjectively by the pathologist. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "few",
+              "definition": "A few fragments.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "More than a few fragments but not numerous.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "numerous",
+              "definition": "Many fragments; abundant nuclear debris.",
+              "comes_from": "pretrained"
+            }
+          ]
+        }
+      ],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "karyorrhexis",
+          "implies": []
+        },
+        {
+          "name": "karyrrhexis",
+          "implies": []
+        },
+        {
+          "name": "karyorrhectic debris",
+          "implies": []
+        },
+        {
+          "name": "karyorhectic debris",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerular leukocyte infiltration",
+      "definition": "Leukocytes (neutrophils, monocytes or macrophages, lymphocytes, or inflammatory cells of unstated type) seen or counted in a glomerulus, in any compartment, whether or not an increase in their number is stated.",
+      "coding_notes": [
+        "Present when inside the tuft, internal to the glomerular basement membrane (Intraglomerular leukocyte infiltration, with Glomerulitis (endocapillary hypercellularity) when they, with or without enlarged endothelium, occlude capillaries, and Glomerular foam cells when they are lipid-filled).",
+        "Present when in Bowman's space outside the tuft, as part of Extracapillary hypercellularity.",
+        "It is the general lesion over these sites.",
+        "As opposed to nuclear debris (Glomerular karyorrhexis) and to an increase in cell number reported without saying that the cells are leukocytes (Glomerular hypercellularity, and the lesions under it).",
+        "Extracapillary hypercellularity and Crescent usually contain both epithelial cells and inflammatory cells."
+      ],
+      "attributes": [
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the leukocyte infiltration involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "Candice review 2026-11-26 (L1); copied from Intraglomerular leukocyte infiltration"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "Candice review 2026-11-26 (L1); copied from Intraglomerular leukocyte infiltration"
+            }
+          ]
+        }
+      ],
+      "family": null,
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Glomerular thrombus",
+      "definition": "An aggregate of coagulated blood, fibrin and/or platelets in a glomerular capillary or hilar vessel lumen. Platelets seen in a lumen are an aggregate, and an aggregate of platelets is essentially a thrombus.",
+      "coding_notes": [
+        "Used when the report calls it a thrombus, thrombosis or aggregate.",
+        "Fibrin reported as material without being called a thrombus is Glomerular fibrin.",
+        "Fibrin with disruption of the tuft is Glomerular fibrinoid necrosis.",
+        "Red cells packed without clot are Glomerular congestion or Red blood cell sludging."
+      ],
+      "attributes": [
+        {
+          "name": "composition",
+          "definition": "The main material of the thrombus.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "fibrin",
+              "definition": "Fibrin thrombus (KBC Fibrin thrombus (-i)); fibrin in a lumen that the report does not call a thrombus is Glomerular fibrin with location capillary lumen.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "platelet",
+              "definition": "Platelet thrombus or platelet aggregate.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "fibrin and platelets",
+              "definition": "Mixed thrombus of fibrin and platelets.",
+              "comes_from": "RPS-029"
+            }
+          ]
+        },
+        {
+          "name": "location",
+          "definition": "The vessel segment in which the thrombus lies.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "capillary loops",
+              "definition": "Peripheral glomerular capillary loops.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "hilum",
+              "definition": "Hilar capillaries or the vascular pole of the glomerulus.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "arteriole",
+              "definition": "The arteriole at the glomerulus (afferent and efferent arterioles cannot be told apart on histology).",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Capillary luminal narrowing or occlusion"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "thrombi",
+          "implies": []
+        },
+        {
+          "name": "thrombus",
+          "implies": []
+        },
+        {
+          "name": "thrombosis",
+          "implies": []
+        },
+        {
+          "name": "platelet aggregate",
+          "implies": [
+            {
+              "attribute": "composition",
+              "value": "platelet"
+            }
+          ]
+        },
+        {
+          "name": "platelets",
+          "implies": [
+            {
+              "attribute": "composition",
+              "value": "platelet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Glomerulitis (endocapillary hypercellularity)",
+      "definition": "An increased number of cells within glomerular capillary lumens that narrows or occludes them; in Banff terms, occlusion by leukocytes and/or enlarged endothelial cells. Glomerulitis (the Banff g lesion, used in transplant biopsies) and endocapillary hypercellularity (used in native biopsies) are two names for this one lesion.",
+      "coding_notes": [
+        "Coded here when the report says glomerulitis, endocapillary hypercellularity or endocapillary proliferation, gives a Banff g score, or names leukocytes, enlarged (swollen) endothelium or unspecified cells as narrowing or closing the capillary lumen.",
+        "Enlarged endothelium alone that closes a loop is coded here; leave infiltrating cell type unset unless a cell type is named.",
+        "Narrowing or closure with no cause named is Capillary luminal narrowing or occlusion; closure put down to another cause (thrombus, collapse, scar, matrix, wall thickening) goes to that lesion.",
+        "Absent when denied by either name, when the Banff g score is g0, or when the loops are stated open or patent.",
+        "An increase whose compartment is not given is Glomerular hypercellularity; cells outside the tuft are Extracapillary hypercellularity; a scar described as cellular is Segmental glomerulosclerosis, FSGS variant cellular."
+      ],
+      "attributes": [
+        {
+          "name": "Banff g score",
+          "definition": "The Banff glomerulitis score, set by the share of non-globally-sclerosed glomeruli that show segmental or global glomerulitis.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "g0",
+              "definition": "No glomerulitis.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "g1",
+              "definition": "Segmental or global glomerulitis in less than 25% of glomeruli; also 'mild glomerulitis'.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "g2",
+              "definition": "Segmental or global glomerulitis in 25 to 75% of glomeruli; also 'moderate glomerulitis'.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "g3",
+              "definition": "Segmental or global glomerulitis in more than 75% of glomeruli; also 'severe' or 'marked glomerulitis'.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the glomerulitis (endocapillary hypercellularity) involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "capillary luminal occlusion",
+          "definition": "How far the capillary lumen is closed by the leukocytes, enlarged endothelium or other cells. A bare 'occlusion' or 'occluded', with no degree word, is complete occlusion.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "partial (narrowing)",
+              "definition": "The capillary lumen is narrowed but clearly still open.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "near-occlusion",
+              "definition": "The capillary lumen is almost closed, with only a slit left.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "complete occlusion",
+              "definition": "The capillary lumen is fully closed.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "infiltrating cell type",
+          "definition": "The kind of leukocyte that the report names as occluding the capillaries.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "monocytes/macrophages",
+              "definition": "Monocyte-lineage cells, written as monocytoid cells, monocytes or macrophages.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "mononuclear cells, not further specified",
+              "definition": "Mononuclear leukocytes without a stated lineage.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "neutrophils",
+              "definition": "Polymorphonuclear leukocytes.",
+              "comes_from": "Banff g (polymorphonuclear leukocytes count)"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular hypercellularity"
+        },
+        {
+          "parent": "Capillary luminal narrowing or occlusion"
+        },
+        {
+          "parent": "Intraglomerular leukocyte infiltration"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "glomerulitis",
+          "implies": []
+        },
+        {
+          "name": "g",
+          "implies": []
+        },
+        {
+          "name": "endocapillary proliferation / glomerulitis",
+          "implies": []
+        },
+        {
+          "name": "endocapillary occlusion by cells",
+          "implies": []
+        },
+        {
+          "name": "endocapillary occlusion by swollen endothelium and cells",
+          "implies": []
+        },
+        {
+          "name": "capillary loop closure by cells",
+          "implies": []
+        },
+        {
+          "name": "loop occluded by endothelial and monocytoid cells",
+          "implies": [
+            {
+              "attribute": "infiltrating cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "occlusion by endothelial and monocytoid cells",
+          "implies": [
+            {
+              "attribute": "infiltrating cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "occlusion of capillary loops by monocytoid and swollen endothelial cells",
+          "implies": [
+            {
+              "attribute": "infiltrating cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "occlusion by endocapillary cells",
+          "implies": []
+        },
+        {
+          "name": "occlusion by monocytoid cells",
+          "implies": [
+            {
+              "attribute": "infiltrating cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "luminal occlusion by cells",
+          "implies": []
+        },
+        {
+          "name": "endocapillary closure by inflammatory cells",
+          "implies": []
+        },
+        {
+          "name": "inflammatory cells occluding a loop",
+          "implies": []
+        },
+        {
+          "name": "capillary loop occlusion associated with mononuclear cells",
+          "implies": [
+            {
+              "attribute": "infiltrating cell type",
+              "value": "mononuclear cells, not further specified"
+            }
+          ]
+        },
+        {
+          "name": "endocapillary occlusion by swollen endothelium",
+          "implies": [
+            {
+              "attribute": "capillary luminal occlusion",
+              "value": "complete occlusion"
+            }
+          ]
+        },
+        {
+          "name": "endocapillary closure by swollen endothelium",
+          "implies": [
+            {
+              "attribute": "capillary luminal occlusion",
+              "value": "complete occlusion"
+            }
+          ]
+        },
+        {
+          "name": "swollen endothelial cells occluding a loop",
+          "implies": [
+            {
+              "attribute": "capillary luminal occlusion",
+              "value": "complete occlusion"
+            }
+          ]
+        },
+        {
+          "name": "occlusion by swollen endothelial cells",
+          "implies": [
+            {
+              "attribute": "capillary luminal occlusion",
+              "value": "complete occlusion"
+            }
+          ]
+        },
+        {
+          "name": "mild glomerulitis",
+          "implies": [
+            {
+              "attribute": "Banff g score",
+              "value": "g1"
+            }
+          ]
+        },
+        {
+          "name": "endocapillary hypercellularity",
+          "implies": []
+        },
+        {
+          "name": "endocapillar hypercellularity",
+          "implies": []
+        },
+        {
+          "name": "endocapillary proliferation",
+          "implies": []
+        },
+        {
+          "name": "increased cells / endocapillary hypercellularity",
+          "implies": []
+        },
+        {
+          "name": "exudative endocapillary hypercellularity",
+          "implies": []
+        },
+        {
+          "name": "exudative glomerular lesion",
+          "implies": []
+        },
+        {
+          "name": "endocapillary lesions",
+          "implies": []
+        },
+        {
+          "name": "increase in intracapillary cells",
+          "implies": []
+        },
+        {
+          "name": "increased cell in capillary loops",
+          "implies": []
+        },
+        {
+          "name": "excess endocapillary cells",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerulomegaly",
+      "definition": "Enlargement of the whole glomerulus, including the tuft, whatever the cause; glomerular diameter frequently more than 50% of a high-power (×40) field (RPS).",
+      "coding_notes": [
+        "As opposed to Bowman's space dilatation around a tuft that is not enlarged."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "How much larger than normal the glomerulus is, as the report grades it. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight enlargement, only just beyond normal size.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Clear enlargement, between slight and marked.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "marked",
+              "definition": "Great enlargement, far beyond normal size.",
+              "comes_from": "pretrained"
+            }
+          ]
+        }
+      ],
+      "family": "Miscellaneous lesions and key normal structures",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "enlarged glomeruli",
+          "implies": []
+        },
+        {
+          "name": "glomerular enlargement",
+          "implies": []
+        },
+        {
+          "name": "glomerulomegaly",
+          "implies": []
+        },
+        {
+          "name": "glomerular hypertrophy",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Glomerulosclerosis",
+      "definition": "Increased extracellular collagenous matrix (scar) in the glomerular tuft.",
+      "coding_notes": [
+        "Segmental, global (the reports' 'obsolete' glomerulus) and nodular glomerulosclerosis are its three kinds.",
+        "As opposed to matrix increase confined to the mesangium that is not nodular (Mesangial matrix expansion).",
+        "As opposed to collapse without added matrix (Glomerular capillary collapse).",
+        "As opposed to a solid-looking tuft not stated to be sclerosed (Tuft consolidation (solidification)).",
+        "As opposed to hyaline (Glomerular hyalinosis).",
+        "As opposed to coagulative necrosis (Glomerular infarction).",
+        "As opposed to fibrosis outside the tuft (Periglomerular fibrosis, Bowman's capsule thickening, Fibrous crescent).",
+        "Glomerular scar, scarring or sclerosis without stated extent is Glomerulosclerosis. A scar involving part of the tuft, or a lesion called FSGS, is Segmental glomerulosclerosis. A scar involving the whole tuft is Global glomerulosclerosis."
+      ],
+      "attributes": [],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "sclerosis",
+          "implies": []
+        },
+        {
+          "name": "sclerosed",
+          "implies": []
+        },
+        {
+          "name": "scars",
+          "implies": []
+        },
+        {
+          "name": "scar",
+          "implies": []
+        },
+        {
+          "name": "scarring",
+          "implies": []
+        },
+        {
+          "name": "glomerulosclerosis",
+          "implies": []
+        },
+        {
+          "name": "sclerosing lesions",
+          "implies": []
+        },
+        {
+          "name": "sclerosed glomeruli",
+          "implies": []
+        },
+        {
+          "name": "areas of sclerosis",
+          "implies": []
+        },
+        {
+          "name": "glomerular scarring",
+          "implies": []
+        },
+        {
+          "name": "scarred",
+          "implies": []
+        },
+        {
+          "name": "sclerosed glomeruli (sclerosis)",
+          "implies": []
+        },
+        {
+          "name": "sclerosed glomerulus",
+          "implies": []
+        },
+        {
+          "name": "sclerosis/scars",
+          "implies": []
+        },
+        {
+          "name": "cirrhosis",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Immature glomerulus",
+      "definition": "A small glomerulus with the look of normal glomerulogenesis (cuboidal visceral epithelial cells, cellular mesangium), i.e. a foetal-type glomerulus.",
+      "coding_notes": [
+        "Small because it never matured, as opposed to a glomerulus that has shrunk (Glomerular capillary collapse)."
+      ],
+      "attributes": [],
+      "family": "Miscellaneous lesions and key normal structures",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "foetal type appearance",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Intraglomerular leukocyte infiltration",
+      "definition": "Leukocytes inside the glomerular tuft, internal to the GBM, in capillary lumens or mesangium.",
+      "coding_notes": [
+        "Used when reported as cells seen or counted.",
+        "Code Glomerulitis (endocapillary hypercellularity) when the report attributes narrowing or closure to leukocytes. If it describes leukocytes and narrowing together without attributing the narrowing to them, code each stated finding. If it explicitly denies glomerulitis, code Glomerulitis (endocapillary hypercellularity) absent. A denial of endothelial enlargement applies to Endotheliosis.",
+        "A statement that the cells leave the lumen open is capillary luminal occlusion: none on this lesion.",
+        "Leukocytes in Bowman's space are part of Extracapillary hypercellularity.",
+        "Lipid-filled foamy macrophages are Glomerular foam cells."
+      ],
+      "attributes": [
+        {
+          "name": "cell type",
+          "definition": "The kind of leukocyte, by morphology or immunostain.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mononuclear cells, not further specified",
+              "definition": "Mononuclear leukocytes without a stated lineage.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "monocytes/macrophages",
+              "definition": "Monocyte-lineage cells: monocytoid cells, monocytes, macrophages, CD68-positive cells.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "T lymphocytes",
+              "definition": "T cells, CD3-positive.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "B lymphocytes",
+              "definition": "B cells, CD20-positive.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "NK cells",
+              "definition": "Natural killer cells, CD56- or NKp46-positive.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "neutrophils",
+              "definition": "Polymorphonuclear neutrophils.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "amount",
+          "definition": "The pathologist's subjective estimate of how many leukocytes there are. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "few",
+              "definition": "Occasional, scattered, scant or a few cells.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Moderate numbers of cells.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "many",
+              "definition": "Many, frequent or numerous cells.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "count per glomerulus",
+          "definition": "The number of cells of the stated type in one glomerular cross-section: the upper number of a range or of \"up to N\", N-1 for \"fewer than N\", and N+1 for \"more than N\".",
+          "type": "numeric",
+          "unit": "cells per glomerular cross-section",
+          "values": []
+        },
+        {
+          "name": "location",
+          "definition": "The compartment of the tuft in which the leukocytes lie.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "capillary lumens",
+              "definition": "Within the lumens of glomerular capillary loops.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "mesangium",
+              "definition": "Within the mesangium.",
+              "comes_from": "RPS-031 (not limited to glomerular capillaries)"
+            },
+            {
+              "value": "capillary microaneurysm",
+              "definition": "Within the lumen of a capillary microaneurysm.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "capillary luminal occlusion",
+          "definition": "How far the capillary lumen is closed by the leukocytes. A bare 'occlusion' or 'occluded', with no degree word, is complete occlusion.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "none",
+              "definition": "The capillary lumen stays open and is not narrowed.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "partial (narrowing)",
+              "definition": "The capillary lumen is narrowed but clearly still open.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "near-occlusion",
+              "definition": "The capillary lumen is almost closed, with only a slit left.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "complete occlusion",
+              "definition": "The capillary lumen is fully closed.",
+              "comes_from": "pretrained"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the leukocyte infiltration involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "pretrained (task definition of segmental and global; cf. RPS-010, RPS-012)"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular leukocyte infiltration"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "monocytoid cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "monocytoid cells in capillary loops",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "inflammatory cells",
+          "implies": []
+        },
+        {
+          "name": "inflammatory cells in capillary loops",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "inflammatory cells in capillary loop",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "intracapillary inflammatory cells",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "loops contain inflammatory cells",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "mononuclear cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "mononuclear cells, not further specified"
+            }
+          ]
+        },
+        {
+          "name": "mononuclear cells in capillary loops",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "mononuclear cells, not further specified"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "mononuclear cells in capillary lumens",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "mononuclear cells, not further specified"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "intraluminal mononuclear cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "mononuclear cells, not further specified"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "mononuclear cell infiltration",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "mononuclear cells, not further specified"
+            }
+          ]
+        },
+        {
+          "name": "cells in capillary lumens",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "cells within capillary loops",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "cells in capillary loops",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "cell in capillary loops",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "cells",
+          "implies": []
+        },
+        {
+          "name": "luminal cells",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "intraluminal cells",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "intracapillary cells",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "endocapillary cells",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "cd68-positive cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "cd68 positive cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "cd68+ve cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "increase in cd68-positive cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "macrophages",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "cd3-positive cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "T lymphocytes"
+            }
+          ]
+        },
+        {
+          "name": "t cells",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "T lymphocytes"
+            }
+          ]
+        },
+        {
+          "name": "neutrophils",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "neutrophils"
+            }
+          ]
+        },
+        {
+          "name": "endocapillary neutrophils",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "neutrophils"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "increase in intraluminal monocytes",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "increase in monocytes",
+          "implies": [
+            {
+              "attribute": "cell type",
+              "value": "monocytes/macrophages"
+            }
+          ]
+        },
+        {
+          "name": "free floating cells",
+          "implies": [
+            {
+              "attribute": "capillary luminal occlusion",
+              "value": "none"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "free-floating cells",
+          "implies": [
+            {
+              "attribute": "capillary luminal occlusion",
+              "value": "none"
+            },
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        },
+        {
+          "name": "larger cell",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "capillary lumens"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ischaemic-type capillary collapse (deflation)",
+      "definition": "Collapse, deflation or shrinkage of the capillary tuft without visceral epithelial cell hyperplasia (RPS-003).",
+      "coding_notes": [],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of how pronounced the collapse or shrinkage of the tuft is. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight degree: reported as mild, slight, minor, subtle or very mild.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Intermediate degree, between mild and severe; also the target of 'mild to moderate'.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "severe",
+              "definition": "Pronounced degree: reported as severe, marked, prominent or 'very'; also the target of 'moderate to marked'.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular capillary collapse"
+        },
+        {
+          "parent": "Glomerular ischaemic change"
+        },
+        {
+          "parent": "Glomerular capillary wall wrinkling"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "ischaemic type capillary collapse",
+          "implies": []
+        },
+        {
+          "name": "ischaemic-type capillary collapse",
+          "implies": []
+        },
+        {
+          "name": "ischaemic-type capillary collapse (deflation)",
+          "implies": []
+        },
+        {
+          "name": "deflation",
+          "implies": []
+        },
+        {
+          "name": "capillary deflation",
+          "implies": []
+        },
+        {
+          "name": "tuft deflation",
+          "implies": []
+        },
+        {
+          "name": "ischaemic tuft collapse",
+          "implies": []
+        },
+        {
+          "name": "tuft shrinkage",
+          "implies": []
+        },
+        {
+          "name": "shrinkage",
+          "implies": []
+        },
+        {
+          "name": "shrunken tufts",
+          "implies": []
+        },
+        {
+          "name": "glomerular capillary tufts shrunken",
+          "implies": []
+        },
+        {
+          "name": "shrinkage of basement membranes",
+          "implies": []
+        },
+        {
+          "name": "shrinkage of the tufts",
+          "implies": []
+        },
+        {
+          "name": "shrunken capillary tuft",
+          "implies": []
+        },
+        {
+          "name": "shrunken glomerular capillary tufts",
+          "implies": []
+        },
+        {
+          "name": "shrunken glomerular tufts",
+          "implies": []
+        },
+        {
+          "name": "tuft collapse/deflation",
+          "implies": []
+        },
+        {
+          "name": "shrunken glomeruli",
+          "implies": []
+        },
+        {
+          "name": "shrunken glomerulus",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Membranous glomerulopathy pattern",
+      "definition": "The combined capillary wall picture of membranous glomerulopathy (thickened walls with spikes or holes from subepithelial deposits).",
+      "coding_notes": [
+        "Used when reported as a whole pattern rather than as its single lesions, which are coded on their own when a report names them (GBM spikes, GBM lucencies, Thickened glomerular capillary wall)."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "membranous features",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Mesangial abnormality",
+      "definition": "Any change of the mesangium. Its kinds are Mesangial matrix expansion, Mesangial expansion other than matrix, Mesangial hypercellularity and Mesangiolysis.",
+      "coding_notes": [
+        "Coded on its own only when the report describes a mesangial change without saying which kind (see the rule for 'mesangial increase' or 'mesangial expansion').",
+        "Absent when the mesangium is stated normal.",
+        "Unidentified material widening the mesangium is Mesangial expansion other than matrix; material the report identifies (hyaline, amyloid, fibrin, calcification) is coded as its own lesion.",
+        "'Mesangial increase' or 'mesangial expansion' with no cells or matrix named is coded as Mesangial matrix expansion when the report gives a Banff mm score or describes the mesangium on PAS or silver as matrix-like (PAS-positive, silver-positive); as Mesangial expansion other than matrix when the PAS or silver description is not matrix-like; otherwise as Mesangial abnormality.",
+        "A severity word grades the mesangial change here; it never gives a Banff mm score, which grades mesangial matrix only."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of the mesangial change. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "A slight increase (words such as slight, minor, minimal, very mild).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "An increase of intermediate degree.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "marked",
+              "definition": "A pronounced or severe increase.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "mesangial changes",
+          "implies": []
+        },
+        {
+          "name": "mesangial irregularities",
+          "implies": []
+        },
+        {
+          "name": "mesangium abnormality",
+          "implies": []
+        },
+        {
+          "name": "expanded mesangial areas",
+          "implies": []
+        },
+        {
+          "name": "mesangial increase",
+          "implies": []
+        },
+        {
+          "name": "mesangial expansion",
+          "implies": []
+        },
+        {
+          "name": "increase in mesangium",
+          "implies": []
+        },
+        {
+          "name": "increased mesangium",
+          "implies": []
+        },
+        {
+          "name": "increase in mesangial areas",
+          "implies": []
+        },
+        {
+          "name": "increase in mesangial",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Mesangial expansion other than matrix",
+      "definition": "Expansion of the mesangial areas by something other than matrix, such as deposits (immune complexes, fibrils, light chains) that need immunofluorescence or electron microscopy to identify; on light microscopy described as not matrix-like on PAS or silver.",
+      "coding_notes": [
+        "'Mesangial increase' or 'mesangial expansion' with no cells or matrix named is coded as Mesangial matrix expansion when the report gives a Banff mm score or describes the mesangium on PAS or silver as matrix-like (PAS-positive, silver-positive); as Mesangial expansion other than matrix when the PAS or silver description is not matrix-like; otherwise as Mesangial abnormality."
+      ],
+      "attributes": [],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Mesangial abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "mesangial expansion other than matrix",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Mesangial hypercellularity",
+      "definition": "An increased number of cells within mesangial areas (more than 3 nuclei in a mesangial area); in theory can be accompanied by increase in matrix or not, but often is (Mesangial matrix expansion).",
+      "coding_notes": [
+        "Leukocytes seen in capillary loops are Intraglomerular leukocyte infiltration; Glomerulitis (endocapillary hypercellularity) when the report names it or attributes narrowing or closure to cells.",
+        "As opposed to an increase whose compartment is not stated (Glomerular hypercellularity)."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of the increase in mesangial cells. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "A slight increase (words such as slight, minor, minimal).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "An increase of intermediate degree.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "marked",
+              "definition": "A pronounced increase.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the mesangial hypercellularity involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Mesangial abnormality"
+        },
+        {
+          "parent": "Glomerular hypercellularity"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "mesangial hypercellularity",
+          "implies": []
+        },
+        {
+          "name": "increase in mesangial cellularity",
+          "implies": []
+        },
+        {
+          "name": "increase in mesangial cells",
+          "implies": []
+        },
+        {
+          "name": "mesangial cellularity",
+          "implies": []
+        },
+        {
+          "name": "mesangial proliferation",
+          "implies": []
+        },
+        {
+          "name": "increase mesangial cellularity",
+          "implies": []
+        },
+        {
+          "name": "increased mesangial cellularity",
+          "implies": []
+        },
+        {
+          "name": "mesangial cellularity increase",
+          "implies": []
+        },
+        {
+          "name": "mesangial cellularity increased",
+          "implies": []
+        },
+        {
+          "name": "mesangial increase in cellularity",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Mesangial matrix expansion",
+      "definition": "An increase in the extracellular matrix of the mesangium that widens the mesangial areas, with or without more cells.",
+      "coding_notes": [
+        "What reports call mesangial sclerosis or mesangial scarring (with 'mesangial' or 'mesangium' directly in front) is coded here when the capillary lumens are open or not stated, and as Segmental glomerulosclerosis when they are closed. 'Scar', 'scarring' or 'sclerosis' on its own is never coded here; it is Glomerulosclerosis.",
+        "Rounded mesangial nodules of matrix are Nodular glomerulosclerosis.",
+        "As opposed to an increase in mesangial cells (Mesangial hypercellularity), to scar that obliterates the capillaries of a segment or of the whole tuft (Glomerulosclerosis), to hyaline (Glomerular hyalinosis), to loss of matrix (Mesangiolysis) and to mesangial widening by something other than matrix (Mesangial expansion other than matrix).",
+        "'Mesangial increase' or 'mesangial expansion' with no cells or matrix named is coded as Mesangial matrix expansion when the report gives a Banff mm score or describes the mesangium on PAS or silver as matrix-like (PAS-positive, silver-positive); as Mesangial expansion other than matrix when the PAS or silver description is not matrix-like; otherwise as Mesangial abnormality."
+      ],
+      "attributes": [
+        {
+          "name": "severity",
+          "definition": "The pathologist's subjective grade of the increase in mesangial matrix. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "A slight increase (words such as slight, minor, minimal, very mild).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "An increase of intermediate degree, the Banff mm threshold.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "marked",
+              "definition": "A pronounced or severe increase.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the matrix increase involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "Banff mm score",
+          "definition": "The Banff mesangial matrix score, set by the share of non-sclerotic glomeruli with at least moderate matrix increase.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mm0",
+              "definition": "No more than mild mesangial matrix increase in any glomerulus.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "mm1",
+              "definition": "At least moderate mesangial matrix increase in up to 25% of nonsclerotic glomeruli.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "mm2",
+              "definition": "At least moderate mesangial matrix increase in 26% to 50% of nonsclerotic glomeruli.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "mm3",
+              "definition": "At least moderate mesangial matrix increase in more than 50% of nonsclerotic glomeruli.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Mesangial abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "increase in mesangial matrix",
+          "implies": []
+        },
+        {
+          "name": "mesangial matrix increase",
+          "implies": []
+        },
+        {
+          "name": "increase in matrix",
+          "implies": []
+        },
+        {
+          "name": "mesangial matrix",
+          "implies": []
+        },
+        {
+          "name": "increase mesangial matrix",
+          "implies": []
+        },
+        {
+          "name": "mesangial matrix expansion",
+          "implies": []
+        },
+        {
+          "name": "mesangial matrix increased",
+          "implies": []
+        },
+        {
+          "name": "mesangial sclerosis",
+          "implies": []
+        },
+        {
+          "name": "bulky mesangial matrix",
+          "implies": []
+        },
+        {
+          "name": "expanded matrix",
+          "implies": []
+        },
+        {
+          "name": "increased matrix",
+          "implies": []
+        },
+        {
+          "name": "mesangial scarring",
+          "implies": []
+        },
+        {
+          "name": "mesangium sclerosed",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Mesangiolysis",
+      "definition": "Partial or complete dissolution of the mesangial matrix, seen as loss of PAS or silver staining, often with loosened or vacuolated mesangium.",
+      "coding_notes": [
+        "As opposed to an increase of matrix (Mesangial matrix expansion) and to the capillary ballooning it can lead to (Capillary microaneurysm, recorded on its own)."
+      ],
+      "attributes": [
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft the mesangiolysis involves.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft, from one capillary loop or mesangial area to less than the whole.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft, or nearly all of it.",
+              "comes_from": "pretrained (task definition of segmental and global; cf. RPS-010, RPS-012)"
+            }
+          ]
+        }
+      ],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Mesangial abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "mesangiolysis",
+          "implies": []
+        },
+        {
+          "name": "mesangial breakdown",
+          "implies": []
+        },
+        {
+          "name": "mesangial dissolution",
+          "implies": []
+        },
+        {
+          "name": "vacuolation/mesangiolysis",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Nodular glomerulosclerosis",
+      "definition": "Rounded nodules of matrix in the mesangial areas of the tuft (the nodular sclerosis of RPS-011). Unlike segmental and global glomerulosclerosis, the capillary lumen can be narrowed by matrix but is not closed.",
+      "coding_notes": [
+        "Also written as mesangial nodules."
+      ],
+      "attributes": [],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerulosclerosis"
+        },
+        {
+          "parent": "Mesangial matrix expansion"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "nodular glomerulosclerosis",
+          "implies": []
+        },
+        {
+          "name": "nodular sclerosis",
+          "implies": []
+        },
+        {
+          "name": "nodular glomerular sclerosis",
+          "implies": []
+        },
+        {
+          "name": "mesangial nodulosclerosis",
+          "implies": []
+        },
+        {
+          "name": "mesangial nodule formation",
+          "implies": []
+        },
+        {
+          "name": "mesangial nodules",
+          "implies": []
+        },
+        {
+          "name": "mesangial nodule",
+          "implies": []
+        },
+        {
+          "name": "nodular appearance",
+          "implies": []
+        },
+        {
+          "name": "nodular increase in mesangial matrix",
+          "implies": []
+        },
+        {
+          "name": "nodular increase in mesangium",
+          "implies": []
+        },
+        {
+          "name": "nodular mesangial increase",
+          "implies": []
+        },
+        {
+          "name": "nodular mesangial matrix increase",
+          "implies": []
+        },
+        {
+          "name": "nodule formation",
+          "implies": []
+        },
+        {
+          "name": "nodule",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Parietal epithelial cell atypia",
+      "definition": "Atypia of the parietal epithelial cells lining Bowman's capsule: abnormal nuclear or cytoplasmic appearance, such as viral cytopathic change, apart from any change in their number or size.",
+      "coding_notes": [],
+      "attributes": [],
+      "family": null,
+      "parents": [
+        {
+          "parent": "Glomerular cell atypia"
+        },
+        {
+          "parent": "Bowman's capsule abnormality"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Periglomerular fibrosis",
+      "definition": "Fibrosis in the interstitium surrounding Bowman's capsule, outside the tuft and the capsule itself.",
+      "coding_notes": [
+        "As opposed to thickening of the capsule wall (Bowman's capsule thickening), to a Fibrous crescent inside the capsule and to scar of the tuft (Glomerulosclerosis)."
+      ],
+      "attributes": [],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular ischaemic change"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "periglomerular fibrosis",
+          "implies": []
+        },
+        {
+          "name": "peri-glomerular fibrosis",
+          "implies": []
+        },
+        {
+          "name": "peri-glomerular scarring",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Prominent parietal epithelium",
+      "definition": "A single layer of parietal epithelial cells lining Bowman's capsule that is more prominent than it should be, usually because the epithelium is cuboidal rather than flat.",
+      "coding_notes": [
+        "Coded here when there are not the three or more layers of cells of a crescent or pseudocrescent."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Bowman's capsule abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "prominent parietal epithelium",
+          "implies": []
+        },
+        {
+          "name": "parietal epithelial change",
+          "implies": []
+        },
+        {
+          "name": "epithelialisation of bowman's space",
+          "implies": []
+        },
+        {
+          "name": "epithelialisation of bowman space",
+          "implies": []
+        },
+        {
+          "name": "prominent epithelium",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Pseudocrescent",
+      "definition": "Crowded hyperplastic visceral epithelial cells (podocytes), typically plump and vacuolated, that fill the urinary space and mimic a crescent but lack inflammatory cells and fibrin, usually with Bowman's capsule intact.",
+      "coding_notes": [
+        "It is the one coding of visceral epithelial cell hyperplasia filling Bowman's space.",
+        "Hyperplastic podocytes still on the tuft surface are Visceral epithelial cell hyperplasia.",
+        "Their vacuoles may be recorded as Visceral epithelial cell vacuolation."
+      ],
+      "attributes": [],
+      "family": "Necrotizing and crescentic lesions",
+      "parents": [
+        {
+          "parent": "Visceral epithelial cell hyperplasia"
+        },
+        {
+          "parent": "Extracapillary hypercellularity"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "pseudocrescent",
+          "implies": []
+        },
+        {
+          "name": "pseudocrescents",
+          "implies": []
+        },
+        {
+          "name": "pseudocellular crescent",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Red blood cell sludging",
+      "definition": "Red blood cells packed into a homogeneous mass in glomerular capillary lumens with loss of their individual outlines.",
+      "coding_notes": [
+        "A step beyond Glomerular congestion, where the cells are intact and distinct.",
+        "Not a Glomerular thrombus."
+      ],
+      "attributes": [],
+      "family": "Mesangial and endocapillary lesions",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "sludging of red blood cells",
+          "implies": []
+        },
+        {
+          "name": "loss of definition of red blood cells",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Segmental glomerulosclerosis",
+      "definition": "Increased extracellular collagenous matrix (scar) in part of the glomerular tuft, less than 100% (RPS-012), that obliterates capillary lumens.",
+      "coding_notes": [
+        "Glomerular scar, scarring or sclerosis without stated extent is Glomerulosclerosis. A scar involving part of the tuft, or a lesion called FSGS, is Segmental glomerulosclerosis. A scar involving the whole tuft is Global glomerulosclerosis."
+      ],
+      "attributes": [
+        {
+          "name": "size",
+          "definition": "The pathologist's subjective size of a sclerosed area within the tuft.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "small",
+              "definition": "A small or very small sclerosed area.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "large",
+              "definition": "A large sclerosed area, still less than the whole tuft.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "FSGS variant",
+          "definition": "Which FSGS variant the segmental scar is. The variants are mutually exclusive: a segmental scar is one of them. The collapsing variant is the lesion Capillary collapse with epithelial cell hyperplasia, a kind of both Glomerular capillary collapse and Segmental glomerulosclerosis.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "not otherwise specified",
+              "definition": "Ordinary acellular collagenous scar with no distinguishing feature (KBC FSGS, NOS).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "perihilar",
+              "definition": "At or next to the vascular pole (hilum) of the glomerulus.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "tip",
+              "definition": "At the tubular pole, next to the origin of the proximal tubule.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "cellular",
+              "definition": "Sclerosing segment that is hypercellular, with endocapillary cells and often foam cells or karyorrhexis (KBC FSGS, cellular variant).",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerulosclerosis"
+        },
+        {
+          "parent": "Capillary luminal narrowing or occlusion"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "segmental glomerulosclerosis",
+          "implies": []
+        },
+        {
+          "name": "segmental sclerosis",
+          "implies": []
+        },
+        {
+          "name": "fsgs",
+          "implies": []
+        },
+        {
+          "name": "segmental scar",
+          "implies": []
+        },
+        {
+          "name": "fsgs lesion",
+          "implies": []
+        },
+        {
+          "name": "segmental scars",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Thickened glomerular capillary wall",
+      "definition": "Increased width of the glomerular capillary wall on light microscopy from any cause.",
+      "coding_notes": [
+        "Used when the report does not say which layer is widened.",
+        "Wrinkling of the wall is another cause and is coded as Glomerular capillary wall wrinkling.",
+        "Thickening of Bowman's capsule is a change of a different structure.",
+        "Double contours and wire loops are coded as their own lesions; thickening is coded only when the report says the wall is thickened."
+      ],
+      "attributes": [
+        {
+          "name": "extent within a glomerulus",
+          "definition": "How much of one glomerular tuft shows capillary wall thickening.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "segmental",
+              "definition": "Part of the tuft (fewer than all capillary loops or segments) shows capillary wall thickening.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "global",
+              "definition": "The whole tuft shows capillary wall thickening.",
+              "comes_from": "observed"
+            }
+          ]
+        },
+        {
+          "name": "severity",
+          "definition": "Subjective grade of how pronounced the capillary wall thickening is. The words some, limited and conspicuous give no grade.",
+          "type": "ordinal",
+          "unit": null,
+          "values": [
+            {
+              "value": "mild",
+              "definition": "Slight, minor or subtle capillary wall thickening.",
+              "comes_from": "observed"
+            },
+            {
+              "value": "moderate",
+              "definition": "Clearly developed capillary wall thickening, between mild and marked.",
+              "comes_from": "pretrained"
+            },
+            {
+              "value": "marked",
+              "definition": "Prominent or severe capillary wall thickening.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "capillary wall thickening",
+          "implies": []
+        },
+        {
+          "name": "increase in capillary wall thickness",
+          "implies": []
+        },
+        {
+          "name": "thickened capillary walls",
+          "implies": []
+        },
+        {
+          "name": "thickening of capillary walls",
+          "implies": []
+        },
+        {
+          "name": "capillary walls thickened",
+          "implies": []
+        },
+        {
+          "name": "thickened capillary loops",
+          "implies": []
+        },
+        {
+          "name": "thickening of basement membranes",
+          "implies": []
+        },
+        {
+          "name": "gbm thickened",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Tuft consolidation (solidification)",
+      "definition": "A glomerular tuft or segment that looks solid (consolidated, solidified) with loss of open capillary lumens but is not stated to be sclerosed.",
+      "coding_notes": [
+        "Which the reports count apart from segmentally and globally sclerosed glomeruli (Glomerulosclerosis).",
+        "The cause, when a report gives one, is coded as its own lesion (Glomerulitis (endocapillary hypercellularity), Glomerular capillary collapse)."
+      ],
+      "attributes": [],
+      "family": "Tuft sclerosis and collapse",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "solidified",
+          "implies": []
+        },
+        {
+          "name": "consolidated",
+          "implies": []
+        },
+        {
+          "name": "consolidation",
+          "implies": []
+        },
+        {
+          "name": "solidified appearance",
+          "implies": []
+        },
+        {
+          "name": "tuft consolidation",
+          "implies": []
+        },
+        {
+          "name": "tuft solidification",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Unclassified glomerular material",
+      "definition": "Acellular material in a glomerulus that is not normally there and that the report does not identify.",
+      "coding_notes": [
+        "As hyaline, fibrin, thrombus, congophilic deposit, matrix, crystals or calcium; those are coded as Glomerular hyalinosis, Glomerular fibrin, Glomerular thrombus, Congophilic (amyloid) deposits, Mesangial matrix expansion and Glomerular calcification.",
+        "Unidentified material in the mesangium is Mesangial expansion other than matrix; code Glomerular calcification only when calcium or calcification is stated."
+      ],
+      "attributes": [],
+      "family": "Miscellaneous lesions and key normal structures",
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "granular material",
+          "implies": []
+        },
+        {
+          "name": "material",
+          "implies": []
+        },
+        {
+          "name": "eosinophilic areas",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Visceral epithelial cell (podocyte) abnormality",
+      "definition": "Any abnormality of the visceral epithelial cells (podocytes) that cover the outer surface of the glomerular tuft: a change in their size or cytoplasmic contents on light microscopy. It is the general lesion used in a report to say that the podocytes are abnormal without naming a narrower lesion.",
+      "coding_notes": [
+        "As opposed to epithelial cells in Bowman's space of unstated kind (Extracapillary hypercellularity) and to changes of the basement membrane beneath the podocytes (Capillary wall abnormality)."
+      ],
+      "attributes": [],
+      "family": null,
+      "parents": [
+        {
+          "parent": "Glomerular abnormality"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Visceral epithelial cell (podocyte) atypia",
+      "definition": "Atypia of visceral epithelial cells (podocytes): abnormal nuclear or cytoplasmic appearance, such as viral cytopathic change, apart from any change in their number or size.",
+      "coding_notes": [],
+      "attributes": [],
+      "family": null,
+      "parents": [
+        {
+          "parent": "Glomerular cell atypia"
+        }
+      ],
+      "synonyms": []
+    },
+    {
+      "name": "Visceral epithelial cell capping",
+      "definition": "Visceral epithelial cells (podocytes) that are very visible because their nuclei are lined up next to each other like 'hobnails' (capping, hobnailing).",
+      "coding_notes": [],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Visceral epithelial cell (podocyte) abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "visceral epithelial cell capping",
+          "implies": []
+        },
+        {
+          "name": "visceral epithelial cell hobnailing",
+          "implies": []
+        },
+        {
+          "name": "capping",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Visceral epithelial cell hyperplasia",
+      "definition": "Increased number of visceral epithelial cells (podocytes) on the surface of the tuft, often crowded or multilayered and not continuous with the parietal epithelium.",
+      "coding_notes": [
+        "Used when reported as a change of the podocytes.",
+        "When the hyperplastic cells fill the urinary space and the report calls them a pseudocrescent the lesion is Pseudocrescent.",
+        "Cells in Bowman's space of unstated kind are Extracapillary hypercellularity.",
+        "Enlarged podocytes without a stated increase in number are Visceral epithelial cell hypertrophy."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Visceral epithelial cell (podocyte) abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "hyperplastic podocytes",
+          "implies": []
+        },
+        {
+          "name": "podocyte hyperplasia",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Visceral epithelial cell hypertrophy",
+      "definition": "Enlarged, prominent visceral epithelial cells (podocytes).",
+      "coding_notes": [
+        "Without a stated increase in their number (which is Visceral epithelial cell hyperplasia).",
+        "The capping over a sclerosed segment is Visceral epithelial cell capping."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Visceral epithelial cell (podocyte) abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "prominent podocytes",
+          "implies": []
+        },
+        {
+          "name": "podocyte prominence",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Visceral epithelial cell protein reabsorption droplets",
+      "definition": "Round eosinophilic, PAS-positive droplets in the cytoplasm of visceral epithelial cells (podocytes).",
+      "coding_notes": [
+        "As opposed to clear vacuoles (Visceral epithelial cell vacuolation) and to a hyaline drop on Bowman's capsule (Capsular hyaline drop)."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Visceral epithelial cell (podocyte) abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "podocyte droplets",
+          "implies": []
+        }
+      ]
+    },
+    {
+      "name": "Visceral epithelial cell vacuolation",
+      "definition": "Clear cytoplasmic vacuoles in visceral epithelial cells (podocytes), whether on the tuft or within a pseudocrescent.",
+      "coding_notes": [
+        "As opposed to Glomerular foam cells, which are lipid-filled cells inside the tuft, to vacuolated mesangium (Mesangiolysis) and to protein droplets in podocytes."
+      ],
+      "attributes": [
+        {
+          "name": "location",
+          "definition": "Where the affected visceral epithelial cells lie.",
+          "type": "nominal",
+          "unit": null,
+          "values": [
+            {
+              "value": "overlying a sclerosed segment",
+              "definition": "On the surface of a segmental scar or sclerosed segment (capping, RPS-020).",
+              "comes_from": "observed"
+            },
+            {
+              "value": "in Bowman's space",
+              "definition": "Lying in the urinary space, as the vacuolated cells of a Pseudocrescent or of extracapillary hypercellularity.",
+              "comes_from": "observed"
+            }
+          ]
+        }
+      ],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Visceral epithelial cell (podocyte) abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "vacuolated podocytes",
+          "implies": []
+        },
+        {
+          "name": "podocyte vacuolation",
+          "implies": []
+        },
+        {
+          "name": "vacuolated cells",
+          "implies": [
+            {
+              "attribute": "location",
+              "value": "in Bowman's space"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wire loop",
+      "definition": "Large subendothelial immune deposit that thickens a glomerular capillary loop enough to be visible by light microscopy.",
+      "coding_notes": [
+        "Coded here when the report says wire loop."
+      ],
+      "attributes": [],
+      "family": "GBM, Bowman’s capsule, epithelial cells",
+      "parents": [
+        {
+          "parent": "Capillary wall abnormality"
+        }
+      ],
+      "synonyms": [
+        {
+          "name": "wire loop lesions",
+          "implies": []
+        }
+      ]
+    }
+  ]
+}

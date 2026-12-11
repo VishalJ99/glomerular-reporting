@@ -1,0 +1,1 @@
+Extract all statements about the glomeruli from this light-microscopy text. Copy the words exactly (one or more spans), including any words that qualify them. Banff codes count as statements; the glomerular ones are g, cg and mm. Return JSON: {"findings": [{"id": "F1", "evidence": ["..."]}]}.

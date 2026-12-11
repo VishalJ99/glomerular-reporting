@@ -1,0 +1,168 @@
+{
+  "historical_payload_configs": {
+    "sol": {
+      "model": "openai/gpt-6.2-sol",
+      "layout": "single",
+      "max_tokens": 10240,
+      "est_tok_per_crop": {
+        "single": 250.0,
+        "grid2x2": 190.0
+      },
+      "limits": {
+        "max_payload_mb": 48.0,
+        "max_images": 500,
+        "max_parts": 1200,
+        "max_context_tok": 272000
+      },
+      "cache_bp": true,
+      "effort": "low"
+    },
+    "opus": {
+      "model": "anthropic/claude-opus-5.5",
+      "layout": "single",
+      "max_tokens": 10240,
+      "est_tok_per_crop": {
+        "single": 270.0,
+        "grid2x2": 270.0
+      },
+      "limits": {
+        "max_payload_mb": 29.5,
+        "max_images": 600,
+        "max_parts": 1200,
+        "max_context_tok": 900000
+      },
+      "cache_bp": true,
+      "effort": "medium"
+    },
+    "neon": {
+      "model": "google/gemini-4-neon",
+      "layout": "grid2x2",
+      "max_tokens": 12288,
+      "est_tok_per_crop": {
+        "single": 1100.0,
+        "grid2x2": 285.0
+      },
+      "limits": {
+        "max_payload_mb": 48.0,
+        "max_images": 300,
+        "max_parts": 1200,
+        "max_context_tok": 900000
+      }
+    },
+    "local": {
+      "model": "user-supplied-local-model",
+      "layout": "single",
+      "max_tokens": 10240,
+      "est_tok_per_crop": {
+        "single": 270.0,
+        "grid2x2": 270.0
+      },
+      "limits": {
+        "max_payload_mb": 1000000,
+        "max_images": 500,
+        "max_parts": 1200,
+        "max_context_tok": 131072
+      },
+      "cache_bp": false,
+      "temperature": 0.0,
+      "seed": 0,
+      "thinking": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    "gemma": {
+      "model": "cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit",
+      "layout": "grid2x2",
+      "max_tokens": 10240,
+      "est_tok_per_crop": {
+        "single": 270.0,
+        "grid2x2": 270.0
+      },
+      "limits": {
+        "max_payload_mb": 1000000,
+        "max_images": 500,
+        "max_parts": 1200,
+        "max_context_tok": 131072
+      },
+      "cache_bp": false,
+      "temperature": 0.0,
+      "seed": 0,
+      "thinking": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    "medgemma": {
+      "model": "google/medgemma-2-26B-A4B-it",
+      "layout": "grid3x3",
+      "max_tokens": 10240,
+      "est_tok_per_crop": {
+        "single": 270.0,
+        "grid2x2": 270.0
+      },
+      "limits": {
+        "max_payload_mb": 1000000,
+        "max_images": 500,
+        "max_parts": 1200,
+        "max_context_tok": 131072
+      },
+      "cache_bp": false,
+      "temperature": 0.0,
+      "seed": 0,
+      "thinking": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    "qwen": {
+      "model": "Qwen/Qwen3.5-35B-A3B-GPTQ-Int4",
+      "layout": "single",
+      "max_tokens": 10240,
+      "est_tok_per_crop": {
+        "single": 270.0,
+        "grid2x2": 270.0
+      },
+      "limits": {
+        "max_payload_mb": 1000000,
+        "max_images": 500,
+        "max_parts": 1200,
+        "max_context_tok": 131072
+      },
+      "cache_bp": false,
+      "temperature": 0.0,
+      "seed": 0,
+      "thinking": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    }
+  },
+  "paper_arms": {
+    "Opus 5.5": [
+      "opus_free_minimal",
+      "best_vlm_ont"
+    ],
+    "GPT-6.2-sol": [
+      "sol_low_free",
+      "sol_low_onto"
+    ],
+    "Gemma 4 26B": [
+      "g4_off_free_minimal",
+      "g4_off_onto"
+    ],
+    "MedGemma 2 26B": [
+      "mg2_off_free_minimal",
+      "mg2_off_onto"
+    ],
+    "Qwen 3.5 35B": [
+      "qwen35_off_free_minimal",
+      "qwen35_off_onto"
+    ]
+  },
+  "note": "Local capacity limits are portable runner defaults, not audited study engine token measurements; supply actual server limits. Frontier model IDs and payload constants are historical study snapshots, not current availability claims."
+}

@@ -1,0 +1,14 @@
+PER-722. Run from the released repository root. Inputs: checked-in frozen ontology,
+scientific mapping functions, generic/sanitized prompts and invented smoke fixture.
+Source hashes and retained/removed fields: mapping/PROVENANCE.json.
+Requires Python >=3.10 and jsonschema (no model credentials for these commands).
+
+python -m unittest discover -s mapping/tests -v
+python -c 'from mapping.probe_labels import selftest; selftest()'
+python -m mapping.pipeline mapping/examples/report.txt --replay mapping/examples/replay.json --output mapping/examples/result.local.json
+python -m mapping.matrix mapping/examples/targets.jsonl --output mapping/examples/matrix.local.json
+
+Compare synthetic label summary to mapping/examples/expected.json. Generated .local.json
+files are ignored. These commands test implementation and shape, not scientific accuracy.
+For full user-data inference see mapping/README.md: local backend, caller-provided model,
+and appropriately licensed historical reference files are additional inputs.

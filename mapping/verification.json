@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "ontology_prompt_render_equal": true,
+    "mapper_stored_prompt_equal": true,
+    "groups_stored_prompt_equal": true
+  },
+  "tests": "8 unittest cases passed, including original probe-label synthetic selftest",
+  "runtime": "Mac mini, Python 3.13 via uv with jsonschema",
+  "network": "No model calls or external writes; local adapter tested with mocked transport",
+  "cli": "pipeline replay and matrix conversion executed successfully on supplied invented fixture"
+}

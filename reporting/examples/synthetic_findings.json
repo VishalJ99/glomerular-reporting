@@ -1,0 +1,5 @@
+{
+  "findings": [
+    {"lesion": "Synthetic tuft change", "glomeruli_affected": "few", "attributes": ["severity: mild"]}
+  ]
+}

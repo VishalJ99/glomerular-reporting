@@ -1,0 +1,169 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "findings",
+    "unplaced"
+  ],
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "statement_ids",
+          "lesion",
+          "lesion_words",
+          "presence",
+          "attributes",
+          "why"
+        ],
+        "properties": {
+          "statement_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "lesion": {
+            "type": "string",
+            "enum": [
+              "Adhesion of the tuft to Bowman's capsule",
+              "Bloodless glomerulus",
+              "Bowman's capsule abnormality",
+              "Bowman's capsule thickening",
+              "Bowman's capsule wrinkling",
+              "Bowman's space dilatation",
+              "Capillary collapse with epithelial cell hyperplasia",
+              "Capillary lumen abnormality",
+              "Capillary luminal narrowing or occlusion",
+              "Capillary microaneurysm",
+              "Capillary wall abnormality",
+              "Capillary wall irregularity",
+              "Capsular hyaline drop",
+              "Cellular crescent",
+              "Congophilic (amyloid) deposits",
+              "Crescent",
+              "Displaced tubule within the glomerulus",
+              "Endothelial cell atypia",
+              "Endotheliosis (endothelial cell enlargement)",
+              "Entrapped red blood cells",
+              "Extracapillary hypercellularity",
+              "Fibrocellular crescent",
+              "Fibrous crescent",
+              "Fragmented red blood cells",
+              "GBM duplication (double contours)",
+              "GBM lucencies (holes)",
+              "GBM spikes",
+              "Global glomerulosclerosis",
+              "Glomerular abnormality",
+              "Glomerular calcification",
+              "Glomerular capillary collapse",
+              "Glomerular capillary wall wrinkling",
+              "Glomerular cell atypia",
+              "Glomerular congestion",
+              "Glomerular fibrin",
+              "Glomerular fibrinoid necrosis",
+              "Glomerular foam cells",
+              "Glomerular hyaline deposition",
+              "Glomerular hyalinosis",
+              "Glomerular hypercellularity",
+              "Glomerular infarction",
+              "Glomerular ischaemic change",
+              "Glomerular karyorrhexis",
+              "Glomerular leukocyte infiltration",
+              "Glomerular thrombus",
+              "Glomerulitis (endocapillary hypercellularity)",
+              "Glomerulomegaly",
+              "Glomerulosclerosis",
+              "Immature glomerulus",
+              "Intraglomerular leukocyte infiltration",
+              "Ischaemic-type capillary collapse (deflation)",
+              "Membranous glomerulopathy pattern",
+              "Mesangial abnormality",
+              "Mesangial expansion other than matrix",
+              "Mesangial hypercellularity",
+              "Mesangial matrix expansion",
+              "Mesangiolysis",
+              "Nodular glomerulosclerosis",
+              "Parietal epithelial cell atypia",
+              "Periglomerular fibrosis",
+              "Prominent parietal epithelium",
+              "Pseudocrescent",
+              "Red blood cell sludging",
+              "Segmental glomerulosclerosis",
+              "Thickened glomerular capillary wall",
+              "Tuft consolidation (solidification)",
+              "Unclassified glomerular material",
+              "Visceral epithelial cell (podocyte) abnormality",
+              "Visceral epithelial cell (podocyte) atypia",
+              "Visceral epithelial cell capping",
+              "Visceral epithelial cell hyperplasia",
+              "Visceral epithelial cell hypertrophy",
+              "Visceral epithelial cell protein reabsorption droplets",
+              "Visceral epithelial cell vacuolation",
+              "Wire loop"
+            ]
+          },
+          "lesion_words": {
+            "type": "string"
+          },
+          "presence": {
+            "type": "string",
+            "enum": [
+              "present",
+              "absent",
+              "not assessable"
+            ]
+          },
+          "attributes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "attribute",
+                "value"
+              ],
+              "properties": {
+                "attribute": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "why": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "unplaced": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "statement_id",
+          "words",
+          "why"
+        ],
+        "properties": {
+          "statement_id": {
+            "type": "string"
+          },
+          "words": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

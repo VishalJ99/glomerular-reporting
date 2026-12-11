@@ -1,0 +1,20 @@
+Glomerular reporting release candidate
+Source study: Benchmarking Foundation Models for Ontology-Guided Glomerular Reporting in Kidney Transplant Biopsies
+Private source tracking reference: PER-722
+Source manuscript revision checked: 67397bcaad9fb1e876ea3b87ecd125f426a705fd
+Study code references and hashes are included with each component. This repository starts with a new Git history.
+
+Setup: follow INSTALL.md for the component being run. Work from the repository root.
+1. Use the commands in README.md to replay the supplied synthetic report and construct labels.
+2. Follow splits/README.md for grouped allocation and the original clinical stratification procedure.
+3. Follow vision/README.md for detection or reviewed boxes, embedding extraction, and the stain-specific probe.
+4. Follow reporting/README.md to apply probe thresholds and produce a written paragraph.
+5. experiments/README.md documents the image baselines, ablations, fixed-statement mapper comparison, visual benchmarks, and report and recognition scores.
+
+Verification with private study records:
+- The released clinical split generator reproduced all 995 train/validation/test assignments and all 895 development fold assignments.
+- Applied to the 895 archived development group-target records, mapping.matrix.labels_for reproduced 895/895 glomerulus counts and 210,325/210,325 per-target label records. This checks deterministic conversion. Live clinician audit and re-extraction of patient reports were separate study activities.
+- Zero-shot score-to-writer projection reproduced all 100 archived input finding lists, using the 51 supported keys and the original 0.5 thresholds.
+- A fresh synthetic finding passed through the actual Qwen/Qwen3.5-4B writer, revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a, on Linux CPU. Prompt replay and projected-array unit tests also run offline.
+
+The clinical inputs, cohort membership and original model predictions require institutional access. This public-facing package contains synthetic fixtures only. Upstream checkpoint terms and the fitted verifier restriction are in weights/UPSTREAM.md.

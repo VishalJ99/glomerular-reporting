@@ -1,0 +1,12 @@
+{
+  "N": 4,
+  "label_columns": 235,
+  "global_sclerosis": {
+    "presence": "present",
+    "amount": [
+      "All",
+      "All"
+    ]
+  },
+  "inconsistent": 0
+}

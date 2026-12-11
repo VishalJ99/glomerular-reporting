@@ -1,0 +1,7 @@
+Ticket: PER-722
+Exact writer source revisions/digests: reporting/provenance.json
+Prompt/settings assets: reporting/prompts.py, reporting/presets.json
+Offline command and schema: reporting/README.md
+Synthetic checks: python -m pytest reporting/test_reporting.py
+GPU generation requires the pinned cached Qwen3.5-4B snapshot and explicit --generate.
+Historical probe projection parity is pending threshold-source audit; do not infer it from synthetic checks.

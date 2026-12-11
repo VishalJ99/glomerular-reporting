@@ -1,0 +1,31 @@
+{
+  "abmil_dropout": 0.25,
+  "abmil_heads": 1,
+  "abmil_hidden": 64,
+  "anchor_mode": "cumulative",
+  "cosine_lr": true,
+  "device": "cuda",
+  "eval_every": 5,
+  "lr": 0.01,
+  "max_epochs": 150,
+  "mode": "mil",
+  "pooling": "gated_abmil",
+  "readouts": [
+    {
+      "arrays": [
+        "uni2h__resize__cls.npy"
+      ],
+      "view": "resize"
+    }
+  ],
+  "seed": 42,
+  "stain_mode": "joint",
+  "wd_grid": [
+    0.005,
+    0.02,
+    0.1,
+    0.5,
+    2.0,
+    8.0
+  ]
+}

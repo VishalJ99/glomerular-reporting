@@ -1,0 +1,7 @@
+PER-722. Run from released repository root; requires Python and Pillow.
+python -m experiments.visual_benchmark.make_synthetic experiments/visual_benchmark/example.local
+python -m experiments.visual_benchmark.cli experiments/visual_benchmark/example.local/input.json --recipe sol --chunk-max-crops 4 --output experiments/visual_benchmark/example.local/plan.json
+python -m experiments.visual_benchmark.cli experiments/visual_benchmark/example.local/input.json --recipe gemma --arm ontology --keys experiments/visual_benchmark/example.local/keys.json --chunk-max-crops 4 --replay experiments/visual_benchmark/example.local/ontology_replay.json --output experiments/visual_benchmark/example.local/replay.json
+python -m unittest discover -s experiments/visual_benchmark/tests -v
+All generated images are simple geometric test blocks. No real models or data used.
+Original source hashes and integration distinctions: provenance.json and README.md.

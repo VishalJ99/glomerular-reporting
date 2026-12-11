@@ -1,0 +1,93 @@
+{
+  "models": {
+    "conch": {
+      "files": {
+        "README.md": "810fbac009c4928904986082ec19016b5435317333b5aef18de3101ee5a8e84b",
+        "pytorch_model.bin": "40a9644b9ba0e83a74576e0a5e5f7313599fa9c9cdaf3c20f8a3e271b0e9ae7c"
+      },
+      "repo": "MahmoodLab/CONCH",
+      "revision": "f9ca9f877171a28ade80228fb195ac5d79003357",
+      "snapshot": "ENCODER_ROOT/conch",
+      "status": "ready",
+      "weight": "ENCODER_ROOT/conch/pytorch_model.bin"
+    },
+    "conchz": {
+      "files": {
+        "README.md": "7ea8139fe7af54086f7fcd9ede9e6c8d5ecee3a2589d92b4559f9127656fd5dd",
+        "conch_tokenizer.py": "584023c6ea04ecca4675b0e6ebb8be08a8ab8296706317d37391368c4f29e112",
+        "config.json": "5c80d7b201fa417eceb7427553b16acd81d968733201f43c25f11f53dbec9cc6",
+        "configuration_conch_z.py": "5e40469920458e3afb176c54084bc68b4f23357c86805bdcdb59da956e30a0c1",
+        "model.safetensors": "95bd4caba9df4ed44eb81d60f3103ffc135296cf6b952efedd83cc32d0fcfd9d",
+        "modeling_conch_z.py": "9082ccf51d06ba2ab5e604b52f80926c9134486a395ddf4218a6940e87caf000",
+        "special_tokens_map.json": "0085bc156594799b15ed6a988131086190468d3d966a9e2f978cc1217176743a",
+        "text_tower.py": "6579b9a1628ad30d89963fe48cea877bf0849403bdf302bb759281989ba6dbb6",
+        "tokenizer.json": "baa9bae2582dedbacf2ce738a1e6e593d84cba08361ae6a8586747257cff557a",
+        "tokenizer_config.json": "ac74304102b3d4c77b141866979d16f8a9d84f922edb5a964819cc97aac2997e",
+        "vision_tower.py": "d43dba6243e9211d4b54351b529d406b97cb9652809c616bcb9c9f952f3ebfee"
+      },
+      "repo": "MahmoodLab/CONCH-Z",
+      "revision": "60211fced9c25a014494e248eedb6a6be80109f7",
+      "snapshot": "ENCODER_ROOT/conchz",
+      "status": "ready",
+      "weight": "ENCODER_ROOT/conchz/model.safetensors"
+    },
+    "glopath": {
+      "checkpoint": "ENCODER_ROOT/glopath/glopath_weight_0.pth",
+      "sha256": "be3f34a832605cce3bab8f04c382d32d2de04c98f1059fe79a2c2fdcdb60e955",
+      "status": "ready"
+    }
+  },
+  "schema_version": 1,
+  "sources": {
+    "conch": {
+      "files": {
+        ".gitignore": "a129c241d6ff54565e17cd7579c3a0017aa162f655307cff9523eef209bf05db",
+        "LICENSE": "29a3158e555d47270d7420644127b566b607f61ef998c4410f22a6afd8c588ac",
+        "MANIFEST.in": "54192b339ec6ce43c94a5505679fcc2d198673f43a6f9e4e2bc8dbe955d00064",
+        "README.md": "799f4e048544affa04e8a3459a83d98dbf8a194b57c68abc5a49017b45211599",
+        "conch.jpg": "434a13dab51b090ba72608bff5ea332fe5d995dd14111c9439dc457dfc301749",
+        "conch/downstream/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "conch/downstream/tile_datasets.py": "cdfa5fce4c5d62a26cbd74bfc1ab5a105e7247189760b4103115874b074779ec",
+        "conch/downstream/utils.py": "55085c92f6232897f42a397fa2306768c8f4e9fec7d3cbe5ac7c1cf567f20778",
+        "conch/downstream/wsi_datasets.py": "2a52ed695234d5943eb87928badad129bf2ee4b1b4d639a7a6e924f7e2dc16f3",
+        "conch/downstream/zeroshot_path.py": "91540204eeec75186c5c743221eca7728f771418d91e03047747fff43476f43d",
+        "conch/open_clip_custom/__init__.py": "43e795e9e6a87dd379255d9b879ac0a2f3415087a432417d5c247e1d04ef729d",
+        "conch/open_clip_custom/coca_model.py": "e76180a4f49578ea3e6817fbf7d3e954bbba3a70d3055ca5cd8eeecb1532039a",
+        "conch/open_clip_custom/constants.py": "253c258bebd92ceb2c52f630dbf76fdb9930f68f5f88c4c3d76b8fd02e1ad667",
+        "conch/open_clip_custom/custom_tokenizer.py": "4b4a0ae3443c130aff0ccbb0c915abcf697c5bc2ea169e108ac914735e9d0f15",
+        "conch/open_clip_custom/factory.py": "cda842a2a8c446e843c28326306233f94bb46221fc10866df5c6dbb62d31a39e",
+        "conch/open_clip_custom/model_configs/conch_ViT-B-16.json": "da350fdff87c831dc5181e2103db8bf52aca805ed20e1eb8ae7f7ec59afad1ab",
+        "conch/open_clip_custom/tokenizers/conch_byte_level_bpe_uncased.json": "a3861e67c64d32670eb6725a8e52d7dbdd2a06646a4a3c7463052ae7110760fb",
+        "conch/open_clip_custom/transform.py": "9c0b06eb37f9d9b263ae460cfac552a4a61e98fbbee96be2dea0484a950b3095",
+        "conch/open_clip_custom/transformer.py": "f6c51a4f3a92e3c15669b39cb04463d9b34ddc98be933ac6893c4b139db50a4b",
+        "conch/open_clip_custom/utils.py": "459dd691e95325eb7100ae107f81f05a84d5e4fc50f7ef6044a700390dffdeb5",
+        "conch/open_clip_custom/vision_tower.py": "a0ce805cfac056336b4bb90bca264a400d5fa49edc815102e292a5c0238c2e59",
+        "docs/joint_logo.jpg": "9cf43096b29428bba15bd5284b75f724cfca0fdf9a485158314439259fca6ab2",
+        "docs/roi1.jpg": "bea865947951babe8418a53c932f8ec856fdd86794a59c8e8ea4fdfedaab46e5",
+        "notebooks/MI-zeroshot_classification_example_ensemble.ipynb": "603b26bcc4dd4053cda67e5851c130b1e4f93ada2cd43bed76da4a9cb0ab0f12",
+        "notebooks/basics_usage.ipynb": "ee484d7ff2de740a5acc3bc01e05f9757c4c084dd1a4b42e20cac2418ed44684",
+        "notebooks/zeroshot_classification_example_ensemble.ipynb": "3fdf4cbe1f17169c71c82f56d18b2da9c54563b14bed4270a9ee535046869341",
+        "notebooks/zeroshot_classification_example_starter.ipynb": "a00c55a68c31c363d1b72c9b45b5b134cd767b59b62380d1569be9a838892d7e",
+        "notebooks/zeroshot_retrieval_example.ipynb": "1a6321fd96357a0784f4611e2f4cf9290e1521b8293fa92460587a8ee39fbb3a",
+        "prompts/crc100k_prompts_all_per_class.json": "5cac7ab39a593e10d053647842401eae00b94351bd33c5edcad29b17757343e2",
+        "prompts/nsclc_prompts_all_per_class.json": "7c114315df455b9d71ce486e8c9a5ef80dd1fa46a9e986f82be9a54b48923751",
+        "pyproject.toml": "2b85ac97ee430907245f6329c8debe013b0d6c5490ba4198520d520fc8f38105"
+      },
+      "path": "ENCODER_ROOT/sources/conch",
+      "repo": "mahmoodlab/CONCH",
+      "revision": "141cc09c7d4ff33d8eda562bd75169b457f71a62"
+    },
+    "glopath": {
+      "files": {
+        "0-Models_and_weights/0-GloPath/glopath.py": "46b0d66172e89455b3a7e64e1d6899e45c58bc99c285be91ca978b9c9f10b3a4",
+        "1-Codes/0-pretrian/utils.py": "962a97e1acda1c986dfd921275325e4083f9016dddadcf018f1ccf03fa600eab",
+        "1-Codes/0-pretrian/vision_transformer.py": "b1f998d5f49ab43666b9fc6d007c5f6540c3ead2e8645e144f74045f63ff44d7",
+        "1-Codes/2-classification_train_simple.py": "eb712398ce7895ae31b8061aea71086a574a457cf6b58171e85cd872a1ebc867"
+      },
+      "path": "ENCODER_ROOT/sources/glopath",
+      "repo": "jiangnansss/Code-for-GloPath",
+      "revision": "1f39131e0f74781de816d5020073a683971357e8"
+    }
+  },
+  "ticket": "PER-637"
+}

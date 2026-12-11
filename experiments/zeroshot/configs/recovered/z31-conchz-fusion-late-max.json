@@ -1,0 +1,13 @@
+{
+  "encoder": "conchz",
+  "text_source": "name",
+  "template_bank": "stain_aware",
+  "neg_mode": "normal",
+  "image_center": "none",
+  "stain_zscore": true,
+  "score_mode": "softmax2",
+  "temperature": "model",
+  "pool_mode": "mean",
+  "stain_fusion": "late_max",
+  "tree_mode": "raw"
+}

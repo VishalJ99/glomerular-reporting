@@ -1,0 +1,30 @@
+{
+  "anchor_mode": "cumulative",
+  "cosine_lr": true,
+  "device": "cuda",
+  "eval_every": 10,
+  "exact_reference": false,
+  "lr": 0.01,
+  "max_epochs": 120,
+  "mode": "mil",
+  "pooling": "gated_ratio",
+  "readouts": [
+    {
+      "arrays": [
+        "uni2h__resize__cls.npy"
+      ],
+      "view": "resize"
+    }
+  ],
+  "seed": 42,
+  "shared_gate": false,
+  "stain_mode": "joint",
+  "wd_grid": [
+    0.005,
+    0.02,
+    0.1,
+    0.5,
+    2.0,
+    8.0
+  ]
+}

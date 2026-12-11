@@ -1,0 +1,13 @@
+{
+  "source_ref": "origin/per669-zeroshot",
+  "source_path": "tools/glom_zeroshot/models_vl.py",
+  "source_sha256": "5aa5c4f34a5fc50d3c1293af9876eeff76cc8d69bccbb53cca94bd1c9833a99b",
+  "retained_symbols": [
+    "VLModel",
+    "project_images",
+    "DIMS",
+    "SOURCE_ARRAYS",
+    "PARITY_LIMITS"
+  ],
+  "adaptation": "Offline explicit model lock loader and encoding CLI replace private PER637-root locators; original projection, tokenizer and learned/fixed scale logic retained."
+}

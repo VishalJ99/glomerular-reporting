@@ -1,0 +1,9 @@
+# Mac mini Python 3.13.12 numerical/synthetic verification environment (PER-722).
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.10.0
+pandas==3.1.2
+pyarrow==26.0.1
+Pillow==12.3.0
+jsonschema==4.26.0
+pytest==9.1.1

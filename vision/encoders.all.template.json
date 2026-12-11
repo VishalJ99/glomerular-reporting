@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "ticket": "PER-637",
+  "models": {
+    "conch": {
+      "repo": "MahmoodLab/CONCH",
+      "revision": "f9ca9f877171a28ade80228fb195ac5d79003357",
+      "status": "ready",
+      "files": {
+        "README.md": "810fbac009c4928904986082ec19016b5435317333b5aef18de3101ee5a8e84b",
+        "pytorch_model.bin": "40a9644b9ba0e83a74576e0a5e5f7313599fa9c9cdaf3c20f8a3e271b0e9ae7c"
+      },
+      "snapshot": "ENCODER_ROOT/conch",
+      "weight": "ENCODER_ROOT/conch/pytorch_model.bin"
+    },
+    "conchz": {
+      "repo": "MahmoodLab/CONCH-Z",
+      "revision": "60211fced9c25a014494e248eedb6a6be80109f7",
+      "status": "ready",
+      "files": {
+        "README.md": "7ea8139fe7af54086f7fcd9ede9e6c8d5ecee3a2589d92b4559f9127656fd5dd",
+        "conch_tokenizer.py": "584023c6ea04ecca4675b0e6ebb8be08a8ab8296706317d37391368c4f29e112",
+        "config.json": "5c80d7b201fa417eceb7427553b16acd81d968733201f43c25f11f53dbec9cc6",
+        "configuration_conch_z.py": "5e40469920458e3afb176c54084bc68b4f23357c86805bdcdb59da956e30a0c1",
+        "model.safetensors": "95bd4caba9df4ed44eb81d60f3103ffc135296cf6b952efedd83cc32d0fcfd9d",
+        "modeling_conch_z.py": "9082ccf51d06ba2ab5e604b52f80926c9134486a395ddf4218a6940e87caf000",
+        "special_tokens_map.json": "0085bc156594799b15ed6a988131086190468d3d966a9e2f978cc1217176743a",
+        "text_tower.py": "6579b9a1628ad30d89963fe48cea877bf0849403bdf302bb759281989ba6dbb6",
+        "tokenizer.json": "baa9bae2582dedbacf2ce738a1e6e593d84cba08361ae6a8586747257cff557a",
+        "tokenizer_config.json": "ac74304102b3d4c77b141866979d16f8a9d84f922edb5a964819cc97aac2997e",
+        "vision_tower.py": "d43dba6243e9211d4b54351b529d406b97cb9652809c616bcb9c9f952f3ebfee"
+      },
+      "snapshot": "ENCODER_ROOT/conchz",
+      "weight": "ENCODER_ROOT/conchz/model.safetensors"
+    },
+    "glopath": {
+      "repo": null,
+      "status": "ready",
+      "checkpoint": "ENCODER_ROOT/glopath/glopath_weight_0.pth",
+      "sha256": "be3f34a832605cce3bab8f04c382d32d2de04c98f1059fe79a2c2fdcdb60e955"
+    },
+    "hoptimus1": {
+      "repo": "bioptimus/H-optimus-1",
+      "revision": "73eae5560d9850d978f7289a1585a91a90dd7cf1",
+      "status": "ready",
+      "files": {
+        "README.md": "cc2f5d27501628b9a218c4ce6fcc835dbc1235db9b0f0269d9d81ec05b7225d1",
+        "config.json": "b10c4f37ce804ff58bec7f2ffd35cc29ecbfdb2b96ac81f3c1b3e37e2b27616e",
+        "model.safetensors": "c4f1e5b457ddf00679626053b0bf2899be6a19c3a04ad191c87ad1cdfd1abfe1"
+      },
+      "snapshot": "ENCODER_ROOT/hoptimus1",
+      "weight": "ENCODER_ROOT/hoptimus1/model.safetensors"
+    },
+    "keep": {
+      "repo": "Astaxanthin/KEEP",
+      "revision": "28a25d95cc6ba27a7e6fab3f144e13dbafd8b21e",
+      "status": "ready",
+      "files": {
+        "README.md": "e6d6f7c37417f9f909e284aa2297a8f721a696c3c9c588149c31afd532931bff",
+        "config.json": "204ac5a1ada72a3d308f73e838c6af7874363f74fff9678aff8a54a39ce830ae",
+        "model.safetensors": "82f610d5359aca67b5fd5d841009f26db430ae78d0693743589c0a727b0a146d",
+        "modeling_keep.py": "ac38dfba1a4fe612b61148ec8e10bdca8f030dc9d8e2e4ae2ea10c51352eaba8",
+        "tokenizer_config.json": "37b4f1cbded781546866d87ac8aef8d38709ccd8c6953864353b0b19aec63122",
+        "vocab.txt": "79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d"
+      },
+      "snapshot": "ENCODER_ROOT/keep",
+      "weight": "ENCODER_ROOT/keep/model.safetensors"
+    },
+    "uni2h": {
+      "repo": "MahmoodLab/UNI2-h",
+      "revision": "d517a8dd47902dd7c308b3c36f63bce47e7b9a43",
+      "status": "ready",
+      "files": {
+        "README.md": "d0c283892c0fddc0b5571c02d37ff7c923647b6381c3f2fcd970a3484322b244",
+        "config.json": "8b207fbff3e34884fd225b2d52e8ff51b728a1d0ac2fe8bb2b8db8011308ac98",
+        "pytorch_model.bin": "6e077eda234bebc595868d918d3458d9dd32a050199b0ff04443b2f46a0a3b1e"
+      },
+      "snapshot": "ENCODER_ROOT/uni2h",
+      "weight": "ENCODER_ROOT/uni2h/pytorch_model.bin"
+    },
+    "virchow2": {
+      "repo": "paige-ai/Virchow2",
+      "revision": "3158645804b69e3f3bc4439d4116edddf0840a72",
+      "status": "ready",
+      "files": {
+        "README.md": "eba662722842a375d835f1bdddf9efb7116ab569fce7c2540b4a053ea4bcd017",
+        "config.json": "7db445b996bb165e88fe70e826c2ebb530539a2b1d136aa16eeb847df5f1e3db",
+        "model.safetensors": "8d6cea947eb2418c3b0dff48cfb9b238e47744ab0dfca21b2b0637b140769b4b"
+      },
+      "snapshot": "ENCODER_ROOT/virchow2",
+      "weight": "ENCODER_ROOT/virchow2/model.safetensors"
+    },
+    "musk": {
+      "repo": "xiangjx/musk",
+      "revision": "de1ffed28608c197d2903f6fa42b491a3fbf0fb8",
+      "status": "ready",
+      "files": {
+        "README.md": "1a0aa80f327910538a0571453d5c0e4a1059a49f3ece62dadbce782c867aea8a",
+        "model.safetensors": "83d9f2429ec3f04fc3bdc4bc6d8e6c78035ea196fdce9fe05d76ea0e8cad0375"
+      },
+      "snapshot": "ENCODER_ROOT/musk",
+      "weight": "ENCODER_ROOT/musk/model.safetensors"
+    }
+  },
+  "sources": {
+    "conch": {
+      "files": {
+        ".gitignore": "a129c241d6ff54565e17cd7579c3a0017aa162f655307cff9523eef209bf05db",
+        "LICENSE": "29a3158e555d47270d7420644127b566b607f61ef998c4410f22a6afd8c588ac",
+        "MANIFEST.in": "54192b339ec6ce43c94a5505679fcc2d198673f43a6f9e4e2bc8dbe955d00064",
+        "README.md": "799f4e048544affa04e8a3459a83d98dbf8a194b57c68abc5a49017b45211599",
+        "conch.jpg": "434a13dab51b090ba72608bff5ea332fe5d995dd14111c9439dc457dfc301749",
+        "conch/downstream/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "conch/downstream/tile_datasets.py": "cdfa5fce4c5d62a26cbd74bfc1ab5a105e7247189760b4103115874b074779ec",
+        "conch/downstream/utils.py": "55085c92f6232897f42a397fa2306768c8f4e9fec7d3cbe5ac7c1cf567f20778",
+        "conch/downstream/wsi_datasets.py": "2a52ed695234d5943eb87928badad129bf2ee4b1b4d639a7a6e924f7e2dc16f3",
+        "conch/downstream/zeroshot_path.py": "91540204eeec75186c5c743221eca7728f771418d91e03047747fff43476f43d",
+        "conch/open_clip_custom/__init__.py": "43e795e9e6a87dd379255d9b879ac0a2f3415087a432417d5c247e1d04ef729d",
+        "conch/open_clip_custom/coca_model.py": "e76180a4f49578ea3e6817fbf7d3e954bbba3a70d3055ca5cd8eeecb1532039a",
+        "conch/open_clip_custom/constants.py": "253c258bebd92ceb2c52f630dbf76fdb9930f68f5f88c4c3d76b8fd02e1ad667",
+        "conch/open_clip_custom/custom_tokenizer.py": "4b4a0ae3443c130aff0ccbb0c915abcf697c5bc2ea169e108ac914735e9d0f15",
+        "conch/open_clip_custom/factory.py": "cda842a2a8c446e843c28326306233f94bb46221fc10866df5c6dbb62d31a39e",
+        "conch/open_clip_custom/model_configs/conch_ViT-B-16.json": "da350fdff87c831dc5181e2103db8bf52aca805ed20e1eb8ae7f7ec59afad1ab",
+        "conch/open_clip_custom/tokenizers/conch_byte_level_bpe_uncased.json": "a3861e67c64d32670eb6725a8e52d7dbdd2a06646a4a3c7463052ae7110760fb",
+        "conch/open_clip_custom/transform.py": "9c0b06eb37f9d9b263ae460cfac552a4a61e98fbbee96be2dea0484a950b3095",
+        "conch/open_clip_custom/transformer.py": "f6c51a4f3a92e3c15669b39cb04463d9b34ddc98be933ac6893c4b139db50a4b",
+        "conch/open_clip_custom/utils.py": "459dd691e95325eb7100ae107f81f05a84d5e4fc50f7ef6044a700390dffdeb5",
+        "conch/open_clip_custom/vision_tower.py": "a0ce805cfac056336b4bb90bca264a400d5fa49edc815102e292a5c0238c2e59",
+        "docs/joint_logo.jpg": "9cf43096b29428bba15bd5284b75f724cfca0fdf9a485158314439259fca6ab2",
+        "docs/roi1.jpg": "bea865947951babe8418a53c932f8ec856fdd86794a59c8e8ea4fdfedaab46e5",
+        "notebooks/MI-zeroshot_classification_example_ensemble.ipynb": "603b26bcc4dd4053cda67e5851c130b1e4f93ada2cd43bed76da4a9cb0ab0f12",
+        "notebooks/basics_usage.ipynb": "ee484d7ff2de740a5acc3bc01e05f9757c4c084dd1a4b42e20cac2418ed44684",
+        "notebooks/zeroshot_classification_example_ensemble.ipynb": "3fdf4cbe1f17169c71c82f56d18b2da9c54563b14bed4270a9ee535046869341",
+        "notebooks/zeroshot_classification_example_starter.ipynb": "a00c55a68c31c363d1b72c9b45b5b134cd767b59b62380d1569be9a838892d7e",
+        "notebooks/zeroshot_retrieval_example.ipynb": "1a6321fd96357a0784f4611e2f4cf9290e1521b8293fa92460587a8ee39fbb3a",
+        "prompts/crc100k_prompts_all_per_class.json": "5cac7ab39a593e10d053647842401eae00b94351bd33c5edcad29b17757343e2",
+        "prompts/nsclc_prompts_all_per_class.json": "7c114315df455b9d71ce486e8c9a5ef80dd1fa46a9e986f82be9a54b48923751",
+        "pyproject.toml": "2b85ac97ee430907245f6329c8debe013b0d6c5490ba4198520d520fc8f38105"
+      },
+      "path": "ENCODER_ROOT/sources/conch",
+      "repo": "mahmoodlab/CONCH",
+      "revision": "141cc09c7d4ff33d8eda562bd75169b457f71a62"
+    },
+    "glopath": {
+      "files": {
+        "0-Models_and_weights/0-GloPath/glopath.py": "46b0d66172e89455b3a7e64e1d6899e45c58bc99c285be91ca978b9c9f10b3a4",
+        "1-Codes/0-pretrian/utils.py": "962a97e1acda1c986dfd921275325e4083f9016dddadcf018f1ccf03fa600eab",
+        "1-Codes/0-pretrian/vision_transformer.py": "b1f998d5f49ab43666b9fc6d007c5f6540c3ead2e8645e144f74045f63ff44d7",
+        "1-Codes/2-classification_train_simple.py": "eb712398ce7895ae31b8061aea71086a574a457cf6b58171e85cd872a1ebc867"
+      },
+      "path": "ENCODER_ROOT/sources/glopath",
+      "repo": "jiangnansss/Code-for-GloPath",
+      "revision": "1f39131e0f74781de816d5020073a683971357e8"
+    },
+    "musk": {
+      "repo": "lilab-stanford/MUSK",
+      "revision": "714b666969c1911e5efe70d991140a21030f4ef3",
+      "path": "ENCODER_ROOT/sources/musk",
+      "files": {
+        ".gitignore": "b5ab311f435b2af0a2ea42b4b69d822e3ddf9c1133f4d709c3c6ed2c98609763",
+        "MUSK.png": "75553f23b2a96010b466b5838c5242987292be0e71950b9b16c88071d9393270",
+        "README.md": "1e7847bd34e24545474464853297a63a1810d8b1deb506505316bdec779e6c4d",
+        "demo.ipynb": "dce7b7cb6625a3842032f52df926214b4ff5b5f80558f50f0aeb92df78be8a3a",
+        "pyproject.toml": "94d9984f56c4dd23ef34d009f1d3030d1cd3640858d1587b29c684700e8ff029",
+        "requirements.txt": "cd877dc215a48a6aaec597a14888c2819b4c327f04bf666fd2788c677d6ffeaf",
+        "assets/lungaca1014.jpeg": "e4996bcab8de223050284d69741c6a87c8272bfda6cba78665c9ad50df65e1a0",
+        "benchmarks/.gitignore": "aa162661ea41b8633a6ec1355ef0516bf203dd0bc0f0475ce924115176784b6b",
+        "benchmarks/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "benchmarks/demo.ipynb": "1f6ba97f26e062276072dc6ae8630346fe2c3d366c7af89723a97e8b4f09f704",
+        "benchmarks/models.txt": "3aaeae95502ca4a9c44262c3c79db579a17a62cb85f53d641022d6fc01913e23",
+        "benchmarks/clip_benchmark/__init__.py": "0d89eab0a17c203c881b22ae89711ea0a2963db8bd01a12854efd0d2421c291c",
+        "benchmarks/clip_benchmark/cli.py": "3083d2f816c91f7922d06abad4b6c2b30e59e135b954b03c70af033237e683e6",
+        "benchmarks/clip_benchmark/model_collection.py": "5645352b8514460cd0bcbddd7c84e5af93902c34b0657a18546e9c40b5310c39",
+        "benchmarks/clip_benchmark/webdataset_builder.py": "8005f76c003ff6339ed4dde1194b44663737b2f5ea98821ff6ee71b1f1756ebe",
+        "benchmarks/clip_benchmark/datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "benchmarks/clip_benchmark/datasets/builder.py": "79dd1ac95362c96d8f684e31307364fa53ff79266acff7189c8225d57f8dec6c",
+        "benchmarks/clip_benchmark/datasets/histopathology_datasets.py": "b95b0fe7126501d7b1e586a611267bea8df15ac9b0da5a666ce18810f6c5c350",
+        "benchmarks/clip_benchmark/metrics/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "benchmarks/clip_benchmark/metrics/image_caption_selection.py": "e18c6bcb23dbbc0ab26072857dfae674630a0fdb6023bfbc64a59b2da8b7e516",
+        "benchmarks/clip_benchmark/metrics/image_retrieval.py": "69780d93a99c7834e5654e1851a95366ddc0fb6dc655bbd8c816ae17f4dabee1",
+        "benchmarks/clip_benchmark/metrics/linear_probe.py": "1915c1fab1665307e4ac40266c2fe1e12ca1de513dfcf10a3c464663e7aa3b7b",
+        "benchmarks/clip_benchmark/metrics/zeroshot_classification.py": "9a29398e999fb815621855386feeec03b3ea98e518a643ecb1945b8b40a4f671",
+        "benchmarks/clip_benchmark/metrics/zeroshot_retrieval.py": "f63d1d9fdf2d713bb0cb3e7f7b2fc487728383a6bec7e2a4887671a9c18e7ad4",
+        "benchmarks/clip_benchmark/models/__init__.py": "99b242ec7cf28153762a624f6632421647721cfe4effd60d670e35df18e75e26",
+        "benchmarks/clip_benchmark/models/japanese_clip.py": "3a9e7710eff9883a96952c439b1977c2172d327c6a33d88fa7913edff98c9955",
+        "benchmarks/clip_benchmark/models/open_clip.py": "95ad072ab68b0ebc123fa8e30cf605d09c9e3c5eee4e35355a727daa1064ec73",
+        "benchmarks/clip_benchmark/models/torchscale/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "benchmarks/clip_benchmark/models/torchscale/architecture/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "benchmarks/clip_benchmark/models/torchscale/architecture/config.py": "b03f7739b22abeae0e4798dfcdade9fea124043456dd658b08a2566b6dde54c9",
+        "benchmarks/clip_benchmark/models/torchscale/architecture/decoder.py": "14d2b7ac3ac1d13b087df95a6e2a4bc64ad54ec86370323ed5baa682d2766cbd",
+        "benchmarks/clip_benchmark/models/torchscale/architecture/encoder.py": "3127155e934e74ff3ff5d547a819836056da699f736692cfe855fb86c1fcf55b",
+        "benchmarks/clip_benchmark/models/torchscale/architecture/encoder_decoder.py": "25a35bc4d9a965ba5fcd5bc931959bdfc9f4456cdee6973c4f5010ce28d6b4e2",
+        "benchmarks/clip_benchmark/models/torchscale/architecture/retnet.py": "ed643b6dc5ea27fbb5a7e7135349235926aa4dcca91978d726c724a32bb23f2c",
+        "benchmarks/clip_benchmark/models/torchscale/architecture/utils.py": "28cfb350588f914bad226b3cd62d41217114c6bfb52fa1bb729e1abe0366a734",
+        "benchmarks/clip_benchmark/models/torchscale/component/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "benchmarks/clip_benchmark/models/torchscale/component/dilated_attention.py": "2315be1c50dbee2e6147496cddd9a4a3552bbd206fb3ad64d313377bb28bd321",
+        "benchmarks/clip_benchmark/models/torchscale/component/droppath.py": "d1df79a69600879b58430e2cd3c5ecfc38358a45c0a85f3c14ba6c72d6f2b259",
+        "benchmarks/clip_benchmark/models/torchscale/component/embedding.py": "e997e185d3cf8aafdacbf5e456dc6787657263b7ae5ad500be80c19bd3a3b33e",
+        "benchmarks/clip_benchmark/models/torchscale/component/feedforward_network.py": "c74d413046ba01f40db4dff5d1c4394f1d35d21036d94278159f86bb13039ca7",
+        "benchmarks/clip_benchmark/models/torchscale/component/flash_attention.py": "a55ec078d00fb908166fde9368eab82eccb3018ff93c558048ddd2188bb1ebd9",
+        "benchmarks/clip_benchmark/models/torchscale/component/gate_linear_unit.py": "d8ce4ee37ab5f7b7caa6d44a4b108bde82a75836fc1d2be8d5df2169f419a3ee",
+        "benchmarks/clip_benchmark/models/torchscale/component/multihead_attention.py": "67c00652b1f2c0468c8a2af40d23a497880bce16d7ea026426f78c3126e517b2",
+        "benchmarks/clip_benchmark/models/torchscale/component/multiscale_retention.py": "bf775683b402f5f806637fca3823ffa80ff1755f92459644123d93b42982be6d",
+        "benchmarks/clip_benchmark/models/torchscale/component/multiway_network.py": "0793ada60202326cffe0502180e34b9f7f005938d9393f690d4d39cc5bdae06b",
+        "benchmarks/clip_benchmark/models/torchscale/component/relative_position_bias.py": "b276ea74aa2365e088ec672a4258fbf22322eb5f7a81022b0cb0f3c60ccbba3d",
+        "benchmarks/clip_benchmark/models/torchscale/component/rms_norm.py": "72956c7794c0e6336c3754f77ca565a8ad3ff8b469c2c54ef8083cfb0b4d5b16",
+        "benchmarks/clip_benchmark/models/torchscale/component/utils.py": "066d5e95e05e49d8387756e0f27dd71e5c55fa4e963396aa454d32eeeefcf8ad",
+        "benchmarks/clip_benchmark/models/torchscale/component/xpos_relative_position.py": "d337ba30c5b837018839d6c442832fe12cf237f9d9b7422d53db7b20fd18b991",
+        "benchmarks/clip_benchmark/models/torchscale/component/xmoe/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "benchmarks/clip_benchmark/models/torchscale/component/xmoe/global_groups.py": "20e43c227cfc31ae4712fc8b57990120880eba0f8ae31a6a2bfb094b0573eef3",
+        "benchmarks/clip_benchmark/models/torchscale/component/xmoe/moe_layer.py": "34179f999bd11c9f7e44da97264e454201b8945ab59094c9e132ce4ffc8bf055",
+        "benchmarks/clip_benchmark/models/torchscale/component/xmoe/routing.py": "9f0e898fa19d8f80bed34771d23f75c53980d1e210d9c06847edd6c87efc7088",
+        "benchmarks/clip_benchmark/models/torchscale/model/BEiT3.py": "a4cc7b3dbb9a089c133b867875d455caa8e69be7a0eb7d4979c00fdbdf1049c0",
+        "benchmarks/clip_benchmark/models/torchscale/model/LongNet.py": "bee5b614d002f7722ff0df4396270bdab72dee718f9577720ef14b10ffc5d1a0",
+        "benchmarks/clip_benchmark/models/torchscale/model/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "musk/__init__.py": "f7a6121461776595de696a5447d7948ac13ae525cdfe98cb5efe7a9e968764c3",
+        "musk/modeling.py": "ff36936a50faa30a5c54e311d52c930923a8e81c32b96010222bd994f8a3b1fe",
+        "musk/utils.py": "b2be77769ea86584f50a3822ea3a53a01e32814f58eb29d16a1a2dd6eb0141dd",
+        "musk/models/tokenizer.spm": "6f5e2fefcf793761a76a6bfb8ad35489f9c203b25557673284b6d032f41043f4",
+        "musk/torchscale/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "musk/torchscale/architecture/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "musk/torchscale/architecture/config.py": "b03f7739b22abeae0e4798dfcdade9fea124043456dd658b08a2566b6dde54c9",
+        "musk/torchscale/architecture/decoder.py": "14d2b7ac3ac1d13b087df95a6e2a4bc64ad54ec86370323ed5baa682d2766cbd",
+        "musk/torchscale/architecture/encoder.py": "9c0842489257b3de73b445dacf9dc0051b9a09fb29f18aec37fa90bb199c565b",
+        "musk/torchscale/architecture/encoder_decoder.py": "25a35bc4d9a965ba5fcd5bc931959bdfc9f4456cdee6973c4f5010ce28d6b4e2",
+        "musk/torchscale/architecture/retnet.py": "ed643b6dc5ea27fbb5a7e7135349235926aa4dcca91978d726c724a32bb23f2c",
+        "musk/torchscale/architecture/utils.py": "c79103013058d4fd8b04693bf11571d2a80869118191279f9c8d0baba670d4eb",
+        "musk/torchscale/component/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "musk/torchscale/component/dilated_attention.py": "2315be1c50dbee2e6147496cddd9a4a3552bbd206fb3ad64d313377bb28bd321",
+        "musk/torchscale/component/droppath.py": "d1df79a69600879b58430e2cd3c5ecfc38358a45c0a85f3c14ba6c72d6f2b259",
+        "musk/torchscale/component/embedding.py": "e997e185d3cf8aafdacbf5e456dc6787657263b7ae5ad500be80c19bd3a3b33e",
+        "musk/torchscale/component/feedforward_network.py": "c74d413046ba01f40db4dff5d1c4394f1d35d21036d94278159f86bb13039ca7",
+        "musk/torchscale/component/flash_attention.py": "a55ec078d00fb908166fde9368eab82eccb3018ff93c558048ddd2188bb1ebd9",
+        "musk/torchscale/component/gate_linear_unit.py": "d8ce4ee37ab5f7b7caa6d44a4b108bde82a75836fc1d2be8d5df2169f419a3ee",
+        "musk/torchscale/component/multihead_attention.py": "67c00652b1f2c0468c8a2af40d23a497880bce16d7ea026426f78c3126e517b2",
+        "musk/torchscale/component/multiscale_retention.py": "bf775683b402f5f806637fca3823ffa80ff1755f92459644123d93b42982be6d",
+        "musk/torchscale/component/multiway_network.py": "0793ada60202326cffe0502180e34b9f7f005938d9393f690d4d39cc5bdae06b",
+        "musk/torchscale/component/relative_position_bias.py": "b276ea74aa2365e088ec672a4258fbf22322eb5f7a81022b0cb0f3c60ccbba3d",
+        "musk/torchscale/component/rms_norm.py": "72956c7794c0e6336c3754f77ca565a8ad3ff8b469c2c54ef8083cfb0b4d5b16",
+        "musk/torchscale/component/utils.py": "066d5e95e05e49d8387756e0f27dd71e5c55fa4e963396aa454d32eeeefcf8ad",
+        "musk/torchscale/component/xpos_relative_position.py": "d337ba30c5b837018839d6c442832fe12cf237f9d9b7422d53db7b20fd18b991",
+        "musk/torchscale/component/xmoe/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99",
+        "musk/torchscale/component/xmoe/global_groups.py": "20e43c227cfc31ae4712fc8b57990120880eba0f8ae31a6a2bfb094b0573eef3",
+        "musk/torchscale/component/xmoe/moe_layer.py": "34179f999bd11c9f7e44da97264e454201b8945ab59094c9e132ce4ffc8bf055",
+        "musk/torchscale/component/xmoe/routing.py": "9f0e898fa19d8f80bed34771d23f75c53980d1e210d9c06847edd6c87efc7088",
+        "musk/torchscale/model/BEiT3.py": "534bcdbb0f22f31deb55a011b4267c7a799bfdcccc591921c46574dd05b16cc2",
+        "musk/torchscale/model/LongNet.py": "bee5b614d002f7722ff0df4396270bdab72dee718f9577720ef14b10ffc5d1a0",
+        "musk/torchscale/model/__init__.py": "21b78ce42feeae7ec1f55d8b2504b09fbee6c2fefbb53dd7b3ee8ea2d46d6d99"
+      },
+      "package": {
+        "name": "musk",
+        "version": "1.0.0"
+      }
+    }
+  }
+}

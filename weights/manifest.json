@@ -1,0 +1,34 @@
+{
+  "ticket": "PER-722",
+  "detector_stage1": {
+    "file": "detector-stage1.pt",
+    "sha256": "cf693d5d8a144098cf6a4ebd3a2f50d117abd3ed218c5a5cda74b34925d5dcf5",
+    "format": "torch flat state_dict; tensor values only; weights_only=True",
+    "source_checkpoint_sha256": "5389f5cbcf5bc3620fd30700badc180f223536ddf524bfea293423db8b6ad188",
+    "source_commit": "3763fc539a1b44d8d533baffb3c309e4d9c701a2",
+    "initializer": "timm/convnext_base.fb_in22k_ft_in1k_384",
+    "initializer_model_card_license": "Apache-2.0",
+    "initializer_model_card": "https://huggingface.co/timm/convnext_base.fb_in22k_ft_in1k_384",
+    "verification": "Original bytes SHA-256 checked before torch weights_only load; exported state asserted all tensor values; exported SHA-256 checked on Mac mini",
+    "bytes": 367734651
+  },
+  "detector_stage2": {
+    "status": "not redistributed",
+    "source_checkpoint_sha256": "858f15f6cafc03cb0b272822d0e4f91685b0b1b3cee6515b64a62f2220130fc8",
+    "reason": "Includes modified gated UNI2-h backbone; permission to redistribute is not established. No full checkpoint, tuned blocks or deltas are included. Requires a lawfully obtained original fitted verifier for the paper detector."
+  },
+  "embedding_backbones": {
+    "status": "not redistributed",
+    "models": [
+      "MahmoodLab/CONCH-Z",
+      "GloPath preliminary",
+      "MahmoodLab/CONCH"
+    ],
+    "configuration": "../vision/encoders.template.json"
+  },
+  "probe": {
+    "status": "recovery in progress; not yet available",
+    "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+    "original_state": "Original five-fold fitted tensors were not persisted by study training/evaluation; archived NPZ predictions are not model weights."
+  }
+}

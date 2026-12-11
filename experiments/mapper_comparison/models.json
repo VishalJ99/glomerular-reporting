@@ -1,0 +1,30 @@
+[
+  {
+    "model": "qwen/qwen3.5-9b",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "same_model_all_stages": true,
+    "reasoning": "disabled"
+  },
+  {
+    "model": "Qwen3.5-4B",
+    "temperature": 0,
+    "max_tokens": 8000,
+    "same_model_all_stages": true,
+    "reasoning": null
+  },
+  {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "same_model_all_stages": true,
+    "reasoning": "disabled"
+  },
+  {
+    "model": "Qwen3.5-35B-A3B-GPTQ-Int4",
+    "temperature": 0,
+    "max_tokens": 8000,
+    "same_model_all_stages": true,
+    "reasoning": null
+  }
+]

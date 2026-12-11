@@ -1,0 +1,51 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "do_sample": false,
+  "enable_thinking": false,
+  "arms": {
+    "best_probe": {
+      "prompt": "revised",
+      "max_new_tokens": 512,
+      "supported_only": true,
+      "thresholds": "supplied"
+    },
+    "best_zeroshot": {
+      "prompt": "revised",
+      "max_new_tokens": 512,
+      "supported_only": true,
+      "thresholds": "half"
+    },
+    "best_vlm_ont": {
+      "prompt": "revised",
+      "max_new_tokens": 512,
+      "supported_only": false,
+      "thresholds": "half"
+    },
+    "floor": {
+      "prompt": "original",
+      "max_new_tokens": 320,
+      "supported_only": false,
+      "thresholds": "half"
+    },
+    "oracle": {
+      "prompt": "original",
+      "max_new_tokens": 320,
+      "supported_only": false,
+      "thresholds": "half"
+    },
+    "sol": {
+      "prompt": "original",
+      "max_new_tokens": 320,
+      "supported_only": false,
+      "thresholds": "half"
+    },
+    "local_vlm": {
+      "prompt": "revised",
+      "max_new_tokens": 320,
+      "supported_only": false,
+      "thresholds": "half"
+    }
+  }
+}

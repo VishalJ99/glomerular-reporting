@@ -1,0 +1,43 @@
+{
+  "probe/train.py": {
+    "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+    "original_sha256": "1d875cc695151186c63c191398627b5b31553d1532f0a0e3ff46547aed124efa"
+  },
+  "probe/models/__init__.py": {
+    "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+    "original_sha256": "4b0320061cba88023b3ba4fe70feb1d97d4db7211943b913384685fa0f6467d4"
+  },
+  "probe/models/mil.py": {
+    "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+    "original_sha256": "4f9aed04551e70f86aa72b71e75416420ab9227057d58fe8ca780b96e1a6c4bb"
+  },
+  "probe/configs/e32.json": {
+    "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+    "original_sha256": "73a10d57e9ab8e27b5ac075c7be2ed797b8f4957b19b365ca9cda9f6eaa5adee"
+  },
+  "embedding/models.py": {
+    "original_sha256": "8fb575697608b7989772cdaf64757ec6767dab5c82914a11ef92a6d23bc0b267"
+  },
+  "embedding/crops.py": {
+    "original_sha256": "849791b1c3acddf147277b8d2d31f8a9cf0b1dd0099a2204d538857350dbddac"
+  },
+  "detector/train.py": {
+    "original_sha256": "d5aaf3e70367e927950f8958e79d6bdb8b15db14790c64fc01d188662bb6a85c"
+  },
+  "detector/evaluate.py": {
+    "original_sha256": "d5d8b6d566ec817d9f974988de512b6d6d9fd962efff907ca93a5d1c0cb97cf9"
+  },
+  "foreground.py": {
+    "source": "tools/glom_detect/detect_all_v2_masks.py + detect_all_worker.py",
+    "adaptation": "Selected pure functions from study source; no private inputs or remote orchestration included."
+  },
+  "detector/tiles.py": {
+    "source": "tools/glom_detect/extract.py",
+    "adaptation": "Selected pure functions from study source; no private inputs or remote orchestration included."
+  },
+  "adaptations": {
+    "probe/train.py": "One final-refit tensor export hook, no training or selection changes.",
+    "detector/train.py": "Relative evaluator import; local ViT architecture for offline strict full-state loading.",
+    "probe/prepare.py": "Only original stratify_groups and make_inner_val_split functions."
+  }
+}

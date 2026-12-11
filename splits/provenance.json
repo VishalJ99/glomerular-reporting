@@ -1,0 +1,12 @@
+{
+  "ticket": "PER-722",
+  "generator": {
+    "path": "tools/discovery/make_split_v2.py",
+    "sha256": "bab3bdb933d30e107093db601d0571980009e9f452aca16b9afc19a420555c3f",
+    "changes": "Explicit --root/--output/--criteria; public grouped-allocation import; output writes redirected. Allocation, ordering, criteria encoding, target/fold hard columns unchanged."
+  },
+  "criteria": {
+    "path": "tools/glom_check/eval_criteria.json",
+    "sha256": "da61c0476c2fe14f418f5f4e951872daec26c4d157f8acc54a8fb30e23e3c055"
+  }
+}

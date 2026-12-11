@@ -1,0 +1,17 @@
+{
+  "encoder": "conchz",
+  "text_source": "name",
+  "template_bank": "stain_aware",
+  "neg_mode": "normal",
+  "image_center": "none",
+  "stain_zscore": true,
+  "pool_space": "logit",
+  "score_mode": "softmax2",
+  "temperature": "model",
+  "pool_mode": "lse",
+  "extent_pool": "lse",
+  "tau": 1.5,
+  "stain_fusion": "joint",
+  "tree_mode": "raw",
+  "cumulative_mode": "power"
+}

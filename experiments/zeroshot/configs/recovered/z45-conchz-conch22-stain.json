@@ -1,0 +1,17 @@
+{
+  "encoder": "conchz",
+  "text_source": "name",
+  "template_bank": "conch22_stain",
+  "conch_organ_prefix": false,
+  "neg_mode": "normal",
+  "image_center": "none",
+  "stain_zscore": true,
+  "score_mode": "softmax2",
+  "temperature": "model",
+  "pool_mode": "lse",
+  "extent_pool": "lse",
+  "tau": 8.0,
+  "stain_fusion": "joint",
+  "tree_mode": "raw",
+  "cumulative_mode": "power"
+}

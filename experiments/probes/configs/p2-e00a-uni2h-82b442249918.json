@@ -1,0 +1,30 @@
+{
+  "C_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "device": "cuda",
+  "max_iter": 100,
+  "pooling": "mean",
+  "readouts": [
+    {
+      "arrays": [
+        "uni2h__resize__cls.npy"
+      ],
+      "view": "resize"
+    }
+  ],
+  "ridge_alphas": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "seed": 42,
+  "stain_mode": "joint",
+  "stains": [
+    "H&E"
+  ]
+}

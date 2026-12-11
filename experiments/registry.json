@@ -1,0 +1,3124 @@
+{
+  "probe_arms": [
+    {
+      "id": "p2-e00a-conch-a1f146caa514",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "conch",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "conch__resize__noproj.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-conchz-90f26470788c",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "conchz",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "conchz__resize__features.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-conchz-glopath-hoptimu-e4747e8501eb",
+      "kind": "early",
+      "metadata": {
+        "arm": "pooled concat",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "conchz-glopath-hoptimus1",
+        "kind": "early",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "conchz__resize__features.npy"
+            ],
+            "view": "resize"
+          },
+          {
+            "arrays": [
+              "glopath__resize__cls.npy"
+            ],
+            "view": "resize"
+          },
+          {
+            "arrays": [
+              "hoptimus1__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-glopath-83b6eee81606",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "glopath",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "glopath__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-hoptimus1-a6330d1362a8",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "hoptimus1",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "hoptimus1__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-keep-68a12d5fde76",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "keep",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "keep__resize__image.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-late-14e058265faa",
+      "kind": "late",
+      "metadata": {
+        "arm": "probability average",
+        "encoder": "conchz+glopath+hoptimus1",
+        "kind": "late",
+        "members": [
+          "p2-e00a-conchz-90f26470788c",
+          "p2-e00a-glopath-83b6eee81606",
+          "p2-e00a-hoptimus1-a6330d1362a8"
+        ],
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "operation": "Align member predictions and average; original metadata records members"
+    },
+    {
+      "id": "p2-e00a-musk-e8c7eaa311fc",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "musk",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "musk__resize__ms.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-musk-ea60fb8287a8",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "cls-resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "musk",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "musk__resize__ms.npy"
+            ],
+            "columns": [
+              0,
+              1024
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-uni2h-1ae89fd88281",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "uni2h",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-uni2h-1bc71f3ddee1",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e00a",
+        "stain": "PAS"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint",
+        "stains": [
+          "PAS"
+        ]
+      }
+    },
+    {
+      "id": "p2-e00a-uni2h-5227e372254d",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e00a",
+        "stain": "Jones"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint",
+        "stains": [
+          "Jones"
+        ]
+      }
+    },
+    {
+      "id": "p2-e00a-uni2h-82b442249918",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e00a",
+        "stain": "H&E"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint",
+        "stains": [
+          "H&E"
+        ]
+      }
+    },
+    {
+      "id": "p2-e00a-virchow2-b180efd9621a",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "cls-resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "virchow2",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "virchow2__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e00a-virchow2-bed2d8842e9f",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "aef34283090031a905b2385fa159083395f03a30",
+        "encoder": "virchow2",
+        "kind": "encoder",
+        "recipe": "e00a",
+        "stain": "All"
+      },
+      "config": {
+        "C_grid": [
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ],
+        "device": "cuda",
+        "max_iter": 100,
+        "pooling": "mean",
+        "readouts": [
+          {
+            "arrays": [
+              "virchow2__resize__cls.npy",
+              "virchow2__resize__mean_patch.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "ridge_alphas": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "seed": 42,
+        "stain_mode": "joint"
+      }
+    },
+    {
+      "id": "p2-e16-conch-cfc601b86101",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "conch",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "conch__resize__noproj.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-conchz-650df71d348c",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "conchz",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "conchz__resize__features.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-conchz-glopath-conch-e717177f72a1",
+      "kind": "early",
+      "metadata": {
+        "arm": "pooled concat",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "conchz-glopath-conch",
+        "kind": "early",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "conchz__resize__features.npy"
+            ],
+            "view": "resize"
+          },
+          {
+            "arrays": [
+              "glopath__resize__cls.npy"
+            ],
+            "view": "resize"
+          },
+          {
+            "arrays": [
+              "conch__resize__noproj.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-glopath-0becce33aebb",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "glopath",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "glopath__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-hoptimus1-b3fba4898230",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "hoptimus1",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "hoptimus1__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-keep-87f31b317517",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "keep",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "keep__resize__image.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-late-4cb1a2bfc9c5",
+      "kind": "late",
+      "metadata": {
+        "arm": "probability average",
+        "encoder": "conchz+glopath+conch",
+        "kind": "late",
+        "members": [
+          "p2-e16-conchz-650df71d348c",
+          "p2-e16-glopath-0becce33aebb",
+          "p2-e16-conch-cfc601b86101"
+        ],
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "operation": "Align member predictions and average; original metadata records members"
+    },
+    {
+      "id": "p2-e16-musk-c40617a82cdc",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "musk",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "musk__resize__ms.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-musk-e8e355961e51",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "cls-resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "musk",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "musk__resize__ms.npy"
+            ],
+            "columns": [
+              0,
+              1024
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-uni2h-29bb8646581b",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e16",
+        "stain": "PAS"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "stains": [
+          "PAS"
+        ],
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-uni2h-8a154fd7a4fc",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e16",
+        "stain": "H&E"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "stains": [
+          "H&E"
+        ],
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-uni2h-c5111f3b2bbc",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "uni2h",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-uni2h-d8ac8859bda7",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e16",
+        "stain": "Jones"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "stains": [
+          "Jones"
+        ],
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-virchow2-0749f529bd1d",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "cls-resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "virchow2",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "virchow2__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e16-virchow2-f29bf76ac092",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+        "encoder": "virchow2",
+        "kind": "encoder",
+        "recipe": "e16",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 120,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "virchow2__resize__cls.npy",
+              "virchow2__resize__mean_patch.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-conch-a019c218d347",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "conch",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "conch__resize__noproj.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-conchz-5503726e66c6",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "conchz",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "conchz__resize__features.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-conchz-glopath-conch-a7e48d24946d",
+      "kind": "early",
+      "metadata": {
+        "arm": "pooled concat",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "conchz-glopath-conch",
+        "kind": "early",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "conchz__resize__features.npy"
+            ],
+            "view": "resize"
+          },
+          {
+            "arrays": [
+              "glopath__resize__cls.npy"
+            ],
+            "view": "resize"
+          },
+          {
+            "arrays": [
+              "conch__resize__noproj.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-glopath-ac20bfb4cee5",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "glopath",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "glopath__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-hoptimus1-36f514ecc4a4",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "hoptimus1",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "hoptimus1__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-keep-03dbd4a4f23d",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "keep",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "keep__resize__image.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-late-a36c6be4e0b6",
+      "kind": "late",
+      "metadata": {
+        "arm": "probability average",
+        "encoder": "conchz+glopath+conch",
+        "kind": "late",
+        "members": [
+          "p2-e32-conchz-5503726e66c6",
+          "p2-e32-glopath-ac20bfb4cee5",
+          "p2-e32-conch-a019c218d347"
+        ],
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "operation": "Align member predictions and average; original metadata records members"
+    },
+    {
+      "id": "p2-e32-musk-0b88f7b184d4",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "musk",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "musk__resize__ms.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-musk-332d19664b74",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "cls-resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "musk",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "musk__resize__ms.npy"
+            ],
+            "columns": [
+              0,
+              1024
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-uni2h-1ea4eebdb4c6",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "uni2h",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-uni2h-2c0f5a3fe71a",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e32",
+        "stain": "H&E"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "stains": [
+          "H&E"
+        ],
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-uni2h-b94da1b851ed",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e32",
+        "stain": "PAS"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "stains": [
+          "PAS"
+        ],
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-uni2h-e02d66fdb0b9",
+      "kind": "stain",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "uni2h",
+        "kind": "stain",
+        "recipe": "e32",
+        "stain": "Jones"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "uni2h__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "stains": [
+          "Jones"
+        ],
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-virchow2-6fa1eb928e7d",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "cls-resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "virchow2",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "virchow2__resize__cls.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "p2-e32-virchow2-cafa3f78c0c5",
+      "kind": "encoder",
+      "metadata": {
+        "arm": "resize",
+        "commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+        "encoder": "virchow2",
+        "kind": "encoder",
+        "recipe": "e32",
+        "stain": "All"
+      },
+      "config": {
+        "anchor_mode": "cumulative",
+        "bottleneck_dim": 128,
+        "bottleneck_dropout": 0.2,
+        "cosine_lr": true,
+        "device": "cuda",
+        "diffuse_pool": "noisy_or",
+        "eval_every": 10,
+        "focal_pool": "focal_lse",
+        "focal_tau": 2.0,
+        "late_fusion_mode": "mean",
+        "lr": 0.01,
+        "max_epochs": 150,
+        "mode": "mil",
+        "normalize_by_bag_size": true,
+        "pooling": "clinical_routed",
+        "proportion_pool": "mean_prob",
+        "readouts": [
+          {
+            "arrays": [
+              "virchow2__resize__cls.npy",
+              "virchow2__resize__mean_patch.npy"
+            ],
+            "view": "resize"
+          }
+        ],
+        "run_minutes": 30,
+        "seed": 42,
+        "stain_mode": "late_fusion",
+        "wd_grid": [
+          0.005,
+          0.02,
+          0.1,
+          0.5,
+          2.0,
+          8.0
+        ]
+      }
+    }
+  ],
+  "historical_probe_recipes": [
+    {
+      "id": "e00a",
+      "config": "experiments/probes/configs/e00a.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "3cd27872c8e6e6260e399513352ad1af56044451043a0ce279aa58571d416cee"
+    },
+    {
+      "id": "e00b",
+      "config": "experiments/probes/configs/e00b.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "da95a0134654b5ab8c85a4f0443811892cbd2a7a2dc570a39c6f50526501e06d"
+    },
+    {
+      "id": "e01",
+      "config": "experiments/probes/configs/e01.json",
+      "source_commit": "36774888a721200cdf063e88b3467393e24b2d8f",
+      "source": "saved-run/config.json",
+      "sha256": "f5c23df94fad3d49d46ded27777aec22e3751793e1fbc585f32f4d83c8750b1b"
+    },
+    {
+      "id": "e02",
+      "config": "experiments/probes/configs/e02.json",
+      "source_commit": "8789ac1cc12f66aa00dd9cce35e499036d94afe4",
+      "source": "saved-run/config.json",
+      "sha256": "cc53dfa03a06cf22f2c8121e2071a09f2e41d07ea190b6df28aabbb23b060919"
+    },
+    {
+      "id": "e03",
+      "config": "experiments/probes/configs/e03.json",
+      "source_commit": "2301619e78dfdbf2a7ebc430634abc6561ce5fc3",
+      "source": "saved-run/config.json",
+      "sha256": "a52d12853e0ae3493c7474aa5b0399f48241015e2415b09385a4a3eda06e29dd"
+    },
+    {
+      "id": "e04",
+      "config": "experiments/probes/configs/e04.json",
+      "source_commit": "0d8f147f26cdb2e04894ef6cfa14cf5a05ab2c72",
+      "source": "saved-run/config.json",
+      "sha256": "8932045eb50c90a59fa73c8a992f5c843cf5fe0dae91f1e9259d78a719ab2f87"
+    },
+    {
+      "id": "e05",
+      "config": "experiments/probes/configs/e05.json",
+      "source_commit": "687b92089eb170592e77cb709d57098d839945ae",
+      "source": "saved-run/config.json",
+      "sha256": "c090ee2321e545a3e0c13880637b9a3680c6475789a181fe71ed6af673a889a7"
+    },
+    {
+      "id": "e08",
+      "config": "experiments/probes/configs/e08.json",
+      "source_commit": "569c166ab635e98e526c8cab98c306cb26bdb780",
+      "source": "saved-run/config.json",
+      "sha256": "4cbe9a946b8d609a85d42202360e6f80085051cdfaf1736971c8dc102e68ed0f"
+    },
+    {
+      "id": "e11",
+      "config": "experiments/probes/configs/e11.json",
+      "source_commit": "fe0477211426662cd3acaa449295696c46aeb6a4",
+      "source": "saved-run/config.json",
+      "sha256": "99e3744746e41c9702e95b0da4603533b2540d70880fe50a47afca3bad89af75"
+    },
+    {
+      "id": "e06",
+      "config": "experiments/probes/configs/e06.json",
+      "source_commit": "155a6f8d5120b2a1a8ac91c334bfeb50ef992999",
+      "source": "saved-run/config.json",
+      "sha256": "eb6d1cf8877ce64bf4aef19f6fd1d5ea9dd47412f0b6a3bc5fe7c5be7ba2613a"
+    },
+    {
+      "id": "e07",
+      "config": "experiments/probes/configs/e07.json",
+      "source_commit": "bf952ae3445ced1abb43a268e828130abd25e43d",
+      "source": "saved-run/config.json",
+      "sha256": "e8fd48afb039d79f780597225f3f0aa771dfe877be9d8e8d7ec6b642c28926b6"
+    },
+    {
+      "id": "e10",
+      "config": "experiments/probes/configs/e10.json",
+      "source_commit": "a2be35255260b9ce299787073790baab733dd522",
+      "source": "saved-run/config.json",
+      "sha256": "92e277f4b4ab6be2d656506a8cb674937f5dfa6e973b6e710f52cf3942a28a7e"
+    },
+    {
+      "id": "e09",
+      "config": "experiments/probes/configs/e09.json",
+      "source_commit": "f44b2c9f442257ed144f19e9913b632378b5c9ea",
+      "source": "saved-run/config.json",
+      "sha256": "6221b3d57096914abd24ba8755fae7144e57cb169a17e10c6b267d1f0705ab0b"
+    },
+    {
+      "id": "e12",
+      "config": "experiments/probes/configs/e12.json",
+      "source_commit": "32092306065738f463c0e88b43ca1a92bde90712",
+      "source": "saved-run/config.json",
+      "sha256": "a7a573ee2f73b92d90e4f7bdaad92ffb8919715f78ed10fdf17b7be5fd80af1c"
+    },
+    {
+      "id": "e13",
+      "config": "experiments/probes/configs/e13.json",
+      "source_commit": "91fdf76f445c9a15211e68b19104927c615af293",
+      "source": "saved-run/config.json",
+      "sha256": "b882856916f408c54c8d5742ab019499fca2308affef06a603b5c63c39f18655"
+    },
+    {
+      "id": "e14",
+      "config": "experiments/probes/configs/e14.json",
+      "source_commit": "6470da396c57c1fc0f28d8ab0b45adea42eb9c34",
+      "source": "saved-run/config.json",
+      "sha256": "14adadbcba0459b98120835337cfc378b62641c0d6000f6617274e66917987b8"
+    },
+    {
+      "id": "e15",
+      "config": "experiments/probes/configs/e15.json",
+      "source_commit": "0865cd748cf1401b071f5a094b473076218265ae",
+      "source": "saved-run/config.json",
+      "sha256": "103d6e424b86c776267fe36df534727c90c37b8f1bdd85f1bd2e79cd91b30dd0"
+    },
+    {
+      "id": "e16",
+      "config": "experiments/probes/configs/e16.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "532ea6b17e988e2b3952b4d57c4724d41dd174fcc0910f03ee49eada34be07fc"
+    },
+    {
+      "id": "e17",
+      "config": "experiments/probes/configs/e17.json",
+      "source_commit": "ebe6481c38d1e5a2480ac0de3175ac22b9bc8318",
+      "source": "saved-run/config.json",
+      "sha256": "3be8e551de7c7718e2a2348e67d31468e3d875d7cc7bd23b3d62109b38e91e9a"
+    },
+    {
+      "id": "e18",
+      "config": "experiments/probes/configs/e18.json",
+      "source_commit": "10c3f98c0fd22e2da614d308300d32d3bafcdf21",
+      "source": "saved-run/config.json",
+      "sha256": "b5e7d059448fe99e4e42675ee678d7aca4f784f321aac0c06e84327c2d1b6ed4"
+    },
+    {
+      "id": "e20",
+      "config": "experiments/probes/configs/e20.json",
+      "source_commit": "13b9c4a37cdda798336d2b4ecded7565f9c93a65",
+      "source": "saved-run/config.json",
+      "sha256": "b653c2a4e84ac48acc222d3cf1087611652663a1894214c8266b7288378752ae"
+    },
+    {
+      "id": "e21",
+      "config": "experiments/probes/configs/e21.json",
+      "source_commit": "4e26fae3b3b24eee52147f21e106609ec0e0a31d",
+      "source": "saved-run/config.json",
+      "sha256": "fb23efa7fa797a2f399e57fc7298418848e3ff0baa0024275b8ab0bb299cbbca"
+    },
+    {
+      "id": "e22",
+      "config": "experiments/probes/configs/e22.json",
+      "source_commit": "f3132f43f671feadda82ede07271a419281ae086",
+      "source": "saved-run/config.json",
+      "sha256": "ecf0472be4c762a40e061d3bbddc8f9bbba99a1109585f0f74f2fb42ca7bbe5d"
+    },
+    {
+      "id": "e23",
+      "config": "experiments/probes/configs/e23.json",
+      "source_commit": "5bb797f025018974c0160462963202bee4fd3983",
+      "source": "saved-run/config.json",
+      "sha256": "d3f98191ff9a46f5ea7e9c651eb33d6bb497dd7cb719e8b1aa5d97b2fc5491da"
+    },
+    {
+      "id": "e24",
+      "config": "experiments/probes/configs/e24.json",
+      "source_commit": "b319c8c02cf967d22d06a388336a975dfd9c0ec1",
+      "source": "saved-run/config.json",
+      "sha256": "5c8c771d6bcf22b4e8ed5779f9d9cced587afc54e1ed2d8b950a039e3d450039"
+    },
+    {
+      "id": "e25",
+      "config": "experiments/probes/configs/e25.json",
+      "source_commit": "10423a3fec5db4f7b13d731875df7710900677ab",
+      "source": "saved-run/config.json",
+      "sha256": "1c271a0e65e3a95c2e707e91b0ef1b004bb571d1c163d004b6c88f31a97f73be"
+    },
+    {
+      "id": "e26",
+      "config": "experiments/probes/configs/e26.json",
+      "source_commit": "3fac2af5ddd8fe76418a6fe7df793e23d9fd7738",
+      "source": "saved-run/config.json",
+      "sha256": "3b4bfe3e14334f86afe1cbdb962ea4a351cea0cf5c871f1c211f40505027b66d"
+    },
+    {
+      "id": "e28",
+      "config": "experiments/probes/configs/e28.json",
+      "source_commit": "c6fd27d38641dc51f14bdc19250255911970dbbd",
+      "source": "saved-run/config.json",
+      "sha256": "4224b8ff7c471e2fc0661ec24d4896b576210ca03ed25b0b801c0213a0c01cc7"
+    },
+    {
+      "id": "e29",
+      "config": "experiments/probes/configs/e29.json",
+      "source_commit": "9a5b13d82942f31b2c2ac0c5a78b26fd333a38ef",
+      "source": "saved-run/config.json",
+      "sha256": "ba7883eb4aa6fd3bf8085f43d8938dfb415de2f35655aed13009829d578ca695"
+    },
+    {
+      "id": "e30",
+      "config": "experiments/probes/configs/e30.json",
+      "source_commit": "03893a580e01431c16d2e99bfeaa03ef961f5e39",
+      "source": "saved-run/config.json",
+      "sha256": "0ca996bdf6c1669fb479f0756757098ba3c1a8086b40a3290439b36f0e40fb26"
+    },
+    {
+      "id": "e31",
+      "config": "experiments/probes/configs/e31.json",
+      "source_commit": "ca6e9fd7b58f7fc10e8008a878c6baaa73c7a4b9",
+      "source": "saved-run/config.json",
+      "sha256": "e415df0e17a5d31cbc4f3bd53552f6d4111c4512686adbe1706ed2325c377420"
+    },
+    {
+      "id": "e32",
+      "config": "experiments/probes/configs/e32.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "67b926cf259fdc8a48de306727fa3b2d5fe289dcf3bdab1de7fbbe3dbab70ccb"
+    },
+    {
+      "id": "e33",
+      "config": "experiments/probes/configs/e33.json",
+      "source_commit": "53dd93b53597496a397d44bf5e97207c250a5dbc",
+      "source": "saved-run/config.json",
+      "sha256": "a0b444302de235859faf730ca237ad345b187d80c970e8b0d159837e632e3b32"
+    },
+    {
+      "id": "e34",
+      "config": "experiments/probes/configs/e34.json",
+      "source_commit": "a813840f27154e416340702886a7ba7fe35c4f6c",
+      "source": "saved-run/config.json",
+      "sha256": "d7cc6acc8887c2c3b1531d44f6a96ad2b73653d815a521ef0e62082ae1668d25"
+    },
+    {
+      "id": "e35",
+      "config": "experiments/probes/configs/e35.json",
+      "source_commit": "f9094acce70ea39f5939049b04253bc5f7f6653f",
+      "source": "saved-run/config.json",
+      "sha256": "4828ddfa1c17364b5c11b91ba342721fac350b26a50ceb35ba9ba29ccf0c1e6d"
+    },
+    {
+      "id": "e27",
+      "config": "experiments/probes/configs/e27.json",
+      "source_commit": "8e8fd5c3208cecb5a80dc061643954575a70a413",
+      "source": "saved-run/config.json",
+      "sha256": "b7319a56a25437441de872ee5470e1ea6018ed50390e07ab968799a478046f13"
+    },
+    {
+      "id": "e36",
+      "config": "experiments/probes/configs/e36.json",
+      "source_commit": "adf9391ac729c04f1dd7ebf52d73f7724b321927",
+      "source": "saved-run/config.json",
+      "sha256": "406c0e3404470cfd818bd97f148ab0c27513d0fa4f024a06c3325d6f9bce69e7"
+    },
+    {
+      "id": "e37",
+      "config": "experiments/probes/configs/e37.json",
+      "source_commit": "633ef8283e7d76acf5a8bcfa803b020b46e884b1",
+      "source": "saved-run/config.json",
+      "sha256": "66349abfc846e21682955e0e5c6c28da0d549af84e26e6d2f699af864185bc73"
+    },
+    {
+      "id": "e39",
+      "config": "experiments/probes/configs/e39.json",
+      "source_commit": "c2d2927aa36c37c6355b44277549cd326876bfe3",
+      "source": "saved-run/config.json",
+      "sha256": "f05d6f309a8498d71a13459262b5a512edead98dd71c09515ce90d15bb7267c2"
+    },
+    {
+      "id": "e38",
+      "config": "experiments/probes/configs/e38.json",
+      "source_commit": "5d50b2c6216411dda53d4c232ec6d72c258ce63d",
+      "source": "saved-run/config.json",
+      "sha256": "35595b6fa39b1a929fb3a843a85f19436d229c01d775524ebf5b3e860c7aad4f"
+    },
+    {
+      "id": "p2-e00a-conch-a1f146caa514",
+      "config": "experiments/probes/configs/p2-e00a-conch-a1f146caa514.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "b7ca71493f3db7cc4a16d934f74b120f9370b5dd6d6d3883de4c4578075d43e0"
+    },
+    {
+      "id": "p2-e00a-glopath-83b6eee81606",
+      "config": "experiments/probes/configs/p2-e00a-glopath-83b6eee81606.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "1b25ee9d601855ebc465874019c8a7d4d8ee7adecdc0b7780fdb8721db5b6814"
+    },
+    {
+      "id": "p2-e00a-hoptimus1-a6330d1362a8",
+      "config": "experiments/probes/configs/p2-e00a-hoptimus1-a6330d1362a8.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "2ae2198e36551faaa63cd3388ef4f79ee4f68a33f117d4a715230613a8c78d28"
+    },
+    {
+      "id": "p2-e00a-keep-68a12d5fde76",
+      "config": "experiments/probes/configs/p2-e00a-keep-68a12d5fde76.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "0ca5eb97b3ba702c6371860739c84c81ea2ae6e879cffffd78d31c6a642d57ac"
+    },
+    {
+      "id": "p2-e00a-conchz-90f26470788c",
+      "config": "experiments/probes/configs/p2-e00a-conchz-90f26470788c.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "a934a75c2c160ce5e12712a57ad3e158ea31fd71f42e1a3e63d0a5bfc2ffda03"
+    },
+    {
+      "id": "p2-e00a-uni2h-1ae89fd88281",
+      "config": "experiments/probes/configs/p2-e00a-uni2h-1ae89fd88281.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "3cd27872c8e6e6260e399513352ad1af56044451043a0ce279aa58571d416cee"
+    },
+    {
+      "id": "p2-e00a-virchow2-bed2d8842e9f",
+      "config": "experiments/probes/configs/p2-e00a-virchow2-bed2d8842e9f.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "d2e8c0d27c1b719bc1fe228250dfa6700161ec7e860a89df33151407cbc21e0f"
+    },
+    {
+      "id": "p2-e00a-musk-e8c7eaa311fc",
+      "config": "experiments/probes/configs/p2-e00a-musk-e8c7eaa311fc.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "256a7ca7aa7a3b5ddb7138167c1f98316cd9cc81e166975146ee19614c1af50d"
+    },
+    {
+      "id": "p2-e16-conch-cfc601b86101",
+      "config": "experiments/probes/configs/p2-e16-conch-cfc601b86101.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "b636a1b267e124d6e162587ba76299b4eabc0c945027d4b982ec96eead8d33b1"
+    },
+    {
+      "id": "p2-e16-keep-87f31b317517",
+      "config": "experiments/probes/configs/p2-e16-keep-87f31b317517.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "a64d48cd408226cdb32c60805d7a223a52aed2bdd97bf27467610606bb439630"
+    },
+    {
+      "id": "p2-e16-glopath-0becce33aebb",
+      "config": "experiments/probes/configs/p2-e16-glopath-0becce33aebb.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "6bc944e0e42b650882e941b5c99a52f6a2074bbf5f69f156a171b232217ca522"
+    },
+    {
+      "id": "p2-e16-hoptimus1-b3fba4898230",
+      "config": "experiments/probes/configs/p2-e16-hoptimus1-b3fba4898230.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "d951ef5d9100e82aa5808e83a2f5224577867faca9b37cb467c016fa9282ba9c"
+    },
+    {
+      "id": "p2-e00a-musk-ea60fb8287a8",
+      "config": "experiments/probes/configs/p2-e00a-musk-ea60fb8287a8.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "c366470748b9c30050575c310f6e4225c2390cc23ce0c70f5f6614390b88e5b9"
+    },
+    {
+      "id": "p2-e00a-virchow2-b180efd9621a",
+      "config": "experiments/probes/configs/p2-e00a-virchow2-b180efd9621a.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "3e3ae9bc1ea02de9c706827a8049f7df90467e95073563a2f9a08c71fcee4a0f"
+    },
+    {
+      "id": "p2-e00a-uni2h-82b442249918",
+      "config": "experiments/probes/configs/p2-e00a-uni2h-82b442249918.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "5a378ca86d068cac198f1b037350ab64516114e4fd1ed5523cfc9a57c7b714e6"
+    },
+    {
+      "id": "p2-e16-conchz-650df71d348c",
+      "config": "experiments/probes/configs/p2-e16-conchz-650df71d348c.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "2f3c1389100492b94ddafd74e26e0a4e3d3c6e939b8ce2779b669dd8512877f8"
+    },
+    {
+      "id": "p2-e32-conch-a019c218d347",
+      "config": "experiments/probes/configs/p2-e32-conch-a019c218d347.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "ff23d9a9034ba2550b1cbf9255790b58afd6ad5f16c5ac495bdfb6f8b549ad77"
+    },
+    {
+      "id": "p2-e32-glopath-ac20bfb4cee5",
+      "config": "experiments/probes/configs/p2-e32-glopath-ac20bfb4cee5.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "80bffb0363e9258af1c1734502c0248f8718ee347e3730c66c96eb322541c71d"
+    },
+    {
+      "id": "p2-e32-keep-03dbd4a4f23d",
+      "config": "experiments/probes/configs/p2-e32-keep-03dbd4a4f23d.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "5dcb0f140415b543fd8f6ae2e0fea829b6049801877deb9dcf226e7444130abf"
+    },
+    {
+      "id": "p2-e00a-uni2h-1bc71f3ddee1",
+      "config": "experiments/probes/configs/p2-e00a-uni2h-1bc71f3ddee1.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "24c204385c6a74cb4d9f746591f63efda8cd0e24a9a4a3da413a85853dbcd822"
+    },
+    {
+      "id": "p2-e32-hoptimus1-36f514ecc4a4",
+      "config": "experiments/probes/configs/p2-e32-hoptimus1-36f514ecc4a4.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "ebfe6264811d0e607ff055f703e3ce48bd12aeb7b06a6b1289257adfc3b7f104"
+    },
+    {
+      "id": "p2-e16-musk-c40617a82cdc",
+      "config": "experiments/probes/configs/p2-e16-musk-c40617a82cdc.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "93003be858d61e5ab370a7e631ac635177be4535af44d95520164559ce70cb6d"
+    },
+    {
+      "id": "p2-e16-virchow2-f29bf76ac092",
+      "config": "experiments/probes/configs/p2-e16-virchow2-f29bf76ac092.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "aa6bbbb9359305c8b6c0087e341f42b22fec9bbb74fde0dcd395a316d63a1bfc"
+    },
+    {
+      "id": "p2-e32-conchz-5503726e66c6",
+      "config": "experiments/probes/configs/p2-e32-conchz-5503726e66c6.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "814d1816c5433e1005bcf0167ee989f9b084ed3a3da715cc629131e5eacab46c"
+    },
+    {
+      "id": "p2-e00a-uni2h-5227e372254d",
+      "config": "experiments/probes/configs/p2-e00a-uni2h-5227e372254d.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "efae2bf9ad651519403878f0922de3479fdbca09e5506996558b1ee47d67509d"
+    },
+    {
+      "id": "p2-e16-musk-e8e355961e51",
+      "config": "experiments/probes/configs/p2-e16-musk-e8e355961e51.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "67bd674212f9a26e5a50c6b7d474ebbab550edc11505e5da73fec13592d2eefc"
+    },
+    {
+      "id": "p2-e16-virchow2-0749f529bd1d",
+      "config": "experiments/probes/configs/p2-e16-virchow2-0749f529bd1d.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "18c6e5372abc2c311dcb56fcf3e5cafb4d9cb3d901bccb33b8cc791c739b1d17"
+    },
+    {
+      "id": "p2-e16-uni2h-c5111f3b2bbc",
+      "config": "experiments/probes/configs/p2-e16-uni2h-c5111f3b2bbc.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "532ea6b17e988e2b3952b4d57c4724d41dd174fcc0910f03ee49eada34be07fc"
+    },
+    {
+      "id": "p2-e32-musk-0b88f7b184d4",
+      "config": "experiments/probes/configs/p2-e32-musk-0b88f7b184d4.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "a8750817ba79d5531c3823b63db2623d9915752728dfac88a44308be5093a134"
+    },
+    {
+      "id": "p2-e32-virchow2-cafa3f78c0c5",
+      "config": "experiments/probes/configs/p2-e32-virchow2-cafa3f78c0c5.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "06b4e6dafcafb0be6f22fb4e2fa0ca2132c8d8754a028f9b2052198d4723724b"
+    },
+    {
+      "id": "p2-e16-uni2h-8a154fd7a4fc",
+      "config": "experiments/probes/configs/p2-e16-uni2h-8a154fd7a4fc.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "560d6d73879aa22167e57012b5f45010278a6ed47510c4d08e54c3cd25c19927"
+    },
+    {
+      "id": "p2-e32-musk-332d19664b74",
+      "config": "experiments/probes/configs/p2-e32-musk-332d19664b74.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "f0d129c826ed95ec806d2de4fe89cb907601de3e5639c9d2f2bcfaae82c59329"
+    },
+    {
+      "id": "p2-e32-virchow2-6fa1eb928e7d",
+      "config": "experiments/probes/configs/p2-e32-virchow2-6fa1eb928e7d.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "a375579ac3b53164d1408120b3484aedc6306c10f73db0678740eb8a1dd792af"
+    },
+    {
+      "id": "p2-e16-uni2h-29bb8646581b",
+      "config": "experiments/probes/configs/p2-e16-uni2h-29bb8646581b.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "311c436cd7f591a659e19a86592a11576639d6b8b00543a469f5c3108ebb78ab"
+    },
+    {
+      "id": "p2-e16-uni2h-d8ac8859bda7",
+      "config": "experiments/probes/configs/p2-e16-uni2h-d8ac8859bda7.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "ca769ccc9f5f19420ef4606512db73415b2e7055c20b4c5db8244110c384c8f7"
+    },
+    {
+      "id": "p2-e32-uni2h-1ea4eebdb4c6",
+      "config": "experiments/probes/configs/p2-e32-uni2h-1ea4eebdb4c6.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "67b926cf259fdc8a48de306727fa3b2d5fe289dcf3bdab1de7fbbe3dbab70ccb"
+    },
+    {
+      "id": "p2-e32-uni2h-2c0f5a3fe71a",
+      "config": "experiments/probes/configs/p2-e32-uni2h-2c0f5a3fe71a.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "cbd1eaccdefb03002392b984d6f7b6a23ea959534da80935b7e90c10176f8285"
+    },
+    {
+      "id": "p2-e32-uni2h-b94da1b851ed",
+      "config": "experiments/probes/configs/p2-e32-uni2h-b94da1b851ed.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "506860e29e6f12c48468c8641982dded411f98ebdc99a2a7a1e83a863de8352a"
+    },
+    {
+      "id": "p2-e32-uni2h-e02d66fdb0b9",
+      "config": "experiments/probes/configs/p2-e32-uni2h-e02d66fdb0b9.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "c783f37b2a5523f5ce3b429cf68f4a8cc4aa8425e527a80275ec83c3bf8a26f4"
+    },
+    {
+      "id": "p2-e00a-conchz-glopath-hoptimu-e4747e8501eb",
+      "config": "experiments/probes/configs/p2-e00a-conchz-glopath-hoptimu-e4747e8501eb.json",
+      "source_commit": "aef34283090031a905b2385fa159083395f03a30",
+      "source": "saved-run/config.json",
+      "sha256": "67f53cefbab3c3a363932a5e0b003b377a8089f64a21460e898ca442ace96645"
+    },
+    {
+      "id": "p2-e38-conchz-a86dc4e91c39",
+      "config": "experiments/probes/configs/p2-e38-conchz-a86dc4e91c39.json",
+      "source_commit": "5d50b2c6216411dda53d4c232ec6d72c258ce63d",
+      "source": "saved-run/config.json",
+      "sha256": "bc5cf0d12e549e0128a19bf2c165b764a1cb5333b720ceb1dcb40f100a2528b7"
+    },
+    {
+      "id": "p2-e38-glopath-0741cc4e8631",
+      "config": "experiments/probes/configs/p2-e38-glopath-0741cc4e8631.json",
+      "source_commit": "5d50b2c6216411dda53d4c232ec6d72c258ce63d",
+      "source": "saved-run/config.json",
+      "sha256": "cba7dad60e3e4cfcaae479ea6b038f20757f2f043479d4a1c867c32fa8a64d2d"
+    },
+    {
+      "id": "p2-e38-conchz-glopath-3d50ead2f048",
+      "config": "experiments/probes/configs/p2-e38-conchz-glopath-3d50ead2f048.json",
+      "source_commit": "5d50b2c6216411dda53d4c232ec6d72c258ce63d",
+      "source": "saved-run/config.json",
+      "sha256": "a7df26b9fd5d15117c50c8994bf103a223b670f3e310e6b00a78435d801891a0"
+    },
+    {
+      "id": "p2-e16-conchz-glopath-conch-e717177f72a1",
+      "config": "experiments/probes/configs/p2-e16-conchz-glopath-conch-e717177f72a1.json",
+      "source_commit": "53027b55c6c38dd6945dbefb5ccc25d9e228980d",
+      "source": "saved-run/config.json",
+      "sha256": "c1cc7bb84b22b2c544162f60db55d4b38b55bd786e119edd586084edfb6c2815"
+    },
+    {
+      "id": "p2-e32-conchz-glopath-conch-a7e48d24946d",
+      "config": "experiments/probes/configs/p2-e32-conchz-glopath-conch-a7e48d24946d.json",
+      "source_commit": "c3e567244506ca6925c5aa2344754a75483b8237",
+      "source": "saved-run/config.json",
+      "sha256": "53c89cf65c6842b6b2a3d10ce1bef9fab24d12cc2faf8bd7afac058bfca12a41"
+    }
+  ],
+  "historical_zeroshot_recipes": [],
+  "unrecovered_configs": [
+    {
+      "experiment": "z00-conch",
+      "commit": "05f0c1939efe9898f5c2d82525714b7286ee6a0a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z00-conchz",
+      "commit": "05f0c1939efe9898f5c2d82525714b7286ee6a0a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z00-musk",
+      "commit": "05f0c1939efe9898f5c2d82525714b7286ee6a0a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z00-keep",
+      "commit": "05f0c1939efe9898f5c2d82525714b7286ee6a0a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z01-conchz-name-syn",
+      "commit": "6790d1c043408422b54b77f869740e06abb3d905",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z03-conchz-name-syn-def",
+      "commit": "782298e35dd406fadcfd943c01acaab878130918",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z02-conchz-name-def",
+      "commit": "b2a3d267d940b8643b82f70ef72b55aeb21422ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z04-conchz-conch22",
+      "commit": "1d6d607294f06d798b0f28e0eaf118f61051c910",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z05-conchz-conch22-organ",
+      "commit": "b0a24f4b04c376c254b4bf169a8f36c552d2d9f8",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z06-conchz-organ-prefix",
+      "commit": "a87c24f8cd110e87e5b068269e6fc5e39a0680f9",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z07-conchz-stain-aware",
+      "commit": "a51be665816ebd7cd8b3f66c26ae4d234628819d",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z10-conchz-neg-sibling",
+      "commit": "97b67bac654e40bae060d8fcdae58a4beb2dfc90",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z08-conchz-neg-without",
+      "commit": "5253860626a55df5a80af917a9da37b392b6e314",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z09-conchz-neg-norm-without",
+      "commit": "e56b3624a017b027ddf703ab60caa1250f975d04",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z11-conchz-score-cos-pos",
+      "commit": "826d8d40a895ce0c20739b4a7d15a8d4ccb4e365",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z12-conchz-score-margin",
+      "commit": "8651d8278332db0fd49788fa8ae413d9e8f138d0",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z13-conchz-score-sibling-sm",
+      "commit": "9213957fea0a63deb10336ae99e0fa863ddcb03a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z16-conchz-temp100",
+      "commit": "8fc2b4786cc43079f02a7a020f4b19b4a377bbb9",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z14-conchz-temp10",
+      "commit": "04507e8edf2d503f3a5fcf443730509a159cc92c",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z15-conchz-temp20",
+      "commit": "4aba6610c2081aada3729c9c10a3cf90976de4ad",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z17-conchz-img-center-global",
+      "commit": "d76f7e72876577b9d67fe7b7525ff7b04dcdc572",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z19-conchz-stain-zscore",
+      "commit": "814ad3ae1254645ed65801a7fd0eb0640d1342f3",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z18-conchz-img-center-stain",
+      "commit": "ffe00f762c845c32b6e1acb5e657fbf275f10b5f",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z20-conchz-text-center",
+      "commit": "b9570b608e52e9b9a91697ef769db885941cd852",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z23-conchz-pool-topp10",
+      "commit": "6bf87e3e155dbfd0952dc79d7c14147a4de597e6",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z22-conchz-pool-topj5",
+      "commit": "bfb6c5d3e5d0986d492ae423f415eb921d8ceb70",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z21-conchz-pool-max",
+      "commit": "6c6d9f4aa52d9ae98c56868803138361f7018e82",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z24-conchz-pool-lse10",
+      "commit": "cbee1e45950c9bb0610e3cb1b12c7669f278a8f4",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z25-conchz-pool-noisyor",
+      "commit": "77d7d9ca5629fcd565b323e508af32dee4a1b7cd",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z27-conchz-routed-lse10",
+      "commit": "05023ed3e3babfac062f4dbf818f0dc30eb976dc",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z26-conchz-pool-lse5",
+      "commit": "01491dad311a1365023e51cb4b2dd7e71ee749ee",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z28-conchz-routed-topj5",
+      "commit": "9fa1f0d0fd619f771a595d9088db94a67db2ef68",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z31-conchz-fusion-late-max",
+      "commit": "19cab9a0a374e3f544b94f2cb9fe1f5aff9f2e04",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z29-conchz-fusion-late-mean",
+      "commit": "a3520432900449fbce4374ee2a38816312f8a595",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z30-conchz-fusion-late-zmean",
+      "commit": "a37d21856cca769b4c67a7f5d2d240d6bca9942d",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z33-conchz-tree-c2f",
+      "commit": "0674a260d9ee91fb1b8f1f77d1beef97d3c7425a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z34-conchz-cum-quantile",
+      "commit": "cb1701c87b398211e4c359c49536237657fa8d69",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z32-conchz-tree-upmax",
+      "commit": "eb9e39c057024deb05eb327a9b1559039180a807",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z35-conchz-banff-soft",
+      "commit": "fbf00ac6706fa462c4116f90dc1675a9d7766bf0",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z37-conchz-biopsy-center-lse",
+      "commit": "0a722459d3dcdb9288a0bb9b14ddfba530b9ed73",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z36-conchz-det-weight",
+      "commit": "fccf325b9a9986bdeb16644c3970231c5bd77a22",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z38-conchz-imgcenter-zscore",
+      "commit": "629e50f1faebdfc592238d23237cf745bfffcef2",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z39-conchz-lse10-upmax",
+      "commit": "9407d0a49ba4bbb7d31e51a9358e75df7130575a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z42-conchz-logit-lse15-power",
+      "commit": "705a8e959be555c03518c65ddd9746cdec6d5f87",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z40-conchz-cum-power",
+      "commit": "c0c404f1ffb5603550db57ddf3cde0a731478f75",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z43-conchz-det-lse8-both-power",
+      "commit": "d47f694cb217734910fbf5ec07ba622b7b7b7fef",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z41-conchz-lse8-both-power",
+      "commit": "19260da93e864692df5c4670c05559d4b3566b34",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z44-conchz-stain-multi",
+      "commit": "c97bcb8b236b8bfac0869c08af786964083a38cc",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z45-conchz-conch22-stain",
+      "commit": "76530b85c53f83a07ce410447d574901b23fad45",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z46-conchz-z41-name-def",
+      "commit": "b41d4731eecdd7e4c6ee2d06f28162e6b0a029de",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z47-conchz-z41-neg-matched",
+      "commit": "e7a78e3bc53d24000fae1cba638fe9d7eea26b59",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z49-conchz-stain-multi-def",
+      "commit": "e0f25f1e5c59a88a1ea97cd03ff167ac4735e4fb",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z48-conchz-conch22-stain-def",
+      "commit": "a10848d9a61b0a21db1f620328d16b259a6bcadf",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z51-conchz-z41-name-syn-def",
+      "commit": "3e2a2dc30ac779c0a6a7dc1acd1a80be2788a70a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z50-conchz-conch22-stain-def-det",
+      "commit": "215d65ae4c51433dca1ea689865ccfb6484c19b2",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z52-conchz-bal-clean-syndef",
+      "commit": "e03d9c664131b38fbd81cc310ecbc7ee160c35ef",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z55-conchz-bal-syndef-dagtext",
+      "commit": "457a50129f73a6d780a4497e3fa0d7c7641da6c8",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z53-conchz-stain-multi-bal-syndef",
+      "commit": "f361b273a5616b64619e8568bab0408c9155b92d",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z54-conchz-conch22-stain-bal-syndef",
+      "commit": "4a7d40e489024899d48b0f3448591c9538e11d3a",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z57-conchz-syndef-dagtext-det",
+      "commit": "f8b7d7a04c22612a7ac0f1282379adc0cded232e",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z56-conchz-syndef-dagtext",
+      "commit": "5f33d347d21a72c254d6b6255d72b5fc500eebf9",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z58-conchz-c22stain-def-dagtext",
+      "commit": "2c21194c45b0a13343915682382b394805625fee",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z59-conchz-c22stain-def-dagtext-det",
+      "commit": "aa19a12b7aba45afb4af4bfbfacd6c5f856bbeab",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z60-conchz-dual-cone",
+      "commit": "40595883b3ff6f4a149db10d816d88e3071be6d7",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z61-conchz-abtt-pc2",
+      "commit": "a58c39934b9aa3c29f40d38bc22695481baf82b7",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z62-conchz-abtt-pc6",
+      "commit": "84b862501e103bcce4e4fe87caa0db774f5883d4",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "z63-conchz-stain-multi-syndef-dag",
+      "commit": "6332c7e184ceee975a7039ca618ce4b98a7f37fd",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-8b382a1c",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-d514d36f",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-36d65d2e",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conch-6ff331ec",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conch-fbdecff1",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conch-3bafaedd",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-musk-5c949bba",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-musk-a449f01d",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-musk-4f0bf512",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-musk-literal-a88d4011",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-musk-literal-953a232f",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-musk-literal-cdd045ee",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-keep-d37403c2",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-keep-68e63478",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top2-conchz-musk-7a9a730fa18e",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top2-conchz-musk-a1f5288fddaf",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top3-conch-conchz-musk-2426dc99bfe3",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top3-conch-conchz-musk-118c2bcd6c98",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top4-conch-conchz-keep-musk-5849ada2a3a9",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top4-conch-conchz-keep-musk-8aa26e473fe5",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-keep-9a08459f",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top2-conchz-musk-3dc981c72f47",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top3-conch-conchz-musk-64b51ad3f34d",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-only_HE-aa02e248",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-exploratory-dev-top4-conch-conchz-keep-musk-6feac4077c7a",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-only_HE-ae8b52c6",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-only_PAS-2846a68d",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-only_HE-c46f4b83",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-only_PAS-085a4229",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z41_conchz_lse8_both-f772dc70-1090c3-conchz-only_Jones-41101a6d",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z07_conchz_stain_awa-f772dc70-8157e9-conchz-only_Jones-a3ae0832",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-only_PAS-142d594c",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    },
+    {
+      "experiment": "zp2-z56_conchz_syndef_da-f772dc70-38d246-conchz-only_Jones-49f23921",
+      "commit": "f772dc700fc0a3087776eb392bb9f77bd71981ba",
+      "reason": "No exact normalized configuration recovered from saved source/run"
+    }
+  ],
+  "tree_arms": [
+    "flat_leaves",
+    "flat_all",
+    "hier_cond",
+    "hier_e32_base",
+    "hier_e32_pen_strength1",
+    "hier_e32_pen_strength5",
+    "v2_e12_abmil"
+  ],
+  "source_plan": [
+    "tools/glom_probes/v2/phase2.py",
+    "tools/glom_probes/sweep_encoders.py",
+    "tools/glom_probes_tree/train_tree.py"
+  ],
+  "scope_note": "All 45 recorded main encoder/readout/stain/fusion arms included; historical recipe configs recovered only where normalized bytes match recorded SHA256. Historical recipes may depend on the source commit version; the current public training engine is not claimed bit-identical to every search iteration."
+}
