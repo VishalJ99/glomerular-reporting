@@ -89,8 +89,10 @@ list all IDs with `python -m experiments.registry --list`. This includes all eig
 encoders, alternate MUSK/Virchow2 readouts, three stain ablations per recipe and
 both early/late fusion. Historical configurations are included for traceability;
 bit-identical execution of a historical search iteration can require its original
-training-code commit. Exact unrecovered zero-shot search configurations are
-recorded explicitly, while the ten committed zero-shot recipe files remain usable.
+training-code commit. The public registry also includes 67 exact-byte recovered zero-shot search
+configurations and records only the 33 genuinely missing IDs. The ten named
+source recipe files are included separately. Recovered file hashes match
+`zeroshot/config_recovery.json`; materialisation preserves their exact bytes.
 
 The appendix's open-weight **report mapper** comparison is separate from image
 VLMs. `experiments.mapper_comparison` holds already-extracted LM statements fixed

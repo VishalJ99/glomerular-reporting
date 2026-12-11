@@ -204,6 +204,12 @@
         "76115954b7fa6aad0ae9ca1eb99332557ad157b23e1301bdb09f7483dca46b1f"
       ],
       "adaptation": "System strings only; report inputs, raw outputs, IDs and costs excluded. Stored parts prompt generic IF example replaced as disclosed."
+    },
+    {
+      "source": "tools/discovery/llm.py",
+      "source_sha256": "8ef2c9255c18d65ff921b91f8e0f2bd1ec4bc1422e367a87b8807a37f0b494c3",
+      "export": "mapping/study_backend.py",
+      "adaptation": "Compact no-log CLI transport retaining model/effort/system file/schema/tool isolation; no retries or fallback. OpenRouter Messages ZDR semantics from recorded Stage2 fallback; nonstreaming rather than historical SDK stream/receipt reconciliation. Frozen stages retain model-specific source settings; early raw extraction is explicitly reader-configured reconstruction."
     }
   ],
   "prompt_changes": "The generic IF example in stored parts.md overlapped clinical corpus wording and was replaced by an explicitly synthetic processing sentence. No patient-report few-shots were copied or replaced. Raw ontology recorded-value examples and rationale were removed; short clinical synonyms and general pedagogical rule examples retained. Third-party reference tables are caller-supplied, not redistributed.",

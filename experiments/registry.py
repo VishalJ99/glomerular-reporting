@@ -11,7 +11,10 @@ def main():
     parser.add_argument('--list', action='store_true')
     args=parser.parse_args()
     registry=json.loads(Path(__file__).with_suffix('.json').read_text())
-    entries=registry['probe_arms']+registry['historical_probe_recipes']+registry['historical_zeroshot_recipes']
+    # Recorded main arms also occur in the historical ledger: expose each ID once.
+    indexed={row['id']:row for row in registry['probe_arms']}
+    indexed.update({row['id']:row for row in registry['historical_probe_recipes']+registry['historical_zeroshot_recipes']})
+    entries=list(indexed.values())
     if args.list or args.id is None:
         print('\n'.join(sorted({row['id'] for row in entries})))
         return
@@ -22,8 +25,10 @@ def main():
     if not config:
         parser.error('This is a prediction-averaging arm; no independent training configuration')
     if isinstance(config,str):
-        config=json.loads((Path(__file__).resolve().parents[1]/config).read_text())
-    text=json.dumps(config,indent=2)+'\n'
+        text=(Path(__file__).resolve().parents[1]/config).read_text()
+        json.loads(text)  # preserve the recovered source bytes after validating JSON
+    else:
+        text=json.dumps(config,indent=2)+'\n'
     if args.output:
         args.output.parent.mkdir(parents=True,exist_ok=True)
         args.output.write_text(text)

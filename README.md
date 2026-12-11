@@ -15,6 +15,8 @@ The study maps the light-microscopy glomerular findings in a biopsy report onto 
 | A cohort with patient and scanner information | Rebuild grouped splits on your own data | [Data splitting](splits/) |
 | Labelled biopsy features or model predictions | Train and compare probes, zero-shot and VLM baselines, or score reports | [Experiments](experiments/) |
 
+The experiment guides cover [zero-shot matching](experiments/zeroshot/README.md), [visual language models](experiments/visual_benchmark/README.md), the [open-weight report-mapper comparison](experiments/mapper_comparison/README.md), [glomerulus counting and adequacy](experiments/counts/README.md), and the [blinded reader study](experiments/reader_study/README.md).
+
 ## Data access
 
 The clinical dataset is outside this software release. A separate paper covers part of the dataset. Requests for access to source reports or whole-slide images must go through the relevant institution and are subject to its governance and approval. The repository contains synthetic examples.

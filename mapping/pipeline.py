@@ -105,7 +105,7 @@ def resolve_findings(onto, mapped, answers):
     return out, settled, off
 
 
-def run(report, call, ontology=None, reference_dir=None):
+def run(report, call, ontology=None, reference_dir=None, statements=None):
     """Raw report -> LM blocks -> statements -> mapping -> resolution -> groups -> targets.
 
     Records every parsed call in the returned trace. Outputs can contain input
@@ -121,15 +121,20 @@ def run(report, call, ontology=None, reference_dir=None):
         validate(out, schema)
         trace.append({'stage': stage, 'system': system, 'user': user, 'schema': schema, 'out': copy.deepcopy(out)})
         return out
-    lm = extract_lm(report, ask, trace)
-    extracted = ask('statements', (PROMPTS / 'statements.md').read_text(), lm, STATEMENT_SCHEMA)
-    statements = []
-    for finding in extracted['findings']:
-        evidence = finding['evidence']
-        if not evidence or any(not e or e not in lm for e in evidence):
-            raise ValueError('Statement evidence is empty or not verbatim in LM text')
-        # Historical prepare_parts_for_opus used the first evidence span for pass1 input.
-        statements.append(evidence[0])
+    if statements is None:
+        lm = extract_lm(report, ask, trace)
+        extracted = ask('statements', (PROMPTS / 'statements.md').read_text(), lm, STATEMENT_SCHEMA)
+        statements = []
+        for finding in extracted['findings']:
+            evidence = finding['evidence']
+            if not evidence or any(not e or e not in lm for e in evidence):
+                raise ValueError('Statement evidence is empty or not verbatim in LM text')
+            # Historical prepare_parts_for_opus used the first evidence span for pass1 input.
+            statements.append(evidence[0])
+    else:
+        lm = report
+        if not isinstance(statements, list) or any(not isinstance(item, str) or not item or item not in lm for item in statements):
+            raise ValueError('Supplied statements must be verbatim strings in the LM input')
     statement_text = '\n'.join(f'F{i+1}: {s}' for i, s in enumerate(statements))
     user = f'LIGHT MICROSCOPY TEXT\n{lm}\n\nSTATEMENTS\n{statement_text}'
     mapped = ask('mapper', mapper.compose(onto), user, mapper.schema(onto))
@@ -193,6 +198,7 @@ def main():
     backend.add_argument('--replay', type=Path, help='JSON object: stage -> list of parsed answers; no model calls')
     backend.add_argument('--backend', help='Importable module:function implementing call(stage, system, user, schema)')
     parser.add_argument('--references', type=Path)
+    parser.add_argument('--statements', type=Path, help='Optional JSON statement list; input file is then already extracted LM text')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     if args.replay:
@@ -204,7 +210,8 @@ def main():
     else:
         module, function = args.backend.split(':', 1)
         call = getattr(importlib.import_module(module), function)
-    result = run(args.report.read_text(), call, reference_dir=args.references)
+    statements = json.loads(args.statements.read_text()) if args.statements else None
+    result = run(args.report.read_text(), call, reference_dir=args.references, statements=statements)
     args.output.write_text(json.dumps(result, indent=2) + '\n')
 
 if __name__ == '__main__':

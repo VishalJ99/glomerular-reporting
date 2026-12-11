@@ -18,3 +18,5 @@ local_data/
 *.safetensors
 *.npz
 *.local.json
+
+/weights/*.tar.gz

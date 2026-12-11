@@ -44,3 +44,67 @@ A1 is disabled: unstated grades remain unknown. A3 propagates positive children 
 Section/block prompts were recovered from stored run system strings, which differ from the current splitter source. A stock IF example in the stored block prompt overlapped corpus wording; it was replaced with an explicitly synthetic processing sentence. This prompt change is disclosed and means public raw-report extraction is not byte-identical to the historical prompt. No report-level few-shot exemplars were fabricated as scientific assets or silently substituted. Full private input reports and stored model outputs remain unavailable, so synthetic passing checks do not reproduce published metrics.
 
 `schemas/` contains the statement, mapper and flagged-resolver schemas, plus one-finding instances of the dynamic group and contradiction schemas. Generate per-case finding-ID enums with `map_groups.schema(n)` and `resolve_contradictions.schema(ontology, ids)`. `examples/expected.json` records the synthetic case's expected N, label width and global-sclerosis label. The row order in the matrix is the input JSONL order; no clinical or archive identifiers are introduced.
+
+## Historical model backend
+
+`mapping.study_backend:call` is an optional concrete transport for the frozen
+Haiku/Opus mapping stages. It adapts the original `tools/discovery/llm.py` Claude
+subscription command. Routing is explicit, never automatic:
+
+| Stage | Claude model | Effort | Output cap |
+|---|---|---|---:|
+| mapper, groups | claude-haiku-5-5 | xhigh | 64000 |
+| lacking, contradictions | claude-opus-5-5 | high | 32000 |
+
+For already extracted LM text and immutable statements, use the frozen inference
+path directly. `statements.json` is a JSON list of verbatim statement strings:
+
+```sh
+mkdir -p runs/runtime
+MAPPING_STUDY_ROUTE=claude_p MAPPING_STUDY_TMPDIR="$PWD/runs/runtime" \
+python -m mapping.pipeline your-lm.txt --statements statements.json \
+  --backend mapping.study_backend:call --references your-reference-directory \
+  --output runs/mapped.json
+```
+
+This uses the caller's existing Claude CLI subscription login, disables tools,
+MCP configuration, repository instructions, auto-memory and session persistence,
+and passes the model/effort/schema explicitly. System-prompt files exist only in
+a private temporary directory and are removed after the request. The subscription
+route is **not ZDR**; it was separately authorised in the study. Do not substitute
+it for a route that requires zero retention. No credentials are distributed.
+
+For raw-report input, omit `--statements` and explicitly select reconstruction
+settings for the early extraction stages, for example:
+
+```sh
+MAPPING_STUDY_ROUTE=claude_p MAPPING_STUDY_TMPDIR="$PWD/runs/runtime" \
+MAPPING_EXTRACTION_MODEL=claude-haiku-5-5 MAPPING_EXTRACTION_EFFORT=low \
+MAPPING_STATEMENTS_MODEL=claude-opus-5-5 MAPPING_STATEMENTS_EFFORT=medium \
+python -m mapping.pipeline your-report.txt --backend mapping.study_backend:call \
+  --references your-reference-directory --output runs/mapped.json
+```
+
+That early-stage configuration is reader-selected reconstruction, not a claim of
+historical extraction equivalence: the original cut splitter used OpenRouter
+Haiku5.5 with reasoning disabled, and historical extraction prompts differ as
+noted above. The optional statements model/effort overrides the extraction model
+for that stage only. Defaults for early-stage caps are 4000 for cuts and 64000 for
+statements; `MAPPING_EXTRACTION_MAX_TOKENS`/`MAPPING_STATEMENTS_MAX_TOKENS` override
+them explicitly. Frozen mapping/resolution roles retain the table settings.
+
+An explicitly selected `MAPPING_STUDY_ROUTE=openrouter_zdr` instead uses the
+caller-supplied `OPENROUTER_API_KEY`. Frozen reasoning stages use the OpenRouter
+Messages API with effort and JSON schema, system-prefix caching, required
+`zdr:true`, `data_collection:deny`, `require_parameters:true`, and
+`allow_fallbacks:false`. Raw-cut reconstruction can select effort `off`, which
+uses the historical chat-completions splitter payload with reasoning disabled.
+There is no subscription/API/provider fallback. The public Messages adapter uses
+nonstreaming responses, unlike the historical streaming SDK/receipt workflow;
+this preserves request semantics, not exact operational billing/runtime replay.
+No paid call is made unless this route is explicitly chosen and the pipeline run.
+
+Transport errors are generic, provider bodies are discarded, and transport adds
+no logs. The pipeline's requested output still contains private evidence and
+prompts in its trace, as documented above. Tests mock both transports; they do
+not establish a successful current provider call or subscription availability.
