@@ -10,12 +10,12 @@ The study maps the light-microscopy glomerular findings in a biopsy report onto 
 
 | Component | What we share |
 | --- | --- |
+| Tissue foreground | Fitted general foreground classifier for [DINOv3-S](https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m) features. |
 | Glomerulus proposals (stage 1) | Original trained ConvNeXt-FPN weights. |
-| Glomerulus verification (stage 2) | Training and inference code. The fitted UNI2-h backbone requires separate permission. |
+| Glomerulus verification (stage 2) | [Original classifier head](weights/README.md#glomerulus-detection) only. The fitted UNI2-h backbone requires separate permission. |
 | Early-fusion probe | 15 regenerated states (five folds × three stains), original and refit thresholds, and [replay comparisons](weights/probe/recovery_verification.json). The original fits were not saved. |
-| Other experiments | [Training recipes](experiments/) and [model registry](experiments/registry.json), not the original fitted comparator states. |
 
-**Why the full detector is not included.** The eight crop encoders were frozen, but the detector also used UNI2-h in a separate role. Its [training recipe](vision/detector/e05.json) updated the last four transformer blocks and final normalization. [Mahmood Lab’s UNI2-h terms](https://huggingface.co/MahmoodLab/UNI2-h) require individual access and prohibit resharing the model. We cannot distribute the modified backbone without separate permission. Request the base model with your institutional account to [train your own detector](vision/detector/TRAINING.md); the base weights alone do not reproduce the study verifier.
+**Why the full detector is not included.** The eight crop encoders were frozen, but the detector also used UNI2-h in a separate role. Its [training recipe](vision/detector/e05.json) updated the last four transformer blocks and final normalization. [Mahmood Lab’s UNI2-h terms](https://huggingface.co/MahmoodLab/UNI2-h) require individual access and prohibit resharing the model. We cannot distribute the modified backbone without separate permission. Request the base model with your institutional account to [train your own detector](vision/detector/TRAINING.md); even with our classifier head, the base weights do not reproduce the study verifier.
 
 To skip detection, start from [reviewed boxes or prepared crops](vision/README.md). This route assumes access to [CONCH-Z](https://huggingface.co/MahmoodLab/CONCH-Z), [GloPath](https://github.com/jiangnansss/Code-for-GloPath) and [CONCH](https://huggingface.co/MahmoodLab/CONCH). Draft generation also uses [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B).
 

@@ -13,9 +13,14 @@
     "bytes": 367734651
   },
   "detector_stage2": {
-    "status": "not redistributed",
+    "status": "classifier head only",
     "source_checkpoint_sha256": "858f15f6cafc03cb0b272822d0e4f91685b0b1b3cee6515b64a62f2220130fc8",
-    "reason": "Includes modified gated UNI2-h backbone; permission to redistribute is not established. No full checkpoint, tuned blocks or deltas are included. Requires a lawfully obtained original fitted verifier for the paper detector."
+    "reason": "The fitted verifier contains a modified gated UNI2-h backbone. No backbone tensors, tuned blocks or deltas are included. The head alone is not a complete verifier.",
+    "file": "detector-stage2-head.safetensors",
+    "sha256": "6ef37df158aa0d70e5ee7b29a25272862b41d58aeeb787ed9ce94aa9e2130a1a",
+    "bytes": 3172828,
+    "format": "Six FP32 classifier tensors only: head.{0,2,4}.{weight,bias}",
+    "verification": "Identical logits to the original head on 64 synthetic input vectors of width 3072."
   },
   "embedding_backbones": {
     "status": "not redistributed",
@@ -34,5 +39,14 @@
     "verification": "probe/recovery_verification.json",
     "default_thresholds": "original",
     "trained_checkpoints": 15
+  },
+  "foreground_general": {
+    "file": "foreground-general.npz",
+    "sha256": "f4f1bca1553762a249f451b8d24e295cc05cdace9becb276b7b3e8fae0843e02",
+    "source_checkpoint_sha256": "54d8cd17243fb49709fd54f95b6fd1919acd35de9d58b52e3d3b35dbf7ae5073",
+    "format": "NumPy arrays: mean, scale, coef, intercept, classes; no pickle",
+    "backbone": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "features": 384,
+    "verification": "Compared with the fitted classifier on 1,026 synthetic inputs in each of float32 and float64."
   }
 }

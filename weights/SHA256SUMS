@@ -1,2 +1,4 @@
 cf693d5d8a144098cf6a4ebd3a2f50d117abd3ed218c5a5cda74b34925d5dcf5  detector-stage1.pt
 ca9e4890569b75afc89e49a848684e90a381cec7bd98f809a34659c34fa7c964  early-fusion-probe.tar.gz
+f4f1bca1553762a249f451b8d24e295cc05cdace9becb276b7b3e8fae0843e02  foreground-general.npz
+6ef37df158aa0d70e5ee7b29a25272862b41d58aeeb787ed9ce94aa9e2130a1a  detector-stage2-head.safetensors

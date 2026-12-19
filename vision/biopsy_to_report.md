@@ -22,7 +22,7 @@ Use `"foreground_grid":"native-foreground.npz"` instead of `tissue_mask` for the
 --licensed-stage2 /path/to/permissioned-trained-verifier.pt --detector-python /path/to/detector-env/bin/python
 ```
 
-Stage 1 defaults to the included `weights/detector-stage1.pt`; override it with `--stage1`. Stage 2 must be the trained permissioned UNI2-h verifier, including the matching frozen e05 configuration. It is not supplied or replaced by an initializer. OpenSlide/iSyntax dependencies and the unavailable original foreground scorer are described in `INSTALL.md` and `vision/README.md`.
+Stage 1 defaults to the [downloaded](../weights/README.md) `weights/detector-stage1.pt`; override it with `--stage1`. Stage 2 must be the trained permissioned UNI2-h verifier, including the matching frozen e05 configuration. The supplied classifier head is not the complete verifier. Combining it with the original base model does not restore the fitted backbone. OpenSlide/iSyntax dependencies and the foreground grid requirements are described in `INSTALL.md` and `vision/README.md`.
 
 `--full-slide` explicitly scans all native cells and removes the mask/grid requirement. This is the released slower **ungated route**, distinct from the study foreground-gated workflow; the wrapper records the choice. Do not combine raw slides and reviewed inputs in one run.
 

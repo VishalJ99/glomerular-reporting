@@ -56,7 +56,7 @@ python -m vision.foreground --grid foreground_probability_maps.npz --output mask
 The original foreground scorer was a frozen DINOv3-small backbone plus trained
 general/SV40/blur logistic probes (PER-545); its archived script SHA-256 is
 `69e665570ee20b06f641d86f249348841b532f30a46c453b0f0dc262a186e612`.
-That scorer's fitted probes and upstream weights are not distributed here.
+This pipeline uses only the general channel. [Download the fitted general classifier](../weights/README.md#foreground-gate) and obtain DINOv3 separately. The SV40 and blur classifiers are not needed to convert a general probability grid.
 
 Alternatively, `vision.detect --full-slide` scans every slide cell without a
 gate; no mask or foreground model is required. This is an explicit ungated
@@ -68,10 +68,10 @@ box thresholds and subsequent embedding/probe code are otherwise identical.
 
 The detector uses the frozen ConvNeXt-FPN proposals, UNI2-h verification,
 original TTA/fusion/NMS and stain thresholds **0.44 / 0.50 / 0.82**. The gated paper route requires its native probability grid or tissue
-mask; this release does not replace the original DINO foreground scorer. A mask has
+mask; the foreground classifier alone does not extract DINOv3 features. A mask has
 `rule.cell_px_l0=512` and `checked_regions`, each with `[row,col]` `cells`.
-The licensed verifier is deliberately absent: it includes a modified gated
-upstream backbone whose redistribution permission has not been established.
+Only the [classifier head](../weights/README.md#glomerulus-detection) is distributed for stage 2.
+It does not contain the fitted UNI2-h backbone and cannot be used as `--licensed-stage2`.
 **Stage 1 alone is not paper-equivalent.** Reviewed boxes are a supported
 alternative input, with their different selection source stated explicitly.
 
