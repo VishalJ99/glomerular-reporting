@@ -4,6 +4,21 @@ Research code for *Benchmarking Foundation Models for Ontology-Guided Glomerular
 
 The study maps the light-microscopy glomerular findings in a biopsy report onto a frozen ontology. In the image experiments, a detector locates glomeruli across H&E, PAS and Jones sections. Frozen encoders represent each crop, a probe predicts biopsy-level findings, and a local language model writes a glomerular paragraph from those findings. This is a benchmark for draft generation. A renal pathologist reviewed the study drafts, and most required substantial editing.
 
+## Model weights
+
+**[Download study weights on Hugging Face](https://huggingface.co/vj2212/glomerular-reporting/tree/main)** · [Download commands and checksums](weights/README.md) · [Required upstream models](weights/UPSTREAM.md)
+
+| Component | What we share |
+| --- | --- |
+| Glomerulus proposals (stage 1) | Original trained ConvNeXt-FPN weights. |
+| Glomerulus verification (stage 2) | Training and inference code. The fitted UNI2-h backbone requires separate permission. |
+| Early-fusion probe | 15 regenerated states (five folds × three stains), original and refit thresholds, and [replay comparisons](weights/probe/recovery_verification.json). The original fits were not saved. |
+| Other experiments | [Training recipes](experiments/) and [model registry](experiments/registry.json), not the original fitted comparator states. |
+
+**Why the full detector is not included.** The eight crop encoders were frozen, but the detector also used UNI2-h in a separate role. Its [training recipe](vision/detector/e05.json) updated the last four transformer blocks and final normalization. [Mahmood Lab’s UNI2-h terms](https://huggingface.co/MahmoodLab/UNI2-h) require individual access and prohibit resharing the model. We cannot distribute the modified backbone without separate permission. Request the base model with your institutional account to [train your own detector](vision/detector/TRAINING.md); the base weights alone do not reproduce the study verifier.
+
+To skip detection, start from [reviewed boxes or prepared crops](vision/README.md). This route assumes access to [CONCH-Z](https://huggingface.co/MahmoodLab/CONCH-Z), [GloPath](https://github.com/jiangnansss/Code-for-GloPath) and [CONCH](https://huggingface.co/MahmoodLab/CONCH). Draft generation also uses [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B).
+
 ## Choose an entry point
 
 | Starting material | Task | Guide |
