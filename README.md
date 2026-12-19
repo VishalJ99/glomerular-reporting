@@ -2,22 +2,22 @@
 
 Research code for *Benchmarking Foundation Models for Ontology-Guided Glomerular Reporting in Kidney Transplant Biopsies*.
 
-The study maps the light-microscopy glomerular findings in a biopsy report onto a frozen ontology. In the image experiments, a detector locates glomeruli across H&E, PAS and Jones sections. Frozen encoders represent each crop, a probe predicts biopsy-level findings, and a local language model writes a glomerular paragraph from those findings. This is a benchmark for draft generation. A renal pathologist reviewed the study drafts, and most required substantial editing.
+The study maps the light-microscopy glomerular findings in a biopsy report onto a [frozen ontology](ontology/ontology_freeze_v1.json) of 74 lesions, 66 attributes and 160 values. In the image experiments, a detector locates glomeruli across H&E, PAS and Jones sections. Frozen encoders represent each crop, a probe predicts biopsy-level findings, and a local language model writes a glomerular paragraph from those findings. This is a benchmark for draft generation. A renal pathologist reviewed the study drafts, and most required substantial editing.
 
 ## Model weights
 
 **[Download study weights on Hugging Face](https://huggingface.co/vj2212/glomerular-reporting/tree/main)** · [Download commands and checksums](weights/README.md) · [Required upstream models](weights/UPSTREAM.md)
 
-| Component | What we share |
+| Component | Available weights |
 | --- | --- |
 | Tissue foreground | Fitted general foreground classifier for [DINOv3-S](https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m) features. |
 | Glomerulus proposals (stage 1) | Original trained ConvNeXt-FPN weights. |
-| Glomerulus verification (stage 2) | [Original classifier head](weights/README.md#glomerulus-detection) only. The fitted UNI2-h backbone requires separate permission. |
-| Early-fusion probe | 15 regenerated states (five folds × three stains), original and refit thresholds, and [replay comparisons](weights/probe/recovery_verification.json). The original fits were not saved. |
+| Glomerulus verification (stage 2) | [Original classifier head](weights/README.md#glomerulus-detection) (six FP32 tensors) for use with a separately authorised, fitted UNI2-h backbone. |
+| Early-fusion probe | 15 refitted models (five folds × three stains), original and refit thresholds, and [comparisons with the study predictions](weights/probe/recovery_verification.json). |
 
-**Why the full detector is not included.** The eight crop encoders were frozen, but the detector also used UNI2-h in a separate role. Its [training recipe](vision/detector/e05.json) updated the last four transformer blocks and final normalization. [Mahmood Lab’s UNI2-h terms](https://huggingface.co/MahmoodLab/UNI2-h) require individual access and prohibit resharing the model. We cannot distribute the modified backbone without separate permission. Request the base model with your institutional account to [train your own detector](vision/detector/TRAINING.md); even with our classifier head, the base weights do not reproduce the study verifier.
+**Detection from slides.** Stage 2 requires a fitted UNI2-h verifier. The [study recipe](vision/detector/e05.json) fine-tunes the last four transformer blocks and the final normalization layer. [Mahmood Lab](https://huggingface.co/MahmoodLab/UNI2-h) requires individual access and separate permission to redistribute the fitted backbone. To [train your own verifier](vision/detector/TRAINING.md), request the base model with your institutional account.
 
-To skip detection, start from [reviewed boxes or prepared crops](vision/README.md). This route assumes access to [CONCH-Z](https://huggingface.co/MahmoodLab/CONCH-Z), [GloPath](https://github.com/jiangnansss/Code-for-GloPath) and [CONCH](https://huggingface.co/MahmoodLab/CONCH). Draft generation also uses [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B).
+**Prediction from boxes or crops.** Start from [reviewed boxes or prepared crops](vision/README.md). This route assumes access to [CONCH-Z](https://huggingface.co/MahmoodLab/CONCH-Z), [GloPath](https://github.com/jiangnansss/Code-for-GloPath) and [CONCH](https://huggingface.co/MahmoodLab/CONCH). Draft generation also uses [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B).
 
 ## Choose an entry point
 
@@ -34,7 +34,7 @@ The experiment guides cover [zero-shot matching](experiments/zeroshot/README.md)
 
 ## Data access
 
-The clinical dataset is outside this software release. A separate paper covers part of the dataset. Requests for access to source reports or whole-slide images must go through the relevant institution and are subject to its governance and approval. The repository contains synthetic examples.
+The repository contains synthetic examples. A separate paper covers part of the clinical dataset. Requests for access to source reports or whole-slide images must go through the relevant institution and are subject to its governance and approval.
 
 ## Software, ontology and model terms
 
@@ -42,7 +42,7 @@ The project-authored software is available under the [MIT licence](LICENSE). The
 
 [Installation instructions](INSTALL.md) cover the mapping, image and report-writing environments.
 
-The [29 supplementary appendix tables](supplementary_appendix_tables.json) contain aggregate study results. The frozen ontology contains 74 lesions, 66 attributes and 160 values. [Ontology definitions and target order](ontology/README.md) · [Reproduction and verification](reproduction.txt)
+The [29 supplementary appendix tables](supplementary_appendix_tables.json) contain aggregate study results. [Ontology definitions and target order](ontology/README.md) · [Reproduction and verification](reproduction.txt)
 
 ## Try the report mapper
 
